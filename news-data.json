@@ -1,57 +1,349 @@
 {
- "updated": "2026-12-05T02:24:13.543+00:00",
+ "updated": "2026-12-05T12:11:11Z",
  "items": [
   {
-   "c": "tech",
-   "s": "科技新報",
-   "t": "順達11月營收月增45.5%",
+   "c": "fin",
+   "s": "WSJ",
+   "t": "美國銀行投資人私下質疑執行長的前途",
    "pts": [
-    "順達（3211）11 月合併營收 12.05 億元，較 10 月成長 45.5%。"
+    "美國銀行投資人私下對執行長的未來提出疑問。",
+    "同一則摘要另提及一架 F-16 戰機在荷莫茲海峽附近墜落，以及專欄作者多年與巴菲特對話的心得。"
    ],
-   "b": "順達（3211）11 月合併營收 12.05 億元，較 10 月成長 45.5%。",
-   "u": "https://finance.technews.tw/2026/12/05/dynapack-3211-202611-financial-report/",
-   "p": "2026-12-05T02:10:06+00:00",
-   "o": "順達11月營收月增45.5%"
-  },
-  {
-   "c": "tech",
-   "s": "科技新報",
-   "t": "鴻準11月營收月增0.3%",
-   "pts": [
-    "鴻準（2354）11 月合併營收 120.70 億元，較 10 月成長 0.3%。"
-   ],
-   "b": "鴻準（2354）11 月合併營收 120.70 億元，較 10 月成長 0.3%。",
-   "u": "https://finance.technews.tw/2026/12/05/ftc-2354-202611-financial-report/",
-   "p": "2026-12-05T02:10:04+00:00",
-   "o": "鴻準11月營收月增0.3%"
-  },
-  {
-   "c": "tech",
-   "s": "科技新報",
-   "t": "它讓台積電找上昔日對手代工，半導體新熱點矽中介層誰受惠？",
-   "pts": [
-    "矽中介層是墊在 AI 晶片與 HBM 下方的矽基板，為台積電 CoWoS 的核心元件。",
-    "研調機構估全球市場將從 2026 年逾 32 億美元增至 2034 年逾 155 億美元。",
-    "台積電 10 月與格羅方德簽下 5 年 20 億美元協議，首度委外生產矽中介層。",
-    "聯電、力積電、世界先進等成熟製程廠被視為潛在受惠者，毛利率約四成多。",
-    "分析師提醒相關產品短期仍非主力，營收占比至多一成出頭。"
-   ],
-   "b": "矽中介層是墊在 AI 晶片與 HBM 下方的矽基板，為台積電 CoWoS 的核心元件。研調機構估全球市場將從 2026 年逾 32 億美元增至 2034 年逾 155 億美元。台積電 10 月與格羅方德簽下 5 年 20 億美元協議，首度委外生產矽中介層。聯電、力積電、世界先進等成熟製程廠被視為潛在受惠者，毛利率約四成多。分析師提醒相關產品短期仍非主力，營收占比至多一成出頭。",
-   "u": "https://finance.technews.tw/2026/12/05/tsmc-former-rival-foundry-silicon-interposer-benefits/",
-   "p": "2026-12-05T02:00:56+00:00",
-   "o": "它讓台積電找上昔日對手代工，半導體新熱點矽中介層誰受惠？"
+   "b": "美國銀行投資人私下對執行長的未來提出疑問。同一則摘要另提及一架 F-16 戰機在荷莫茲海峽附近墜落，以及專欄作者多年與巴菲特對話的心得。",
+   "u": "https://www.wsj.com/finance/investing/bank-of-america-investors-privately-question-ceos-future-3749ccc0?mod=rss_markets_main",
+   "p": "2026-12-05T11:56:00Z",
+   "o": "Bank of America Investors Privately Question CEO’s Future"
   },
   {
    "c": "fin",
    "s": "Yahoo Finance",
-   "t": "道瓊期貨焦點：標普 500 跌破支撐，輝達延後提交季報",
+   "t": "「每個女人都需要自己的錢」：67 歲丈夫發現妻子瞞了 40 年存下 16 萬美元",
    "pts": [
-    "週五輝達與 OpenAI 重創 AI 股，主要指數幾乎回吐本週全部漲幅。"
+    "一名 67 歲男子在律師事務所得知，妻子從結婚起每週存 50 美元到自己的帳戶，已累積 16 萬美元。",
+    "夫妻曾為換新屋頂借款 4 萬美元，文章討論雙方對錯、隱瞞的代價與這筆錢的運用方式。"
    ],
-   "b": "週五輝達與 OpenAI 重創 AI 股，主要指數幾乎回吐本週全部漲幅。",
+   "b": "一名 67 歲男子在律師事務所得知，妻子從結婚起每週存 50 美元到自己的帳戶，已累積 16 萬美元。夫妻曾為換新屋頂借款 4 萬美元，文章討論雙方對錯、隱瞞的代價與這筆錢的運用方式。",
+   "u": "https://247wallst.com/investing/2026/12/05/every-woman-needs-her-own-money-im-67-and-just-found-out-my-wife-has-hidden-160000-from-me-for-40-years-we-borrowed-40000-for-a-new-roof-while-it-sat-there-who/?.tsrc=rss",
+   "p": "2026-12-05T11:41:00Z",
+   "o": "‘Every woman needs her own money’: I’m 67 and just found out my wife has hidden $160,000 from me for 40 years. We borrowed $40,000 for a new roof while it sat there. Who’s right?"
+  },
+  {
+   "c": "fin",
+   "s": "Yahoo Finance",
+   "t": "Mastercard 不再告訴你什麼？",
+   "pts": [
+    "Mastercard 股價約為過去一年盈餘的 34 倍，同期 S&P 500 約 22 倍，買方等於為多年強勁成長付費。",
+    "管理層在 2025 年 1 月與 10 月的法說會曾指出，仍有逾 11 兆美元以現金與支票支付。",
+    "在 2026 年 10 月的法說會上，管理層不再強調該數字，轉而談論 AI 購物代理等話題。"
+   ],
+   "b": "Mastercard 股價約為過去一年盈餘的 34 倍，同期 S&P 500 約 22 倍，買方等於為多年強勁成長付費。管理層在 2025 年 1 月與 10 月的法說會曾指出，仍有逾 11 兆美元以現金與支票支付。在 2026 年 10 月的法說會上，管理層不再強調該數字，轉而談論 AI 購物代理等話題。",
+   "u": "https://www.trefis.com/stock/ma/articles/631418/mastercard-no-longer-emphasizes-its-11-trillion-figure/2026-12-04?.tsrc=rss",
+   "p": "2026-12-05T11:02:59Z",
+   "o": "What Is Mastercard No Longer Telling You?"
+  },
+  {
+   "c": "fin",
+   "s": "Yahoo Finance",
+   "t": "Palo Alto 股價為何大漲？",
+   "pts": [
+    "Palo Alto Networks 股價 12 月 3 日上漲 14.2%，同日 S&P 500 僅漲 0.1%，公司並未發布財報或申報文件。",
+    "漲勢來自資安族群題材：美國國安局呼籲立即轉向後量子加密以因應 AI 威脅，企業可能得加快資安支出。",
+    "對持股人而言，這波上漲反映的是整個族群的因素，而非公司自身的消息。"
+   ],
+   "b": "Palo Alto Networks 股價 12 月 3 日上漲 14.2%，同日 S&P 500 僅漲 0.1%，公司並未發布財報或申報文件。漲勢來自資安族群題材：美國國安局呼籲立即轉向後量子加密以因應 AI 威脅，企業可能得加快資安支出。對持股人而言，這波上漲反映的是整個族群的因素，而非公司自身的消息。",
+   "u": "https://www.trefis.com/stock/panw/articles/631461/why-did-palo-alto-stock-jump/2026-12-04?.tsrc=rss",
+   "p": "2026-12-05T11:00:54Z",
+   "o": "Why Did Palo Alto Stock Jump?"
+  },
+  {
+   "c": "fin",
+   "s": "Yahoo Finance",
+   "t": "若 AI 賣壓未止：柏格在網路泡沫高點的作法，可供 67 歲、80 萬美元投資人參考",
+   "pts": [
+    "指數投資先驅柏格長年主張堅持到底，但在 2000 年高點前後將自己的持股減半。",
+    "文章以 80 萬美元、67 歲為例，試算他「依年齡配置債券」的法則。"
+   ],
+   "b": "指數投資先驅柏格長年主張堅持到底，但在 2000 年高點前後將自己的持股減半。文章以 80 萬美元、67 歲為例，試算他「依年齡配置債券」的法則。",
+   "u": "https://247wallst.com/investing/2026/12/05/if-the-ai-sell-off-has-further-to-go-jack-bogles-one-big-move-at-the-dot-com-peak-shows-what-a-67-year-old-with-800000-can-do/?.tsrc=rss",
+   "p": "2026-12-05T10:12:00Z",
+   "o": "If the AI Sell-Off Has Further to Go, Jack Bogle’s One Big Move at the Dot-Com Peak Shows What a 67-Year-Old With $800,000 Can Do"
+  },
+  {
+   "c": "fin",
+   "s": "Yahoo Finance",
+   "t": "善用市場波動節稅的方法",
+   "pts": [
+    "大額投資虧損可用來在未來多年抵減資本利得稅。"
+   ],
+   "b": "大額投資虧損可用來在未來多年抵減資本利得稅。",
+   "u": "https://finance.yahoo.com/m/eca5ebcc-7a48-3da8-8c62-f0b2c1a50a2f/you-can-use-market-volatility.html?.tsrc=rss",
+   "p": "2026-12-05T10:00:00Z",
+   "o": "You Can Use Market Volatility to Save on Taxes. Here’s How."
+  },
+  {
+   "c": "pol",
+   "s": "WSJ",
+   "t": "武裝分子襲擊巴基斯坦礦場，挾持包括外國人在內的人質",
+   "pts": [
+    "俾路支省分離主義者宣稱犯下這起致命攻擊，目標是加拿大巴里克公司經營的金銅礦設施。"
+   ],
+   "b": "俾路支省分離主義者宣稱犯下這起致命攻擊，目標是加拿大巴里克公司經營的金銅礦設施。",
+   "u": "https://www.wsj.com/world/middle-east/militants-take-hostages-including-foreigners-in-attack-on-mine-in-pakistan-0752653c?mod=rss_worldnews",
+   "p": "2026-12-05T09:40:00Z",
+   "o": "Militants Take Hostages Including Foreigners in Attack on Mine in Pakistan"
+  },
+  {
+   "c": "fin",
+   "s": "Yahoo Finance",
+   "t": "意料之外的催化劑恐顛覆川普的經濟與 AI 驅動的多頭",
+   "pts": [
+    "文章指出，股市最大的催化劑是一把雙面刃。"
+   ],
+   "b": "文章指出，股市最大的催化劑是一把雙面刃。",
+   "u": "https://www.fool.com/investing/2026/12/05/an-unlikely-catalyst-threatens-to-upend-donald-trump-economy-and-ai-driven-bull-market/?.tsrc=rss",
+   "p": "2026-12-05T09:26:02Z",
+   "o": "An Unlikely Catalyst Threatens to Upend President Donald Trump's Economy and the AI-Driven Bull Market"
+  },
+  {
+   "c": "fin",
+   "s": "Yahoo Finance",
+   "t": "2027 年前若只能買一檔「科技七雄」，就選這檔",
+   "pts": [
+    "作者認為該股是七雄之中最划算的選擇。"
+   ],
+   "b": "作者認為該股是七雄之中最划算的選擇。",
+   "u": "https://www.fool.com/investing/2026/12/05/if-you-can-only-buy-1-magnificent-seven-stock-before-2027-make-it-this-1/?.tsrc=rss",
+   "p": "2026-12-05T09:15:02Z",
+   "o": "If You Can Only Buy 1 “Magnificent Seven” Stock Before 2027, Make It This 1"
+  },
+  {
+   "c": "fin",
+   "s": "Yahoo Finance",
+   "t": "3 檔連續 50 年配息成長的股票，賣壓加劇仍可望調高股利",
+   "pts": [
+    "股市可能持續震盪，但這三檔「股利之王」應能繼續調高配息。"
+   ],
+   "b": "股市可能持續震盪，但這三檔「股利之王」應能繼續調高配息。",
+   "u": "https://www.fool.com/investing/2026/12/05/3-dividend-stocks-with-50-year-streaks-that-can-keep-raising-payouts-even-if-the-sell-off-worsens/?.tsrc=rss",
+   "p": "2026-12-05T09:05:02Z",
+   "o": "3 Dividend Stocks With 50-Year Streaks That Can Keep Raising Payouts, Even if the Sell-Off Worsens"
+  },
+  {
+   "c": "tech",
+   "s": "科技新報",
+   "t": "MIT 開發高彈性暗物質模擬工具，跨尺度驗證粒子碰撞假說、探索宇宙 85% 未知物質",
+   "pts": [
+    "MIT 研究團隊開發高彈性模擬程式，可直接代入不同暗物質模型，探索其可能留下的間接痕跡。",
+    "工具能模擬星系團碰撞、矮星系與衛星星系的暗物質分布，確保模型在各尺度遵循同一套物理規則。",
+    "成果已發表於《皇家天文學會月報》，下一步是將模擬結果與實際天文觀測比對。"
+   ],
+   "b": "MIT 研究團隊開發高彈性模擬程式，可直接代入不同暗物質模型，探索其可能留下的間接痕跡。工具能模擬星系團碰撞、矮星系與衛星星系的暗物質分布，確保模型在各尺度遵循同一套物理規則。成果已發表於《皇家天文學會月報》，下一步是將模擬結果與實際天文觀測比對。",
+   "u": "https://technews.tw/2026/12/05/mit-elastic-simulation-dark-matter-fingerprints/",
+   "p": "2026-12-05T09:00:21Z",
+   "o": "MIT 開發高彈性暗物質模擬工具，跨尺度驗證粒子碰撞假說、探索宇宙 85% 未知物質"
+  },
+  {
+   "c": "tech",
+   "s": "科技新報",
+   "t": "免扎針也能測血糖，科學家研發「智慧牙線棒」每天剔牙就能搞定居家健檢",
+   "pts": [
+    "香港科技大學等團隊研發「智慧牙線棒」，利用剔牙採集牙齦溝液以監測血糖與尿酸。",
+    "12 名受試者初步實測顯示，血糖讀數與指尖採血高度吻合，尿酸讀數與血液檢測強烈正相關。",
+    "裝置也能透過過氧化氫與酸鹼值辨識發炎部位，推估牙周囊袋深度。",
+    "技術仍屬早期，約近半樣本混入唾液，牙齦出血也可能干擾讀數，未來需更大規模臨床試驗。"
+   ],
+   "b": "香港科技大學等團隊研發「智慧牙線棒」，利用剔牙採集牙齦溝液以監測血糖與尿酸。12 名受試者初步實測顯示，血糖讀數與指尖採血高度吻合，尿酸讀數與血液檢測強烈正相關。裝置也能透過過氧化氫與酸鹼值辨識發炎部位，推估牙周囊袋深度。技術仍屬早期，約近半樣本混入唾液，牙齦出血也可能干擾讀數，未來需更大規模臨床試驗。",
+   "u": "https://technews.tw/2026/12/05/smart-dental-floss-pick-cleans-teeth-monitors-blood-sugar-levels/",
+   "p": "2026-12-05T08:30:39Z",
+   "o": "免扎針也能測血糖，科學家研發「智慧牙線棒」每天剔牙就能搞定居家健檢"
+  },
+  {
+   "c": "tech",
+   "s": "科技新報",
+   "t": "鴻海11月營收1.26 兆元",
+   "pts": [
+    "鴻海 12 月 5 日公布 11 月營收達 1.26 兆元。",
+    "11 月營收較 10 月減少 3.4%。"
+   ],
+   "b": "鴻海 12 月 5 日公布 11 月營收達 1.26 兆元。11 月營收較 10 月減少 3.4%。",
+   "u": "https://finance.technews.tw/2026/12/05/hon-hai-2317-202611-financial-report/",
+   "p": "2026-12-05T08:10:02Z",
+   "o": "鴻海11月營收1.26 兆元"
+  },
+  {
+   "c": "tech",
+   "s": "科技新報",
+   "t": "AI 應用建構工具改寫軟體誕生方式，非工程師也能開發迫使企業重塑資安防線",
+   "pts": [
+    "AI 應用建構工具讓行銷、業務等非工程人員也能快速打造內部工具與連接客戶資料的應用。",
+    "建置者常不熟悉身分驗證與權限控管，可能做出可接觸敏感系統的軟體，形成安全缺口。",
+    "案例中業務主管週末做出合作夥伴入口網站，資安審查時仍發現額外問題。",
+    "報導呼籲企業盤點 AI 建置的應用、設定權限與資料防護欄，並將資安檢查納入開發流程。"
+   ],
+   "b": "AI 應用建構工具讓行銷、業務等非工程人員也能快速打造內部工具與連接客戶資料的應用。建置者常不熟悉身分驗證與權限控管，可能做出可接觸敏感系統的軟體，形成安全缺口。案例中業務主管週末做出合作夥伴入口網站，資安審查時仍發現額外問題。報導呼籲企業盤點 AI 建置的應用、設定權限與資料防護欄，並將資安檢查納入開發流程。",
+   "u": "https://finance.technews.tw/2026/12/05/ai-app-builders-rewrite-software-creation-non-engineers-cybersecurity/",
+   "p": "2026-12-05T08:00:09Z",
+   "o": "AI 應用建構工具改寫軟體誕生方式，非工程師也能開發迫使企業重塑資安防線"
+  },
+  {
+   "c": "tech",
+   "s": "科技新報",
+   "t": "睪丸癌機率恐增！WHO 首度將吸食大麻列入「2A 類致癌物」",
+   "pts": [
+    "WHO 旗下 IARC 首度將吸食大麻列為第 2A 類「可能對人體致癌」物質。",
+    "人體證據有限，顯示吸食大麻可能與睪丸癌有關；實驗顯示大麻煙霧可能引發癌症相關生物變化。",
+    "IARC 強調分類評估的是是否具致癌性，並非估算特定用量下的實際罹癌機率。",
+    "消息公布後大麻類股下跌 1% 至 7%，完整報告預計 12 至 16 個月內公布。"
+   ],
+   "b": "WHO 旗下 IARC 首度將吸食大麻列為第 2A 類「可能對人體致癌」物質。人體證據有限，顯示吸食大麻可能與睪丸癌有關；實驗顯示大麻煙霧可能引發癌症相關生物變化。IARC 強調分類評估的是是否具致癌性，並非估算特定用量下的實際罹癌機率。消息公布後大麻類股下跌 1% 至 7%，完整報告預計 12 至 16 個月內公布。",
+   "u": "https://technews.tw/2026/12/05/who-cannabis-smoking-probably-causes-cancer/",
+   "p": "2026-12-05T07:36:13Z",
+   "o": "睪丸癌機率恐增！WHO 首度將吸食大麻列入「2A 類致癌物」"
+  },
+  {
+   "c": "tech",
+   "s": "科技新報",
+   "t": "一邊華府拷問黃仁勳、一邊川普挺台積電！鳳凰城 2,650 億美元擴建大典登場，五大看點一次掌握",
+   "pts": [
+    "黃仁勳 12 月 1 日至 3 日在國會接受質詢，同週台積電在亞利桑那州舉行擴建典禮，川普親自出席。",
+    "台積電對亞利桑那州的投資承諾已從 2020 年的 120 億美元擴大至 2,650 億美元。",
+    "魏哲家在邀請函中表示，取得新用地後南北園區整合面積將達 2,000 英畝。",
+    "多名議員質疑黃仁勳對出口管制機制掌握不足，黃仁勳否認曾向相關人士提供機密資訊。",
+    "外界關注川普在晶片關稅與出口管制上的立場，以及後續關稅豁免條件談判。"
+   ],
+   "b": "黃仁勳 12 月 1 日至 3 日在國會接受質詢，同週台積電在亞利桑那州舉行擴建典禮，川普親自出席。台積電對亞利桑那州的投資承諾已從 2020 年的 120 億美元擴大至 2,650 億美元。魏哲家在邀請函中表示，取得新用地後南北園區整合面積將達 2,000 英畝。多名議員質疑黃仁勳對出口管制機制掌握不足，黃仁勳否認曾向相關人士提供機密資訊。外界關注川普在晶片關稅與出口管制上的立場，以及後續關稅豁免條件談判。",
+   "u": "https://technews.tw/2026/12/05/tsmc-expansion-ceremony-phoenix-highlights-chip-landscape/",
+   "p": "2026-12-05T07:30:38Z",
+   "o": "一邊華府拷問黃仁勳、一邊川普挺台積電！鳳凰城 2,650 億美元擴建大典登場，五大看點一次掌握"
+  },
+  {
+   "c": "tech",
+   "s": "科技新報",
+   "t": "發射更輕、重返無毒，瑞士 ETH 將高密度木材送上國際太空站接受六個月極端環境考驗",
+   "pts": [
+    "瑞士蘇黎世聯邦理工學院的 ArboSat 實驗將高密度木材樣本送上國際太空站，進行六個月暴露測試。",
+    "處理後木材密度加倍、約為鋁的一半，剛性與鋁相同，可望減輕衛星重量與發射成本。",
+    "木質衛星重返大氣燒毀時不產生有害的氧化鋁，有助減少對臭氧層的潛在影響。",
+    "樣本預計 2027 年夏季返回地球，供研究人員檢查劣化程度。"
+   ],
+   "b": "瑞士蘇黎世聯邦理工學院的 ArboSat 實驗將高密度木材樣本送上國際太空站，進行六個月暴露測試。處理後木材密度加倍、約為鋁的一半，剛性與鋁相同，可望減輕衛星重量與發射成本。木質衛星重返大氣燒毀時不產生有害的氧化鋁，有助減少對臭氧層的潛在影響。樣本預計 2027 年夏季返回地球，供研究人員檢查劣化程度。",
+   "u": "https://technews.tw/2026/12/05/wooden-satellite/",
+   "p": "2026-12-05T07:00:19Z",
+   "o": "發射更輕、重返無毒，瑞士 ETH 將高密度木材送上國際太空站接受六個月極端環境考驗"
+  },
+  {
+   "c": "fin",
+   "s": "Yahoo Finance",
+   "t": "暫停投資只有一個好理由，即便如此也要小心",
+   "pts": [
+    "在股市下跌期間暫停投資，風險不只一種。"
+   ],
+   "b": "在股市下跌期間暫停投資，風險不只一種。",
+   "u": "https://www.fool.com/investing/2026/12/05/there-s-only-1-good-reason-to-pause-investing-and-even-then-be-careful/?.tsrc=rss",
+   "p": "2026-12-05T06:31:02Z",
+   "o": "There's Only 1 Good Reason to Pause Investing -- and Even Then, Be Careful"
+  },
+  {
+   "c": "tech",
+   "s": "科技新報",
+   "t": "台灣富士軟片資訊推出新一代 A3 彩色多功能事務機",
+   "pts": [
+    "台灣富士軟片資訊推出新一代 A3 彩色多功能事務機 Apeos C7072 系列。",
+    "新系列協助企業整理與結構化合約、報價單、發票等紙本及電子資料。",
+    "機器列印溫度較前代降低 21°C，並獲 UL GREENGUARD 金級認證。",
+    "公司未來將透過 API 與 MCP 深化與 AI 代理及 SaaS 應用的整合。"
+   ],
+   "b": "台灣富士軟片資訊推出新一代 A3 彩色多功能事務機 Apeos C7072 系列。新系列協助企業整理與結構化合約、報價單、發票等紙本及電子資料。機器列印溫度較前代降低 21°C，並獲 UL GREENGUARD 金級認證。公司未來將透過 API 與 MCP 深化與 AI 代理及 SaaS 應用的整合。",
+   "u": "https://technews.tw/2026/12/05/fujifilm-taiwan-new-generation-a3-color-multifunction-printers/",
+   "p": "2026-12-05T06:00:43Z",
+   "o": "台灣富士軟片資訊推出新一代 A3 彩色多功能事務機"
+  },
+  {
+   "c": "fin",
+   "s": "Yahoo Finance",
+   "t": "巴菲特之後的波克夏股票",
+   "pts": [
+    "專家表示，尋找保守型投資的人或許適合波克夏。"
+   ],
+   "b": "專家表示，尋找保守型投資的人或許適合波克夏。",
+   "u": "https://finance.yahoo.com/m/11262bf6-00a0-32af-9f8b-f8dbec54560f/berkshire%E2%80%99s-stock-after.html?.tsrc=rss",
+   "p": "2026-12-05T03:32:00Z",
+   "o": "Berkshire’s Stock After Buffett"
+  },
+  {
+   "c": "pol",
+   "s": "WSJ",
+   "t": "遭控向烏克蘭兒童灌輸思想的北韓青少年營",
+   "pts": [
+    "有指控稱烏克蘭兒童被送往北韓的營隊，引發激烈的相互制裁與召回大使。"
+   ],
+   "b": "有指控稱烏克蘭兒童被送往北韓的營隊，引發激烈的相互制裁與召回大使。",
+   "u": "https://www.wsj.com/world/north-korea-youth-camp-ukraine-children-0ab4ed90?mod=rss_worldnews",
+   "p": "2026-12-05T03:00:00Z",
+   "o": "The North Korean Youth Retreat Accused of Indoctrinating Ukrainian Children"
+  },
+  {
+   "c": "fin",
+   "s": "Yahoo Finance",
+   "t": "道瓊期貨：S&P 500 跌破支撐、輝達延後提交季報，四檔股票位於買點區",
+   "pts": [
+    "輝達與 OpenAI 的消息週五重挫 AI 類股，主要指數幾乎抹去全週漲幅。"
+   ],
+   "b": "輝達與 OpenAI 的消息週五重挫 AI 類股，主要指數幾乎抹去全週漲幅。",
    "u": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures%3A-s%26p-500.html?.tsrc=rss",
-   "p": "2026-12-05T02:00:22+00:00",
-   "o": "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q Filing"
+   "p": "2026-12-05T02:58:01Z",
+   "o": "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q; Four Stocks In Buy Areas"
+  },
+  {
+   "c": "fin",
+   "s": "Yahoo Finance",
+   "t": "巴菲特認錯清空 IBM，抱住 1,000 股的 72 歲股東單日迎來 9% 漲幅",
+   "pts": [
+    "巴菲特承認看錯 IBM，並在 2018 年前出清全部持股。",
+    "持有 1,000 股的股東累計已領逾 8.5 萬美元股利，該股最近單日又漲 9%。"
+   ],
+   "b": "巴菲特承認看錯 IBM，並在 2018 年前出清全部持股。持有 1,000 股的股東累計已領逾 8.5 萬美元股利，該股最近單日又漲 9%。",
+   "u": "https://247wallst.com/investing/2026/12/04/warren-buffett-said-i-was-wrong-about-ibm-and-sold-every-share-a-72-year-old-who-kept-her-1000-shares-just-watched-them-jump-9-in-a-day-and-she-has-collected-85000-in-dividends/?.tsrc=rss",
+   "p": "2026-12-05T02:47:00Z",
+   "o": "Warren Buffett Said ‘I Was Wrong’ About IBM and Sold Every Share. A 72-Year-Old Who Kept Her 1,000 Shares Just Watched Them Jump 9% in a Day, and She Has Collected $85,000 in Dividends"
+  },
+  {
+   "c": "pol",
+   "s": "WSJ",
+   "t": "從黃仁勳證詞逐字稿得知的八件新事",
+   "pts": [
+    "輝達執行長黃仁勳本週稍早出席眾議院委員會的閉門訪談。"
+   ],
+   "b": "輝達執行長黃仁勳本週稍早出席眾議院委員會的閉門訪談。",
+   "u": "https://www.wsj.com/business/eight-new-things-we-learned-from-the-jensen-huang-testimony-transcript-972cf0d3?mod=rss_worldnews",
+   "p": "2026-12-05T02:27:00Z",
+   "o": "Eight New Things We Learned From the Jensen Huang Testimony Transcript"
+  },
+  {
+   "c": "fin",
+   "s": "Yahoo Finance",
+   "t": "Guardant Health 股票的報酬足以彌補波動嗎？",
+   "pts": [
+    "本則 RSS 簡述僅提供研究聯絡信箱，未說明文章內容。"
+   ],
+   "b": "本則 RSS 簡述僅提供研究聯絡信箱，未說明文章內容。",
+   "u": "https://www.trefis.com/stock/gh/articles/631297/is-guardant-health-stock-paying-you-enough-for-the-swings/2026-12-04?.tsrc=rss",
+   "p": "2026-12-05T02:20:41Z",
+   "o": "Is Guardant Health Stock Paying You Enough For The Swings?"
+  },
+  {
+   "c": "fin",
+   "s": "Yahoo Finance",
+   "t": "Cheniere Energy 將納入 S&P 500 指數",
+   "pts": [
+    "液化天然氣業者 Cheniere Energy 即將納入 S&P 500，追蹤指數的大型基金將進行再平衡。",
+    "隨基金依新成分股調整持股，預期帶來數十億美元的被動資金流動。",
+    "納入指數通常會提高個股的交易量與能見度。"
+   ],
+   "b": "液化天然氣業者 Cheniere Energy 即將納入 S&P 500，追蹤指數的大型基金將進行再平衡。隨基金依新成分股調整持股，預期帶來數十億美元的被動資金流動。納入指數通常會提高個股的交易量與能見度。",
+   "u": "https://finance.yahoo.com/markets/stocks/articles/cheniere-energy-lng-joins-p-021713229.html?.tsrc=rss",
+   "p": "2026-12-05T02:17:13Z",
+   "o": "Cheniere Energy (LNG) Joins The S&P 500 Index"
   },
   {
    "c": "tech",
@@ -62,7 +354,7 @@
    ],
    "b": "文章認為，把輝達當成國家冠軍企業對待，會讓美國更脆弱、AI 產業更不穩固。",
    "u": "https://www.wsj.com/tech/ai/nvidia-should-not-be-too-big-to-fail-d8e8faea?mod=rss_Technology",
-   "p": "2026-12-05T02:00:00+00:00",
+   "p": "2026-12-05T02:00:00Z",
    "o": "Nvidia Should Not Be Too Big to Fail"
   },
   {
@@ -75,7 +367,7 @@
    ],
    "b": "這位律師出身的執行長在金融危機後被視為穩健舵手。如今部分人認為，其謹慎作風正讓銀行付出代價。",
    "u": "https://www.wsj.com/finance/banking/bank-of-america-ceo-brian-moynihan-92863ef5?mod=rss_markets_main",
-   "p": "2026-12-05T02:00:00+00:00",
+   "p": "2026-12-05T02:00:00Z",
    "o": "Bank of America Investors Privately Ask if It’s Time for Brian Moynihan to Go"
   },
   {
@@ -87,7 +379,7 @@
    ],
    "b": "作者表示，這位投資傳奇本人比想像中更好奇、更渴望學習。",
    "u": "https://www.wsj.com/finance/investing/lessons-from-years-of-conversation-with-warren-buffett-4837a326?mod=rss_markets_main",
-   "p": "2026-12-05T02:00:00+00:00",
+   "p": "2026-12-05T02:00:00Z",
    "o": "Lessons From Years of Conversation With Warren Buffett"
   },
   {
@@ -99,23 +391,8 @@
    ],
    "b": "文章認為，把輝達當成國家冠軍企業對待，會讓美國更脆弱、AI 產業更不穩固。",
    "u": "https://www.wsj.com/tech/ai/nvidia-should-not-be-too-big-to-fail-d8e8faea?mod=rss_markets_main",
-   "p": "2026-12-05T02:00:00+00:00",
+   "p": "2026-12-05T02:00:00Z",
    "o": "Nvidia Should Not Be Too Big to Fail"
-  },
-  {
-   "c": "tech",
-   "s": "科技新報",
-   "t": "日本新創開發異體 iPS 細胞新藥，靠量產將單人製造成本壓低至 30 萬日圓",
-   "pts": [
-    "京都大學孵化的 Shinobi Therapeutics 計劃 2027 年在日本啟動相關開發。",
-    "候選藥物 NJA-201 為異體 iPS 細胞來源的 CAR-NK 細胞療法。",
-    "目標對象包括難治性紅斑性狼瘡與重症肌無力等患者。",
-    "公司盼以異體細胞量產降低成本，單人製造成本壓至 30 萬日圓。"
-   ],
-   "b": "京都大學孵化的 Shinobi Therapeutics 計劃 2027 年在日本啟動相關開發。候選藥物 NJA-201 為異體 iPS 細胞來源的 CAR-NK 細胞療法。目標對象包括難治性紅斑性狼瘡與重症肌無力等患者。公司盼以異體細胞量產降低成本，單人製造成本壓至 30 萬日圓。",
-   "u": "https://technews.tw/2026/12/05/japan-startup-to-trial-low-cost-ips-cell-therapy-for-autoimmune-disease/",
-   "p": "2026-12-05T01:30:37+00:00",
-   "o": "日本新創開發異體 iPS 細胞新藥，靠量產將單人製造成本壓低至 30 萬日圓"
   },
   {
    "c": "fin",
@@ -126,24 +403,8 @@
    ],
    "b": "這家 AI 晶片製造商表示，高層人際關係申報上的缺失，使過去的查核報告無法再被信賴。",
    "u": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645?mod=rss_markets_main",
-   "p": "2026-12-05T01:19:00+00:00",
+   "p": "2026-12-05T01:19:00Z",
    "o": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls"
-  },
-  {
-   "c": "tech",
-   "s": "科技新報",
-   "t": "董事會調查黃仁勳及出口管制違規疑雲，輝達延後發布季度財報",
-   "pts": [
-    "輝達表示因董事會調查黃仁勳及潛在出口管制違規，無法如期向 SEC 提交季報。",
-    "公司稱內控環境未能有效運作，高層未依行為準則申報人際關係。",
-    "輝達正重新評估部分運往台灣的產品出貨，以確保符合美國出口管制。",
-    "消息後盤後股價跌 2%，正常交易時段已下跌 8%。",
-    "公司計畫在 5 天延長期限內完成申報，投資人擔心是否需重編財報。"
-   ],
-   "b": "輝達表示因董事會調查黃仁勳及潛在出口管制違規，無法如期向 SEC 提交季報。公司稱內控環境未能有效運作，高層未依行為準則申報人際關係。輝達正重新評估部分運往台灣的產品出貨，以確保符合美國出口管制。消息後盤後股價跌 2%，正常交易時段已下跌 8%。公司計畫在 5 天延長期限內完成申報，投資人擔心是否需重編財報。",
-   "u": "https://finance.technews.tw/2026/12/05/nvidia-ceo-huang-sec/",
-   "p": "2026-12-05T01:06:47+00:00",
-   "o": "董事會調查黃仁勳及出口管制違規疑雲，輝達延後發布季度財報"
   },
   {
    "c": "fin",
@@ -158,7 +419,7 @@
    ],
    "b": "輝達表示因董事會調查黃仁勳及潛在出口管制違規，無法如期向 SEC 提交季報。公司稱內控環境未能有效運作，高層未依行為準則申報人際關係。輝達正重新評估部分運往台灣的產品出貨，以確保符合美國出口管制。消息後盤後股價跌 2%，正常交易時段已下跌 8%。公司計畫在 5 天延長期限內完成申報，投資人擔心是否需重編財報。",
    "u": "https://finance.technews.tw/2026/12/05/nvidia-ceo-huang-sec/",
-   "p": "2026-12-05T01:06:47+00:00",
+   "p": "2026-12-05T01:06:47Z",
    "o": "董事會調查黃仁勳及出口管制違規疑雲，輝達延後發布季度財報"
   },
   {
@@ -170,24 +431,8 @@
    ],
    "b": "簡述指出，這個主要目標數字背後是一場不尋常的賭注。",
    "u": "https://www.thestreet.com/investing/stocks/citigroup-2027-sp-500-target-fed-pivot?.tsrc=rss",
-   "p": "2026-12-05T01:03:00+00:00",
+   "p": "2026-12-05T01:03:00Z",
    "o": "Citi resets 2027 S&P 500 target, predicts second-half Fed pivot"
-  },
-  {
-   "c": "tech",
-   "s": "科技新報",
-   "t": "從「底片霸主」變身台積電關鍵盟友！富士軟片砸 50 億重押台灣，劍指全球半導體材料龍頭",
-   "pts": [
-    "台灣富士電子材料新竹湖口新廠 12 月 1 日竣工，樓地板面積逾 2.5 萬平方公尺。",
-    "富士自 2023 年起在台投入約 250 億日圓，第二期投資規模將超越第一期。",
-    "CMP 研磨液等核心產品在台產能擬提升至兩倍以上。",
-    "富士在銅製程 CMP 研磨液與負型顯影液市占全球第一。",
-    "新廠預計明年 4 月營運，副總統蕭美琴出席並強調台日合作韌性。"
-   ],
-   "b": "台灣富士電子材料新竹湖口新廠 12 月 1 日竣工，樓地板面積逾 2.5 萬平方公尺。富士自 2023 年起在台投入約 250 億日圓，第二期投資規模將超越第一期。CMP 研磨液等核心產品在台產能擬提升至兩倍以上。富士在銅製程 CMP 研磨液與負型顯影液市占全球第一。新廠預計明年 4 月營運，副總統蕭美琴出席並強調台日合作韌性。",
-   "u": "https://technews.tw/2026/12/05/fujifilm-aims-to-become-a-global-leader-in-cmp-slurries/",
-   "p": "2026-12-05T01:00:30+00:00",
-   "o": "從「底片霸主」變身台積電關鍵盟友！富士軟片砸 50 億重押台灣，劍指全球半導體材料龍頭"
   },
   {
    "c": "pol",
@@ -198,7 +443,7 @@
    ],
    "b": "黃仁勳的聽證會顯示，兩黨議員都希望把國安重新置於美中關係核心。",
    "u": "https://www.wsj.com/politics/policy/nvidia-china-us-relationship-ec968e6b?mod=rss_worldnews",
-   "p": "2026-12-05T01:00:00+00:00",
+   "p": "2026-12-05T01:00:00Z",
    "o": "The Nvidia Scandal Is Emboldening China Hawks—and Testing Trump’s Truce"
   },
   {
@@ -210,7 +455,7 @@
    ],
    "b": "一位把科技融入小說創作的作家主張：擁抱機器，否則就會落後。",
    "u": "https://www.wsj.com/arts-culture/books/the-literary-world-is-in-denial-about-ai-28dc0870?mod=rss_Technology",
-   "p": "2026-12-05T01:00:00+00:00",
+   "p": "2026-12-05T01:00:00Z",
    "o": "The Literary World Is in Denial About AI"
   },
   {
@@ -222,35 +467,8 @@
    ],
    "b": "儘管盤中多次震盪，主要指數本週收盤幾乎持平。",
    "u": "https://finance.yahoo.com/m/b9e906b6-1b42-3bf7-831d-2dec91d04d8e/review-%26-preview%3A-endless.html?.tsrc=rss",
-   "p": "2026-12-05T00:55:00+00:00",
+   "p": "2026-12-05T00:55:00Z",
    "o": "Review & Preview: Endless Volatility"
-  },
-  {
-   "c": "tech",
-   "s": "科技新報",
-   "t": "不只是功能受損，研究發現蛋白「站錯位」恐引發嚴重兒童癲癇",
-   "pts": [
-    "英國利物浦大學團隊發現 CDKL5 蛋白在神經細胞中的位置受特定機制控制。",
-    "只要改變其末端一個胺基酸，就足以大幅改變定位。",
-    "CDKL5 也與感應力學的 talin 蛋白互動，細胞力量可能參與調控。",
-    "研究為理解嚴重兒童癲癇與神經發育障礙提供新線索。"
-   ],
-   "b": "英國利物浦大學團隊發現 CDKL5 蛋白在神經細胞中的位置受特定機制控制。只要改變其末端一個胺基酸，就足以大幅改變定位。CDKL5 也與感應力學的 talin 蛋白互動，細胞力量可能參與調控。研究為理解嚴重兒童癲癇與神經發育障礙提供新線索。",
-   "u": "https://technews.tw/2026/12/05/research-pediatric-epilepsy-related-proteins/",
-   "p": "2026-12-05T00:30:53+00:00",
-   "o": "不只是功能受損，研究發現蛋白「站錯位」恐引發嚴重兒童癲癇"
-  },
-  {
-   "c": "tech",
-   "s": "科技新報",
-   "t": "大立光11月營收月減14.8%",
-   "pts": [
-    "大立光（3008）11 月合併營收 49.79 億元，較 10 月減少 14.8%。"
-   ],
-   "b": "大立光（3008）11 月合併營收 49.79 億元，較 10 月減少 14.8%。",
-   "u": "https://finance.technews.tw/2026/12/05/largan-3008-202611-financial-report/",
-   "p": "2026-12-05T00:10:03+00:00",
-   "o": "大立光11月營收月減14.8%"
   },
   {
    "c": "fin",
@@ -263,7 +481,7 @@
    ],
    "b": "2011 年巴菲特致電素未謀面的美銀執行長莫尼漢，隔天上午便投資 50 億美元。莫尼漢回顧這張信任票的意義，以及巴菲特作為長期投資人的原則。Nebraska Furniture Mart 的 Blumkin 分享始於一次握手的 43 年合作關係。",
    "u": "https://finance.yahoo.com/video/buffett-investor-poured-billions-big-000922626.html?.tsrc=rss",
-   "p": "2026-12-05T00:09:22+00:00",
+   "p": "2026-12-05T00:09:22Z",
    "o": "Buffett: The Investor who Poured Billions into Big Banks, Furniture Stores and Everything in Between"
   },
   {
@@ -275,7 +493,7 @@
    ],
    "b": "這架美軍戰機在荷姆茲海峽附近執行任務時墜落。",
    "u": "https://www.wsj.com/world/middle-east/f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-e500ba05?mod=rss_worldnews",
-   "p": "2026-12-05T00:03:00+00:00",
+   "p": "2026-12-05T00:03:00Z",
    "o": "F-16 Goes Down Near Iran, Pilot Rescued by Drone Boat"
   },
   {
@@ -291,7 +509,7 @@
    ],
    "b": "集邦指出 NAND Flash 現貨價 3 週內下跌逾 2 成，低價庫存正被拋售。原廠第三季獲利仍創高，南亞科毛利率達 8 成 6、單季 EPS 25.4 元。創見毛利率從第二季 77% 降至 56.5%，威剛降至 35.88%。十銓因轉向 AI 伺服器與工控客戶，毛利率逆勢升至 49.27%。業界早已預期 2027 年記憶體漲幅將大幅縮小。",
    "u": "https://finance.technews.tw/2026/12/05/memory-prices-supply-chain-profits-turning-point/",
-   "p": "2026-12-05T00:00:14+00:00",
+   "p": "2026-12-05T00:00:14Z",
    "o": "「隨便丟就賺五倍！」記憶體爆年底拋售潮、現貨 3 週跌逾 2 成，原廠與模組廠獲利神話開始分家"
   },
   {
@@ -304,222 +522,8 @@
    ],
    "b": "Flex 為客戶代工生產，包括 AI 資料中心的供電與散熱設備。其股價過去五年每年都打敗標普 500 指數。",
    "u": "https://www.trefis.com/stock/flex/articles/631032/could-flex-stock-s-market-beating-streak-be-luck/2026-12-04?.tsrc=rss",
-   "p": "2026-12-04T23:56:56+00:00",
+   "p": "2026-12-04T23:56:56Z",
    "o": "Could Flex Stock's Market-Beating Streak Be Luck?"
-  },
-  {
-   "c": "fin",
-   "s": "Yahoo Finance",
-   "t": "Stanley Black & Decker 的漲勢能事先看出嗎？",
-   "pts": [
-    "含股利計算，該股一年報酬約 65%，同期標普 500 約 10%。",
-    "漲勢源自營收幾乎未成長下，公司保留的獲利大幅增加。"
-   ],
-   "b": "含股利計算，該股一年報酬約 65%，同期標普 500 約 10%。漲勢源自營收幾乎未成長下，公司保留的獲利大幅增加。",
-   "u": "https://www.trefis.com/stock/swk/articles/631062/could-you-have-seen-swk-stock-s-run-coming/2026-12-04?.tsrc=rss",
-   "p": "2026-12-04T23:42:12+00:00",
-   "o": "Could You Have Seen SWK Stock's Run Coming?"
-  },
-  {
-   "c": "fin",
-   "s": "Yahoo Finance",
-   "t": "47 次下跌中，一次買進 SPY 有 38 次勝出",
-   "pts": [
-    "追蹤標普 500 的 SPY 較 10 月初的紀錄高點低約 5%。",
-    "歷史顯示一次投入通常年底較富有，分批投入主要換來較平穩的過程。"
-   ],
-   "b": "追蹤標普 500 的 SPY 較 10 月初的紀錄高點低約 5%。歷史顯示一次投入通常年底較富有，分批投入主要換來較平穩的過程。",
-   "u": "https://www.trefis.com/stock/spy/articles/631316/buying-spy-at-once-won-38-of-47-dips/2026-12-04?.tsrc=rss",
-   "p": "2026-12-04T23:36:11+00:00",
-   "o": "Buying SPY At Once Won 38 Of 47 Dips"
-  },
-  {
-   "c": "fin",
-   "s": "Yahoo Finance",
-   "t": "Cheniere Energy 與 Roivant 將於季度調整納入標普 500",
-   "pts": [
-    "消息公布後，Cheniere Energy 週五盤後上漲 4.7%。",
-    "同樣獲納入的 Roivant 盤後變動不大。"
-   ],
-   "b": "消息公布後，Cheniere Energy 週五盤後上漲 4.7%。同樣獲納入的 Roivant 盤後變動不大。",
-   "u": "https://finance.yahoo.com/markets/stocks/articles/cheniere-energy-roivant-sciences-set-231937563.html?.tsrc=rss",
-   "p": "2026-12-04T23:19:37+00:00",
-   "o": "Cheniere Energy, Roivant Sciences set to join S&P 500 in quarterly rebalance"
-  },
-  {
-   "c": "fin",
-   "s": "財經新報",
-   "t": "台積電亞利桑那州新廠動土，川普對魏哲家稱讚指全球權力與資源重返美國",
-   "pts": [
-    "川普與魏哲家 12 月 4 日出席鳳凰城第五座晶圓廠動土典禮。",
-    "川普稱總投資增至 3,650 億美元，但媒體查證 1,000 億美元是 7 月已宣布計畫。",
-    "亞利桑那整體投資仍為 2,650 億美元，規劃 12 座晶圓與封裝廠及研發中心。",
-    "第一座廠已量產，第二座預計 2027 年第三季量產。",
-    "庫克、蘇姿丰、陳福陽等出席，黃仁勳未到場。"
-   ],
-   "b": "川普與魏哲家 12 月 4 日出席鳳凰城第五座晶圓廠動土典禮。川普稱總投資增至 3,650 億美元，但媒體查證 1,000 億美元是 7 月已宣布計畫。亞利桑那整體投資仍為 2,650 億美元，規劃 12 座晶圓與封裝廠及研發中心。第一座廠已量產，第二座預計 2027 年第三季量產。庫克、蘇姿丰、陳福陽等出席，黃仁勳未到場。",
-   "u": "https://finance.technews.tw/2026/12/05/tsmc-breaks-ground-on-new-arizona-plant/",
-   "p": "2026-12-04T23:10:57+00:00",
-   "o": "台積電亞利桑那州新廠動土，川普對魏哲家稱讚指全球權力與資源重返美國"
-  },
-  {
-   "c": "fin",
-   "s": "Yahoo Finance",
-   "t": "12 月 4 日股市：UiPath 因第四季營收財測不如預期下挫",
-   "pts": [
-    "營收指引偏弱，引發投資人對需求與銷售週期的疑慮。"
-   ],
-   "b": "營收指引偏弱，引發投資人對需求與銷售週期的疑慮。",
-   "u": "https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-today-dec-4-uipath-falls-after-fourth-quarter-revenue-guidance-misses-expectations/?.tsrc=rss",
-   "p": "2026-12-04T23:10:03+00:00",
-   "o": "Stock Market Today, Dec. 4: UiPath Falls After Fourth-Quarter Revenue Guidance Misses Expectations"
-  },
-  {
-   "c": "fin",
-   "s": "Yahoo Finance",
-   "t": "比特幣為何持續下跌",
-   "pts": [
-    "外界日益擔心 AI 可能破解加密貨幣的加密技術。",
-    "比特幣跌破 5 萬美元，為 2024 年以來首次。"
-   ],
-   "b": "外界日益擔心 AI 可能破解加密貨幣的加密技術。比特幣跌破 5 萬美元，為 2024 年以來首次。",
-   "u": "https://www.fool.com/investing/2026/12/04/why-bitcoin-keeps-falling/?.tsrc=rss",
-   "p": "2026-12-04T23:05:02+00:00",
-   "o": "Why Bitcoin Keeps Falling"
-  },
-  {
-   "c": "fin",
-   "s": "Yahoo Finance",
-   "t": "Cheniere 與 Roivant 加入標普 500，這些股票退出",
-   "pts": [
-    "兩家公司將在今年最後一次季度成分股調整中納入標普 500。"
-   ],
-   "b": "兩家公司將在今年最後一次季度成分股調整中納入標普 500。",
-   "u": "https://finance.yahoo.com/m/16379c55-d02a-3fb9-9295-add8a5e9be6b/cheniere-energy-and-roivant.html?.tsrc=rss",
-   "p": "2026-12-04T23:04:00+00:00",
-   "o": "Cheniere Energy and Roivant Sciences to Join the S&P 500. These Stocks Are Leaving."
-  },
-  {
-   "c": "fin",
-   "s": "Yahoo Finance",
-   "t": "持有 Teck Resources 是否提高你的市場風險？",
-   "pts": [
-    "RSS 簡述僅提供研究聯絡方式，本則依標題呈現。"
-   ],
-   "b": "RSS 簡述僅提供研究聯絡方式，本則依標題呈現。",
-   "u": "https://www.trefis.com/stock/teck/articles/631352/is-teck-resources-stock-increasing-your-market-risk/2026-12-04?.tsrc=rss",
-   "p": "2026-12-04T23:03:41+00:00",
-   "o": "Is Teck Resources Stock Increasing Your Market Risk?"
-  },
-  {
-   "c": "fin",
-   "s": "Yahoo Finance",
-   "t": "標普指數季度調整：Cheniere 與 Roivant 納入標普 500",
-   "pts": [
-    "調整涵蓋標普 500、中型 400 與小型 600 指數。",
-    "變動將於 2026 年 12 月 21 日開盤前生效。"
-   ],
-   "b": "調整涵蓋標普 500、中型 400 與小型 600 指數。變動將於 2026 年 12 月 21 日開盤前生效。",
-   "u": "https://finance.yahoo.com/markets/stocks/articles/cheniere-energy-roivant-sciences-set-225900999.html?.tsrc=rss",
-   "p": "2026-12-04T22:59:00+00:00",
-   "o": "Cheniere Energy and Roivant Sciences Set to Join S&P 500; Others to Join S&P MidCap 400 and S&P SmallCap 600"
-  },
-  {
-   "c": "fin",
-   "s": "Yahoo Finance",
-   "t": "輝達走弱拖累標普與那指收低，量子安全風險壓抑比特幣",
-   "pts": [
-    "美國官員與科技公司呼籲升級網路防禦，衝擊加密貨幣類股。",
-    "比特幣價格跌至兩年低點。"
-   ],
-   "b": "美國官員與科技公司呼籲升級網路防禦，衝擊加密貨幣類股。比特幣價格跌至兩年低點。",
-   "u": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-lower-amid-nvidia-weakness-while-quantum-security-risks-weigh-on-bitcoin-nvda-tsla-ibm-ant-in-focus/cN5IOXGR9sN?.tsrc=rss",
-   "p": "2026-12-04T22:58:08+00:00",
-   "o": "S&P 500, Nasdaq End Lower Amid Nvidia Weakness, While Quantum Security Risks Weigh On Bitcoin — NVDA, TSLA, IBM, ANT In Focus"
-  },
-  {
-   "c": "fin",
-   "s": "Yahoo Finance",
-   "t": "巴菲特之後的波克夏股票",
-   "pts": [
-    "專家表示，尋找保守型投資的人或許適合波克夏。"
-   ],
-   "b": "專家表示，尋找保守型投資的人或許適合波克夏。",
-   "u": "https://finance.yahoo.com/m/11262bf6-00a0-32af-9f8b-f8dbec54560f/berkshire%E2%80%99s-stock-after.html?.tsrc=rss",
-   "p": "2026-12-04T22:50:00+00:00",
-   "o": "Berkshire’s Stock After Buffett"
-  },
-  {
-   "c": "pol",
-   "s": "WSJ",
-   "t": "評論｜國會可以在關稅上達成協議",
-   "pts": [
-    "評論主張國會應重掌貿易監督權，同時維護總統已談成的成功協議。"
-   ],
-   "b": "評論主張國會應重掌貿易監督權，同時維護總統已談成的成功協議。",
-   "u": "https://www.wsj.com/opinion/congress-can-make-a-deal-on-tariffs-fe7e4772?mod=rss_worldnews",
-   "p": "2026-12-04T22:49:00+00:00",
-   "o": "Opinion | Congress Can Make a Deal on Tariffs"
-  },
-  {
-   "c": "fin",
-   "s": "Yahoo Finance",
-   "t": "沾 SpaceX 光大漲 35%，分析師看還有 62% 上檔",
-   "pts": [
-    "本週股市專欄另整理 CIBC 12 月十大投資構想與分析師的金價看法。"
-   ],
-   "b": "本週股市專欄另整理 CIBC 12 月十大投資構想與分析師的金價看法。",
-   "u": "https://financialpost.com/investing/stock-rose-35-spacex-anointment-potential-upside/?.tsrc=rss",
-   "p": "2026-12-04T22:45:52+00:00",
-   "o": "This stock rose 35% on SpaceX anointment, with 62% potential upside, one analyst says"
-  },
-  {
-   "c": "fin",
-   "s": "WSJ",
-   "t": "評論｜數位愚人金的一課",
-   "pts": [
-    "評論認為加密技術面臨的風險，顯示建立比特幣儲備的愚蠢。"
-   ],
-   "b": "評論認為加密技術面臨的風險，顯示建立比特幣儲備的愚蠢。",
-   "u": "https://www.wsj.com/opinion/bitcoin-crypto-stockpile-donald-trump-nsa-4ae93b20?mod=rss_markets_main",
-   "p": "2026-12-04T22:38:00+00:00",
-   "o": "Opinion | A Lesson in Digital Fool’s Gold"
-  },
-  {
-   "c": "fin",
-   "s": "WSJ",
-   "t": "輝達錯過 SEC 申報期限，指內控有「重大缺失」",
-   "pts": [
-    "本期另提及一名飛行員與古巴的高空「恩怨」，以及波頓的刑期。"
-   ],
-   "b": "本期另提及一名飛行員與古巴的高空「恩怨」，以及波頓的刑期。",
-   "u": "https://www.wsj.com/us-news/nvidia-delays-quarterly-report-whats-news-12-04-2026-f683ee58?mod=rss_markets_main",
-   "p": "2026-12-04T22:27:00+00:00",
-   "o": "Nvidia Misses Key SEC Filing Deadline, Cites “Material Weakness” in Internal Controls"
-  },
-  {
-   "c": "fin",
-   "s": "Yahoo Finance",
-   "t": "12 月 4 日股市：Sandisk 無懼高盛下修目標價與競爭消息上漲",
-   "pts": [
-    "投資人同時權衡來自日本的新競爭與目標價下修。"
-   ],
-   "b": "投資人同時權衡來自日本的新競爭與目標價下修。",
-   "u": "https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-today-dec-4-sandisk-rises-despite-goldman-sachs-target-cut-and-competition-headlines/?.tsrc=rss",
-   "p": "2026-12-04T22:26:23+00:00",
-   "o": "Stock Market Today, Dec. 4: Sandisk Rises Despite Goldman Sachs Target Cut and Competition Headlines"
-  },
-  {
-   "c": "fin",
-   "s": "Yahoo Finance",
-   "t": "Cramer：投資人在近 30 歲前應承擔「大量風險」",
-   "pts": [
-    "他希望二十多歲族群大膽下注，同時警告退休族過度保守可能導致沒錢。"
-   ],
-   "b": "他希望二十多歲族群大膽下注，同時警告退休族過度保守可能導致沒錢。",
-   "u": "https://247wallst.com/investing/2026/12/04/jim-cramer-says-investors-should-take-tons-of-risk-until-their-late-20s/?.tsrc=rss",
-   "p": "2026-12-04T22:19:12+00:00",
-   "o": "Jim Cramer Says Investors Should Take “Tons of Risk” Until Their Late 20s"
   }
  ]
 }
