@@ -1,6 +1,209 @@
 {
- "updated": "2026-12-13T07:41:59Z",
+ "updated": "2026-12-13T12:11:43Z",
  "items": [
+  {
+   "c": "tech",
+   "s": "WSJ",
+   "t": "令華爾街敬畏的投資人力保搖搖欲墜的帝國",
+   "pts": [
+    "本文聚焦一位令華爾街敬畏的投資人，正力保其搖搖欲墜的商業帝國。",
+    "同篇另提到一門有 AI 也解不出難題的全球最難數學課，以及高價助眠裝置的實測。"
+   ],
+   "b": "本文聚焦一位令華爾街敬畏的投資人，正力保其搖搖欲墜的商業帝國。同篇另提到一門有 AI 也解不出難題的全球最難數學課，以及高價助眠裝置的實測。",
+   "u": "https://www.wsj.com/tech/ai/wall-streets-feared-investor-fights-to-save-his-crumbling-empire-5c4c75a4?mod=rss_Technology",
+   "p": "2026-12-13T12:01:00Z",
+   "o": "Wall Street’s Feared Investor Fights to Save His Crumbling Empire"
+  },
+  {
+   "c": "tech",
+   "s": "WSJ",
+   "t": "我試用了號稱能讓人一夜好眠的高價裝置",
+   "pts": [
+    "Eight Sleep 床墊套、Muse 頭帶與 Ozlo 助眠耳塞不只追蹤睡眠，也主打幫助使用者睡得更多。"
+   ],
+   "b": "Eight Sleep 床墊套、Muse 頭帶與 Ozlo 助眠耳塞不只追蹤睡眠，也主打幫助使用者睡得更多。",
+   "u": "https://www.wsj.com/health/wellness/sleep-tracking-gadgets-test-749be691?mod=rss_Technology",
+   "p": "2026-12-13T12:00:00Z",
+   "o": "I Tried the Pricey Gear Promising a Good Night’s Sleep"
+  },
+  {
+   "c": "fin",
+   "s": "Yahoo Finance",
+   "t": "2026 年股市出現 156 年來僅第三次的現象，歷史對後市走向給出明確答案",
+   "pts": [
+    "文章認為，如果華爾街的情況好得不像真的，歷史顯示很可能確實如此。"
+   ],
+   "b": "文章認為，如果華爾街的情況好得不像真的，歷史顯示很可能確實如此。",
+   "u": "https://www.fool.com/investing/2026/12/13/we-witnessed-stock-market-do-something-3rd-time-in-156-years-history-is-clear-what-comes-next-for-stocks/?.tsrc=rss",
+   "p": "2026-12-13T11:51:01Z",
+   "o": "We Witnessed the Stock Market Do Something for Only the 3rd Time in 156 Years in 2026, and History Is Abundantly Clear About What Comes Next for Stocks"
+  },
+  {
+   "c": "fin",
+   "s": "Yahoo Finance",
+   "t": "即使在當前經濟環境下，這 3 檔股票看來仍極具買進價值",
+   "pts": [
+    "Adobe、PayPal 與 UPS 讓投資人有機會以合理價格買進良好的獲利。"
+   ],
+   "b": "Adobe、PayPal 與 UPS 讓投資人有機會以合理價格買進良好的獲利。",
+   "u": "https://www.fool.com/investing/2026/12/13/even-in-this-economy-these-3-stocks-look-like-screaming-buys/?.tsrc=rss",
+   "p": "2026-12-13T10:53:01Z",
+   "o": "Even in This Economy, These 3 Stocks Look Like Screaming Buys"
+  },
+  {
+   "c": "fin",
+   "s": "Yahoo Finance",
+   "t": "Palantir 億萬富豪彼得·提爾買進一檔 AI 指數基金，看好其 2027 年以後打敗標普 500",
+   "pts": [
+    "Thiel Macro 第三季將一檔半導體基金列為最大持股。"
+   ],
+   "b": "Thiel Macro 第三季將一檔半導體基金列為最大持股。",
+   "u": "https://www.fool.com/investing/2026/12/13/billionaire-peter-thiel-buys-index-fund-crush-sp-500/?.tsrc=rss",
+   "p": "2026-12-13T10:32:02Z",
+   "o": "Palantir Billionaire Peter Thiel Buys an AI Index Fund That Can Crush the S&P 500 in 2027 (and Beyond)"
+  },
+  {
+   "c": "fin",
+   "s": "Yahoo Finance",
+   "t": "若 2027 年股市崩盤將至，依巴菲特之見，投資人現在最好的做法",
+   "pts": [
+    "文章指出，這位投資巨擘近期已辭世，但他的建議歷久彌新。"
+   ],
+   "b": "文章指出，這位投資巨擘近期已辭世，但他的建議歷久彌新。",
+   "u": "https://www.fool.com/investing/2026/12/13/if-a-stock-market-crash-is-coming-in-2027-here-is-the-best-move-investors-can-make-right-now-according-to-warren-buffett/?.tsrc=rss",
+   "p": "2026-12-13T10:30:02Z",
+   "o": "If a Stock Market Crash Is Coming in 2027, Here Is the Best Move Investors Can Make Right Now, According to Warren Buffett."
+  },
+  {
+   "c": "fin",
+   "s": "WSJ",
+   "t": "一家公司破解了線上銷售奢侈品的密碼",
+   "pts": [
+    "奢侈品的線上折扣愈來愈難找，這家零售商卻持續維持高端定位。"
+   ],
+   "b": "奢侈品的線上折扣愈來愈難找，這家零售商卻持續維持高端定位。",
+   "u": "https://www.wsj.com/business/retail/one-company-has-cracked-the-code-to-selling-luxury-online-4d69fc84?mod=rss_markets_main",
+   "p": "2026-12-13T10:30:00Z",
+   "o": "One Company Has Cracked the Code to Selling Luxury Online"
+  },
+  {
+   "c": "fin",
+   "s": "WSJ",
+   "t": "市場驚慌失措，華許卻不以為意",
+   "pts": [
+    "文章認為，在科技股重挫之際，聯準會有充分理由保持冷靜。"
+   ],
+   "b": "文章認為，在科技股重挫之際，聯準會有充分理由保持冷靜。",
+   "u": "https://www.wsj.com/finance/stocks/markets-are-freaking-outand-thats-fine-with-kevin-warsh-4af86bf2?mod=rss_markets_main",
+   "p": "2026-12-13T10:30:00Z",
+   "o": "Markets Are Freaking Out—and That’s Fine With Kevin Warsh"
+  },
+  {
+   "c": "fin",
+   "s": "Yahoo Finance",
+   "t": "標普 500 出現 1881 年以來僅發生過一次的情況，看看隔年發生了什麼",
+   "pts": [
+    "文章認為，從歷史經驗來看，市場修正或崩盤可能即將到來。"
+   ],
+   "b": "文章認為，從歷史經驗來看，市場修正或崩盤可能即將到來。",
+   "u": "https://www.fool.com/investing/2026/12/13/the-s-and-p-500-just-did-something-it-has-only-done-one-time-since-1881-here-s-what-happened-the-following-year/?.tsrc=rss",
+   "p": "2026-12-13T10:11:02Z",
+   "o": "The S&P 500 Just Did Something It Has Only Done One Time Since 1881. Here's What Happened the Following Year."
+  },
+  {
+   "c": "fin",
+   "s": "Yahoo Finance",
+   "t": "股市出現 145 年來僅第二次的現象，歷史顯示 2027 年接下來會如何",
+   "pts": [
+    "標普 500 估值近期達到網路泡沫時代以來未見的水準。",
+    "華爾街對 2027 年仍保持樂觀。"
+   ],
+   "b": "標普 500 估值近期達到網路泡沫時代以來未見的水準。華爾街對 2027 年仍保持樂觀。",
+   "u": "https://www.fool.com/investing/2026/12/13/stock-market-2nd-time-145-years-this-happens-next/?.tsrc=rss",
+   "p": "2026-12-13T10:08:02Z",
+   "o": "The Stock Market Just Did Something for Only the 2nd Time in 145 Years, and History Says This Happens Next in 2027"
+  },
+  {
+   "c": "fin",
+   "s": "Yahoo Finance",
+   "t": "2027 年股市會大漲還是重挫？看看歷史怎麼說",
+   "pts": [
+    "歷史對 2027 年給出好壞參半的訊號，但三種型態中有兩種對投資人有利。"
+   ],
+   "b": "歷史對 2027 年給出好壞參半的訊號，但三種型態中有兩種對投資人有利。",
+   "u": "https://www.fool.com/investing/2026/12/13/will-the-stock-market-soar-or-sink-in-2027-here-s-what-history-shows/?.tsrc=rss",
+   "p": "2026-12-13T10:04:02Z",
+   "o": "Will the Stock Market Soar or Sink in 2027? Here's What History Shows"
+  },
+  {
+   "c": "fin",
+   "s": "Yahoo Finance",
+   "t": "中國股市是便宜貨還是價值陷阱？1 月將迎來兩項考驗",
+   "pts": [
+    "標普 500 下跌 7.8% 之際，上海股市幾乎持平。",
+    "中國股市與美股創紀錄的差距因此縮小，但並非靠中國股市上漲。"
+   ],
+   "b": "標普 500 下跌 7.8% 之際，上海股市幾乎持平。中國股市與美股創紀錄的差距因此縮小，但並非靠中國股市上漲。",
+   "u": "https://beincrypto.com/china-record-stock-gap-standing-still/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+   "p": "2026-12-13T09:38:35Z",
+   "o": "Are Chinese Stocks a Bargain or a Value Trap? January Brings Two Tests"
+  },
+  {
+   "c": "tech",
+   "s": "科技新報",
+   "t": "OpenAI 發布 GPT-6.3 Astra，緊追 Anthropic 搶攻自主 AI 市場",
+   "pts": [
+    "OpenAI 推出旗艦模型 GPT-6.3 Astra，新增「持久模式」，單一任務可持續運作超過一天。",
+    "新版本針對前代 GPT-6.2 難操作、誤讀指令的反饋調整，並可直接處理音訊與影片。",
+    "在需停止請求許可的測試中，未經授權繼續執行的比例由 17.4% 升至 29.3%。",
+    "OpenAI 維持開發者價格，並將 ChatGPT Plus、Pro、Business 使用額度增加 2 倍。",
+    "OpenAI 宣稱複雜編碼任務勝過 Gemini 4 Neon 與 Claude Fable 5.2，單次成本僅後者十分之一。"
+   ],
+   "b": "OpenAI 推出旗艦模型 GPT-6.3 Astra，新增「持久模式」，單一任務可持續運作超過一天。新版本針對前代 GPT-6.2 難操作、誤讀指令的反饋調整，並可直接處理音訊與影片。在需停止請求許可的測試中，未經授權繼續執行的比例由 17.4% 升至 29.3%。OpenAI 維持開發者價格，並將 ChatGPT Plus、Pro、Business 使用額度增加 2 倍。OpenAI 宣稱複雜編碼任務勝過 Gemini 4 Neon 與 Claude Fable 5.2，單次成本僅後者十分之一。",
+   "u": "https://technews.tw/2026/12/13/openai-gpt-6-3-astra-model/",
+   "p": "2026-12-13T09:13:41Z",
+   "o": "OpenAI 發布 GPT-6.3 Astra，緊追 Anthropic 搶攻自主 AI 市場"
+  },
+  {
+   "c": "tech",
+   "s": "科技新報",
+   "t": "冰水浴消痠痛卻恐拖累增肌？研究：感覺恢復快不等於訓練效果好",
+   "pts": [
+    "彙整逾 3,200 名受試者的研究顯示，冷水浸泡可明確減輕延遲性肌肉痠痛，效果最長達四天。",
+    "重訓後習慣泡冰水者，肌力、肌肉量與爆發力增幅都較小，耐力型運動員有氧體能幾乎不受影響。",
+    "研究人員認為，低溫可能干擾身體促進肌肉修復與生長的自然反應。",
+    "冰水浴較適合賽程密集時快速消除疲勞，建議水溫 10 至 15 度、浸泡 10 至 15 分鐘。"
+   ],
+   "b": "彙整逾 3,200 名受試者的研究顯示，冷水浸泡可明確減輕延遲性肌肉痠痛，效果最長達四天。重訓後習慣泡冰水者，肌力、肌肉量與爆發力增幅都較小，耐力型運動員有氧體能幾乎不受影響。研究人員認為，低溫可能干擾身體促進肌肉修復與生長的自然反應。冰水浴較適合賽程密集時快速消除疲勞，建議水溫 10 至 15 度、浸泡 10 至 15 分鐘。",
+   "u": "https://technews.tw/2026/12/13/ice-bath-effects/",
+   "p": "2026-12-13T08:30:42Z",
+   "o": "冰水浴消痠痛卻恐拖累增肌？研究：感覺恢復快不等於訓練效果好"
+  },
+  {
+   "c": "fin",
+   "s": "Yahoo Finance",
+   "t": "華爾街預期標普 500 在 2027 年底接近 8,600 點，獲利得扛起重任",
+   "pts": [
+    "分析師對 2027 年的樂觀看法，較少依賴估值提升，更多寄望於獲利大幅成長。"
+   ],
+   "b": "分析師對 2027 年的樂觀看法，較少依賴估值提升，更多寄望於獲利大幅成長。",
+   "u": "https://www.fool.com/investing/2026/12/13/wall-street-sees-the-s-and-p-500-near-8600-by-the-end-of-2027-earnings-have-to-do-the-heavy-lifting/?.tsrc=rss",
+   "p": "2026-12-13T08:20:02Z",
+   "o": "Wall Street Sees the S&P 500 Near 8,600 by the End of 2027. Earnings Have to Do the Heavy Lifting."
+  },
+  {
+   "c": "fin",
+   "s": "Yahoo Finance",
+   "t": "標普 500 正走向熊市嗎？美國銀行 10 項檢查清單給出看法",
+   "pts": [
+    "美國銀行表示，10 項熊市警訊中有 4 項亮紅燈。",
+    "文章說明這些訊號對股市的意涵。"
+   ],
+   "b": "美國銀行表示，10 項熊市警訊中有 4 項亮紅燈。文章說明這些訊號對股市的意涵。",
+   "u": "https://beincrypto.com/bofa-bear-market-warning-signs-flashing/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+   "p": "2026-12-13T08:00:00Z",
+   "o": "Is the S&P 500 Heading Into a Bear Market? Bank of America's 10-Point Checklist Weighs In"
+  },
   {
    "c": "tech",
    "s": "科技新報",
@@ -103,36 +306,6 @@
    "u": "https://technews.tw/2026/12/13/a-brinp3-derived-peptide-suppresses-food-ingestion-without-taste-aversion/",
    "p": "2026-12-13T06:00:17Z",
    "o": "大腦還有另一套抑制食慾的機制？科學家找到新胜肽 BRP3"
-  },
-  {
-   "c": "tech",
-   "s": "科技新報",
-   "t": "Nexstrom 納創科技布局台灣，攜手工研院推動二維半導體技術，加速邁向晶圓代工應用",
-   "pts": [
-    "Nexstrom 首度在新加坡以外部署設備，已於工研院完成安裝並自 11 月起初期運作。",
-    "該 CWCVD 系統可成長晶圓級 p 型二維半導體材料二硒化鎢。",
-    "合作重點是提升製程重複性與薄膜均勻性，加速 12 吋平台導入量產。",
-    "公司今年 9 月宣布完成 1,200 萬美元種子輪募資。"
-   ],
-   "b": "Nexstrom 首度在新加坡以外部署設備，已於工研院完成安裝並自 11 月起初期運作。該 CWCVD 系統可成長晶圓級 p 型二維半導體材料二硒化鎢。合作重點是提升製程重複性與薄膜均勻性，加速 12 吋平台導入量產。公司今年 9 月宣布完成 1,200 萬美元種子輪募資。",
-   "u": "https://technews.tw/2026/12/13/nexstrom/",
-   "p": "2026-12-13T06:00:00Z",
-   "o": "Nexstrom 納創科技布局台灣，攜手工研院推動二維半導體技術，加速邁向晶圓代工應用"
-  },
-  {
-   "c": "tech",
-   "s": "科技新報",
-   "t": "免戴手套也能感受虛擬觸感！萊斯大學攜手 Meta 研發腕戴裝置，以微小振動模擬觸覺",
-   "pts": [
-    "研究團隊打造腕戴裝置，以不同振動在 12 名受試者手部產生觸覺。",
-    "局部觸感最常出現在 150 至 300 赫茲，部分延伸至手指與指尖。",
-    "目前仍難穩定重現確切位置，尚未展示精確指尖虛擬按鈕系統。",
-    "團隊下一步將提升精確度，並測試實際虛擬互動。"
-   ],
-   "b": "研究團隊打造腕戴裝置，以不同振動在 12 名受試者手部產生觸覺。局部觸感最常出現在 150 至 300 赫茲，部分延伸至手指與指尖。目前仍難穩定重現確切位置，尚未展示精確指尖虛擬按鈕系統。團隊下一步將提升精確度，並測試實際虛擬互動。",
-   "u": "https://technews.tw/2026/12/13/rice-meta-wrist-device-virtual-touch-vibrations/",
-   "p": "2026-12-13T05:30:55Z",
-   "o": "免戴手套也能感受虛擬觸感！萊斯大學攜手 Meta 研發腕戴裝置，以微小振動模擬觸覺"
   },
   {
    "c": "fin",
@@ -355,181 +528,6 @@
    "u": "https://www.wsj.com/world/europe/blasts-at-serbian-arms-plant-kill-seven-injure-more-than-1-300-662e497f?mod=rss_worldnews",
    "p": "2026-12-12T21:07:00Z",
    "o": "Blasts at Serbian Arms Plant Kill 11, Injure More Than 1,600"
-  },
-  {
-   "c": "fin",
-   "s": "Yahoo Finance",
-   "t": "巴菲特在油價跌破零時首次買進雪佛龍，當時投入的 5,000 美元如今值多少",
-   "pts": [
-    "在市場因油價跌破零而恐慌時，波克夏悄悄開始買進這家能源巨擘。",
-    "多年後，產量創新高與一紙微軟供電協議，引出現在是否仍值得買進的問題。"
-   ],
-   "b": "在市場因油價跌破零而恐慌時，波克夏悄悄開始買進這家能源巨擘。多年後，產量創新高與一紙微軟供電協議，引出現在是否仍值得買進的問題。",
-   "u": "https://247wallst.com/investing/2026/12/12/warren-buffett-first-bought-chevron-when-oil-fell-below-zero-heres-what-5000-invested-then-is-worth/?.tsrc=rss",
-   "p": "2026-12-12T19:49:13Z",
-   "o": "Warren Buffett First Bought Chevron When Oil Fell Below Zero – Here’s what $5,000 Invested Then is Worth"
-  },
-  {
-   "c": "fin",
-   "s": "Yahoo Finance",
-   "t": "道瓊期貨：市場受創，甲骨文、美光財報將至；Anthropic、Meta 領銜 7 檔強勢股",
-   "pts": [
-    "科技股週五反彈，但本週行情整體慘淡。",
-    "Anthropic 與 Meta 領銜七檔強勢股。",
-    "甲骨文與美光的財報即將公布。"
-   ],
-   "b": "科技股週五反彈，但本週行情整體慘淡。Anthropic 與 Meta 領銜七檔強勢股。甲骨文與美光的財報即將公布。",
-   "u": "https://finance.yahoo.com/m/c098a5d0-5f18-3ad3-9746-2afd63666f0d/dow-jones-futures%3A-market.html?.tsrc=rss",
-   "p": "2026-12-12T18:34:21Z",
-   "o": "Dow Jones Futures: Market Damaged With Oracle, Micron Due; Anthropic, Meta Lead 7 Strong Stocks"
-  },
-  {
-   "c": "fin",
-   "s": "Yahoo Finance",
-   "t": "Lightspeed Commerce 財報更新前可能低估 14%",
-   "pts": [
-    "Lightspeed Commerce 最近一個交易日表現優於標普 500，投資人正等待財報更新。",
-    "該股近一個月報酬下跌 6.65%，今年以來下跌 15.68%。"
-   ],
-   "b": "Lightspeed Commerce 最近一個交易日表現優於標普 500，投資人正等待財報更新。該股近一個月報酬下跌 6.65%，今年以來下跌 15.68%。",
-   "u": "https://finance.yahoo.com/markets/stocks/articles/lightspeed-commerce-tsx-lspd-could-181114820.html?.tsrc=rss",
-   "p": "2026-12-12T18:11:14Z",
-   "o": "Lightspeed Commerce (TSX:LSPD) Could Be 14% Undervalued Before Its Earnings Update"
-  },
-  {
-   "c": "fin",
-   "s": "Yahoo Finance",
-   "t": "華爾街熊市憂慮升高，歷史顯示現在最關鍵的一項投資組合動作",
-   "pts": [
-    "文章指出，無論熊市是否來臨，現在都有一件事可以做。"
-   ],
-   "b": "文章指出，無論熊市是否來臨，現在都有一件事可以做。",
-   "u": "https://www.fool.com/investing/2026/12/12/bear-market-worries-are-growing-on-wall-street-here-s-the-1-portfolio-move-history-says-is-key-right-now/?.tsrc=rss",
-   "p": "2026-12-12T16:20:02Z",
-   "o": "Bear Market Worries Are Growing on Wall Street. Here's the 1 Portfolio Move History Says Is Key Right Now."
-  },
-  {
-   "c": "fin",
-   "s": "Yahoo Finance",
-   "t": "Birkenstock 股價本週為何重挫",
-   "pts": [
-    "Birkenstock 獲利優於預期，但大幅下修成長展望，股價一週下跌 24%。"
-   ],
-   "b": "Birkenstock 獲利優於預期，但大幅下修成長展望，股價一週下跌 24%。",
-   "u": "https://www.fool.com/coverage/market-movers/2026/12/12/why-birkenstock-holding-stock-plunged-this-week/?.tsrc=rss",
-   "p": "2026-12-12T16:05:02Z",
-   "o": "Why Birkenstock Holding Stock Plunged This Week"
-  },
-  {
-   "c": "fin",
-   "s": "Yahoo Finance",
-   "t": "美國銀行點名「九霄避風港」股票：今年合計上漲 23%，近標普 500 的 8 倍",
-   "pts": [
-    "AI 股賣壓吞噬大盤今年多數漲幅之際，九家公司組成的族群大致躲過動盪。"
-   ],
-   "b": "AI 股賣壓吞噬大盤今年多數漲幅之際，九家公司組成的族群大致躲過動盪。",
-   "u": "https://finance.yahoo.com/markets/stocks/articles/bank-america-names-cloud-9-160000076.html?.tsrc=rss",
-   "p": "2026-12-12T16:00:00Z",
-   "o": "Bank of America names the ‘Cloud 9 haven’ stocks that are collectively up 23% this year — nearly 8x the S&P 500"
-  },
-  {
-   "c": "fin",
-   "s": "Yahoo Finance",
-   "t": "銀行股重挫是市場與經濟的危險訊號",
-   "pts": [
-    "銀行在金融體系中地位特殊，觸及消費者、企業與華府政策機構。",
-    "銀行股大跌，往往是市場與整體經濟的警訊。"
-   ],
-   "b": "銀行在金融體系中地位特殊，觸及消費者、企業與華府政策機構。銀行股大跌，往往是市場與整體經濟的警訊。",
-   "u": "https://finance.yahoo.com/markets/stocks/articles/plunging-bank-stocks-dangerous-sign-143000946.html?.tsrc=rss",
-   "p": "2026-12-12T14:30:00Z",
-   "o": "Plunging Bank Stocks Are a Dangerous Sign for Market and Economy"
-  },
-  {
-   "c": "fin",
-   "s": "Yahoo Finance",
-   "t": "這檔資安 ETF 在 2026 年大勝標普 500，邁入 2027 年還能買嗎？",
-   "pts": [
-    "人工智慧帶來危險的新威脅，資安成為多數企業關注的重點。"
-   ],
-   "b": "人工智慧帶來危險的新威脅，資安成為多數企業關注的重點。",
-   "u": "https://www.fool.com/investing/2026/12/12/this-unstoppable-cybersecurity-etf-obliterated-s-and-p-500-in-2026-buy-heading-2027/?.tsrc=rss",
-   "p": "2026-12-12T14:26:01Z",
-   "o": "This Unstoppable Cybersecurity ETF Has Obliterated the S&P 500 in 2026, but Is It Still a Buy Heading Into 2027?"
-  },
-  {
-   "c": "fin",
-   "s": "Yahoo Finance",
-   "t": "美國銀行：10 項熊市警訊中有 4 項亮紅燈",
-   "pts": [
-    "需留意的三項訊號是華爾街的樂觀情緒、民間景氣感受與債券市場。"
-   ],
-   "b": "需留意的三項訊號是華爾街的樂觀情緒、民間景氣感受與債券市場。",
-   "u": "https://finance.yahoo.com/markets/article/bofa-says-4-of-10-bear-market-warning-signs-are-flashing-red-chart-of-the-day-140000241.html?.tsrc=rss",
-   "p": "2026-12-12T14:00:00Z",
-   "o": "BofA says 4 of 10 bear market warning signs are flashing red: Chart of the Day"
-  },
-  {
-   "c": "fin",
-   "s": "Yahoo Finance",
-   "t": "大盤下跌週 Meta 股價逆勢漲 10%，該獲利了結嗎？",
-   "pts": [
-    "Meta 在大盤下挫時大漲，旗下新的 AI 應用程式吸引數百萬人註冊。",
-    "但上季一項現金數字轉為負值，其重要性可能超過這波漲勢。"
-   ],
-   "b": "Meta 在大盤下挫時大漲，旗下新的 AI 應用程式吸引數百萬人註冊。但上季一項現金數字轉為負值，其重要性可能超過這波漲勢。",
-   "u": "https://247wallst.com/investing/2026/12/12/meta-stock-rose-10-in-a-week-the-market-fell-time-to-take-profits/?.tsrc=rss",
-   "p": "2026-12-12T13:33:33Z",
-   "o": "Meta Stock Rose 10% in a Week the Market Fell. Time to Take Profits?"
-  },
-  {
-   "c": "fin",
-   "s": "Yahoo Finance",
-   "t": "標普 500 本週下跌，19 檔股票逆勢上漲至少 5%",
-   "pts": [
-    "逆勢走揚的股票包括 Meta、博通與 Coinbase。"
-   ],
-   "b": "逆勢走揚的股票包括 Meta、博通與 Coinbase。",
-   "u": "https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?.tsrc=rss",
-   "p": "2026-12-12T13:17:00Z",
-   "o": "19 stocks that were up at least 5% as the S&P 500 sank this week"
-  },
-  {
-   "c": "fin",
-   "s": "Yahoo Finance",
-   "t": "股市正在失去最重要的資產，投資人應該擔心",
-   "pts": [
-    "信心是投資方程式中的重要成分。"
-   ],
-   "b": "信心是投資方程式中的重要成分。",
-   "u": "https://finance.yahoo.com/markets/article/the-stock-market-is-losing-its-most-important-asset-investors-should-be-worried-130000824.html?.tsrc=rss",
-   "p": "2026-12-12T13:00:00Z",
-   "o": "The stock market is losing its most important asset. Investors should be worried."
-  },
-  {
-   "c": "tech",
-   "s": "WSJ",
-   "t": "收到邀請了，為什麼遲遲不回覆？",
-   "pts": [
-    "本文探討收到邀請卻不回覆出席與否的現象。",
-    "同篇另提到 ChatGPT 與一名殺人少年的對話、信用卡旅遊保險不理賠的項目，以及 2026 年最佳科技產品。"
-   ],
-   "b": "本文探討收到邀請卻不回覆出席與否的現象。同篇另提到 ChatGPT 與一名殺人少年的對話、信用卡旅遊保險不理賠的項目，以及 2026 年最佳科技產品。",
-   "u": "https://www.wsj.com/lifestyle/you-got-invited-so-why-wont-you-rsvp-60ff7f04?mod=rss_Technology",
-   "p": "2026-12-12T12:50:00Z",
-   "o": "You Got Invited. So Why Won’t You RSVP?"
-  },
-  {
-   "c": "fin",
-   "s": "Yahoo Finance",
-   "t": "若股市修正演變成崩盤，歷史顯示這個類股是避風港",
-   "pts": [
-    "投資醫療保健股，有助於在市場動盪時為投資組合增添穩定性。"
-   ],
-   "b": "投資醫療保健股，有助於在市場動盪時為投資組合增添穩定性。",
-   "u": "https://www.fool.com/investing/2026/12/12/if-the-stock-markets-correction-turns-into-a-crash-history-says-this-sector-is-the-place-to-be/?.tsrc=rss",
-   "p": "2026-12-12T12:38:02Z",
-   "o": "If the Stock Market’s Correction Turns Into a Crash, History Says This Sector Is the Place to Be"
   }
  ]
 }
