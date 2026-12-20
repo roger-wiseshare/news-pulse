@@ -1,9 +1,418 @@
 {
- "updated": "2026-12-20T01:11:08.000Z",
+ "updated": "2026-12-20T12:12:06.000Z",
  "items": [
+  {
+   "c": "fin",
+   "s": "WSJ",
+   "t": "川普和平出招引發俄羅斯新勢力範圍疑慮",
+   "pts": [
+    "川普的和平提議引起外界擔憂俄羅斯可能形成新的勢力範圍。",
+    "同期內容另有記者讓AI代理管理投資組合的實測，以及肉品業者為何錯過美國蛋白質熱潮。"
+   ],
+   "b": "川普的和平提議引起外界擔憂俄羅斯可能形成新的勢力範圍。同期內容另有記者讓AI代理管理投資組合的實測，以及肉品業者為何錯過美國蛋白質熱潮。",
+   "u": "https://www.wsj.com/finance/investing/trumps-peace-gambit-raises-fears-of-a-new-russian-sphere-of-influence-c97bc4e4?mod=rss_markets_main",
+   "p": "2026-12-20T12:02:00.000Z",
+   "o": "Trump’s Peace Gambit Raises Fears of a New Russian Sphere of Influence"
+  },
+  {
+   "c": "fin",
+   "s": "Yahoo Finance",
+   "t": "股市出現1870年代以來僅第三次的罕見現象，歷史透露下一步",
+   "pts": [
+    "文章認為，當股市表現好得不像真的時，往往確實如此。"
+   ],
+   "b": "文章認為，當股市表現好得不像真的時，往往確實如此。",
+   "u": "https://www.fool.com/investing/2026/12/20/stock-market-did-something-exceptionally-rare-only-3rd-time-since-1870s-history-makes-clear-what-next-for-stocks/?.tsrc=rss",
+   "p": "2026-12-20T11:51:01.000Z",
+   "o": "The Stock Market Did Something Exceptionally Rare -- Only the 3rd Time Since the 1870s -- and History Makes Clear What's Next for Stocks"
+  },
+  {
+   "c": "fin",
+   "s": "Yahoo Finance",
+   "t": "出口管制成AI最熱議題：本週觀察重點",
+   "pts": [
+    "聖誕節前一週行事曆雖清淡，但波動中回升的股市仍有許多需要關注的事。"
+   ],
+   "b": "聖誕節前一週行事曆雖清淡，但波動中回升的股市仍有許多需要關注的事。",
+   "u": "https://finance.yahoo.com/markets/article/export-controls-are-the-new-hottest-issue-in-ai-what-to-watch-this-week-110000347.html?.tsrc=rss",
+   "p": "2026-12-20T11:00:00.000Z",
+   "o": "Export controls are the new hottest issue in AI: What to watch this week"
+  },
+  {
+   "c": "pol",
+   "s": "WSJ",
+   "t": "這些事物定義了2026年的文化，你記得幾樣？",
+   "pts": [
+    "《華爾街日報》推出小測驗，考驗讀者是否記得今年爆紅的糕點、注射療程與腕錶。"
+   ],
+   "b": "《華爾街日報》推出小測驗，考驗讀者是否記得今年爆紅的糕點、注射療程與腕錶。",
+   "u": "https://www.wsj.com/lifestyle/2026-year-in-culture-objects-quiz-d1455888?mod=rss_worldnews",
+   "p": "2026-12-20T10:30:00.000Z",
+   "o": "These Objects Defined Culture in 2026. How Many Do You Remember?"
+  },
+  {
+   "c": "pol",
+   "s": "WSJ",
+   "t": "向美國人推銷以色列爭議最大土地上的房屋",
+   "pts": [
+    "經過篩選的客廳說明會，為美國買家提供進入屯墾社區的順暢購屋管道。",
+    "此舉在美國多個城市引發抗議與禁止的呼聲。"
+   ],
+   "b": "經過篩選的客廳說明會，為美國買家提供進入屯墾社區的順暢購屋管道。此舉在美國多個城市引發抗議與禁止的呼聲。",
+   "u": "https://www.wsj.com/us-news/the-push-for-americans-to-buy-homes-on-israels-most-contested-land-5dfbb6bc?mod=rss_worldnews",
+   "p": "2026-12-20T10:30:00.000Z",
+   "o": "The Push for Americans to Buy Homes on Israel’s Most Contested Land"
+  },
+  {
+   "c": "tech",
+   "s": "WSJ",
+   "t": "AI業者的世俗冬至聚會：節慶歡樂與滅絕恐懼交織",
+   "pts": [
+    "今年的活動出現末日聖歌、一隻老鼠布偶，以及一絲希望。"
+   ],
+   "b": "今年的活動出現末日聖歌、一隻老鼠布偶，以及一絲希望。",
+   "u": "https://www.wsj.com/tech/ai/secular-solstice-ai-anthropic-openai-38ea7398?mod=rss_Technology",
+   "p": "2026-12-20T10:30:00.000Z",
+   "o": "AI Employees Mix Holiday Cheer and Extinction Fears at Secular Solstice"
+  },
+  {
+   "c": "tech",
+   "s": "WSJ",
+   "t": "Artex如何成為全球駭客的開源武器",
+   "pts": [
+    "網名Autumn-27的研究者開發Artex，原本用來協助企業找出網路漏洞。",
+    "如今駭客利用它入侵銀行與保險公司。"
+   ],
+   "b": "網名Autumn-27的研究者開發Artex，原本用來協助企業找出網路漏洞。如今駭客利用它入侵銀行與保險公司。",
+   "u": "https://www.wsj.com/tech/cybersecurity/how-artex-became-the-open-source-weapon-for-global-hackers-543613fc?mod=rss_Technology",
+   "p": "2026-12-20T10:30:00.000Z",
+   "o": "How Artex Became the Open-Source Weapon for Global Hackers"
+  },
+  {
+   "c": "fin",
+   "s": "WSJ",
+   "t": "Nike重振之路仍前景未明",
+   "pts": [
+    "這家運動用品公司著眼於最終的業績翻轉，但計畫缺乏細節。"
+   ],
+   "b": "這家運動用品公司著眼於最終的業績翻轉，但計畫缺乏細節。",
+   "u": "https://www.wsj.com/business/retail/nikes-comeback-remains-a-shot-in-the-dark-a8204beb?mod=rss_markets_main",
+   "p": "2026-12-20T10:30:00.000Z",
+   "o": "Nike’s Comeback Remains a Shot in the Dark"
+  },
+  {
+   "c": "fin",
+   "s": "Yahoo Finance",
+   "t": "投資人2027年應停止追逐下一檔熱門股",
+   "pts": [
+    "文章主張2027年投資人該回歸基本面。"
+   ],
+   "b": "文章主張2027年投資人該回歸基本面。",
+   "u": "https://finance.yahoo.com/markets/article/investors-need-to-stop-chasing-the-next-hot-stock-in-2027-103000242.html?.tsrc=rss",
+   "p": "2026-12-20T10:30:00.000Z",
+   "o": "Investors need to stop chasing the next hot stock in 2027"
+  },
   {
    "c": "tech",
    "s": "科技新報",
+   "t": "施崇棠為黃仁勳抱屈：水能載舟，也能覆舟",
+   "pts": [
+    "華碩董事長施崇棠表示，對Nvidia執行長黃仁勳近期因出口管制等爭議的遭遇「非常抱屈」。",
+    "他肯定黃仁勳對AI產業生態系的貢獻，但認為影響力擴大後，業者須共同承擔社會責任。",
+    "對於黃仁勳考慮以租賃取代部分AI伺服器銷售，施崇棠認為是強化法遵的務實做法。",
+    "改採租賃後，Nvidia須自行承擔設備折舊與投資回報風險。",
+    "施崇棠指出，相關構想尚未擴及全球市場，對台灣供應鏈的實際影響仍待觀察。"
+   ],
+   "b": "華碩董事長施崇棠表示，對Nvidia執行長黃仁勳近期因出口管制等爭議的遭遇「非常抱屈」。他肯定黃仁勳對AI產業生態系的貢獻，但認為影響力擴大後，業者須共同承擔社會責任。對於黃仁勳考慮以租賃取代部分AI伺服器銷售，施崇棠認為是強化法遵的務實做法。改採租賃後，Nvidia須自行承擔設備折舊與投資回報風險。施崇棠指出，相關構想尚未擴及全球市場，對台灣供應鏈的實際影響仍待觀察。",
+   "u": "https://finance.technews.tw/2026/12/20/asus-jonney-shih-jensen/",
+   "p": "2026-12-20T10:20:08.000Z",
+   "o": "施崇棠為黃仁勳抱屈：水能載舟，也能覆舟"
+  },
+  {
+   "c": "fin",
+   "s": "Yahoo Finance",
+   "t": "若股市崩盤，巴菲特認為投資人最聰明的做法",
+   "pts": [
+    "巴菲特認為市場回檔是以折價買進優質股票的好機會。"
+   ],
+   "b": "巴菲特認為市場回檔是以折價買進優質股票的好機會。",
+   "u": "https://www.fool.com/investing/2026/12/20/stock-market-crash-warren-buffett-smartest-move-investors-make/?.tsrc=rss",
+   "p": "2026-12-20T10:05:01.000Z",
+   "o": "If the Stock Market Crashes, Warren Buffett Said This Is the Smartest Move Investors Can Make"
+  },
+  {
+   "c": "tech",
+   "s": "科技新報",
+   "t": "告別如廁尷尬？GPT‑6.3 Astra 出奇招挑戰廁所難題",
+   "pts": [
+    "有網友利用OpenAI的GPT-6.3 Astra，研究馬桶內部幾何結構如何影響濺水高度。",
+    "該研究設計48種新結構並進行888次流體模擬，勝出設計在120組配對測試中使濺水高度減少53%。",
+    "電子報作者Trung Phan受啟發，用Astra設計防濺小便斗，模擬結果顯示水滴數量減少95%。",
+    "小便斗設計未做實體測試，但顯示一般人也能借助AI進行工程探索與模擬。"
+   ],
+   "b": "有網友利用OpenAI的GPT-6.3 Astra，研究馬桶內部幾何結構如何影響濺水高度。該研究設計48種新結構並進行888次流體模擬，勝出設計在120組配對測試中使濺水高度減少53%。電子報作者Trung Phan受啟發，用Astra設計防濺小便斗，模擬結果顯示水滴數量減少95%。小便斗設計未做實體測試，但顯示一般人也能借助AI進行工程探索與模擬。",
+   "u": "https://ccc.technews.tw/2026/12/20/gpt-6-3-astra-takes-on-two-bathroom-challenges/",
+   "p": "2026-12-20T10:04:05.000Z",
+   "o": "告別如廁尷尬？GPT‑6.3 Astra 出奇招挑戰廁所難題"
+  },
+  {
+   "c": "tech",
+   "s": "科技新報",
+   "t": "AI 趨勢不可逆，施崇棠揭華碩兩大因應策略",
+   "pts": [
+    "施崇棠強調AI是真實且不可逆的結構性變革，儘管產業面臨投資回報、融資與地緣政治等挑戰。",
+    "他認為代理式AI崛起下，邊緣AI正處於爆發前夕，混合式AI也將帶來創新機會。",
+    "施崇棠坦言供應鏈庫存風險升高，華碩存貨金額創新高，公司持續保持警覺。",
+    "面對PC市場挑戰，華碩以產品創新及多元擴張兩大策略因應。",
+    "華碩已布局Intel、AMD、Nvidia與高通等晶片平台，涵蓋消費、電競及商用市場。"
+   ],
+   "b": "施崇棠強調AI是真實且不可逆的結構性變革，儘管產業面臨投資回報、融資與地緣政治等挑戰。他認為代理式AI崛起下，邊緣AI正處於爆發前夕，混合式AI也將帶來創新機會。施崇棠坦言供應鏈庫存風險升高，華碩存貨金額創新高，公司持續保持警覺。面對PC市場挑戰，華碩以產品創新及多元擴張兩大策略因應。華碩已布局Intel、AMD、Nvidia與高通等晶片平台，涵蓋消費、電競及商用市場。",
+   "u": "https://finance.technews.tw/2026/12/20/asus-jonney-shih-ai/",
+   "p": "2026-12-20T10:01:29.000Z",
+   "o": "AI 趨勢不可逆，施崇棠揭華碩兩大因應策略"
+  },
+  {
+   "c": "tech",
+   "s": "科技新報",
+   "t": "AI 伺服器走私疑雲延燒，施崇棠：主動暫停東南亞部分出貨",
+   "pts": [
+    "華碩董事長施崇棠表示，公司已主動暫停東南亞部分專案出貨並申請核准。",
+    "華碩將供貨優先順序轉向歐美雲端算力客戶。",
+    "施崇棠澄清，Nvidia並未要求華碩暫停出貨，伺服器業務在遵循法規下正常進行。",
+    "針對新興雲端業者財務與AI投資回報疑慮，他認為基礎建設初期的泡沫擔憂不代表技術沒有長期價值。",
+    "他表示AI伺服器訂單與客戶數量仍快速擴展，對營運成長有信心。"
+   ],
+   "b": "華碩董事長施崇棠表示，公司已主動暫停東南亞部分專案出貨並申請核准。華碩將供貨優先順序轉向歐美雲端算力客戶。施崇棠澄清，Nvidia並未要求華碩暫停出貨，伺服器業務在遵循法規下正常進行。針對新興雲端業者財務與AI投資回報疑慮，他認為基礎建設初期的泡沫擔憂不代表技術沒有長期價值。他表示AI伺服器訂單與客戶數量仍快速擴展，對營運成長有信心。",
+   "u": "https://finance.technews.tw/2026/12/20/asus-jonney-shih/",
+   "p": "2026-12-20T09:48:41.000Z",
+   "o": "AI 伺服器走私疑雲延燒，施崇棠：主動暫停東南亞部分出貨"
+  },
+  {
+   "c": "fin",
+   "s": "Yahoo Finance",
+   "t": "12月可買進並長期持有的3檔股息股",
+   "pts": [
+    "文章指出這些公司具備品牌力與規模，可望在未來數十年持續成長獲利與股息。"
+   ],
+   "b": "文章指出這些公司具備品牌力與規模，可望在未來數十年持續成長獲利與股息。",
+   "u": "https://www.fool.com/investing/2026/12/20/3-dividend-stocks-to-buy-in-december-and-hold-forever/?.tsrc=rss",
+   "p": "2026-12-20T09:26:01.000Z",
+   "o": "3 Dividend Stocks to Buy in December and Hold Forever"
+  },
+  {
+   "c": "fin",
+   "s": "Yahoo Finance",
+   "t": "別再期待標普500走出「平均」的一年",
+   "pts": [
+    "股市大漲與慘跌都是常態，理解這一點有助投資人堅持既定方向。"
+   ],
+   "b": "股市大漲與慘跌都是常態，理解這一點有助投資人堅持既定方向。",
+   "u": "https://www.fool.com/investing/2026/12/20/stop-expecting-an-average-year-from-the-s-and-p-500/?.tsrc=rss",
+   "p": "2026-12-20T09:00:02.000Z",
+   "o": "Stop Expecting an Average Year From the S&P 500"
+  },
+  {
+   "c": "fin",
+   "s": "Yahoo Finance",
+   "t": "Tom Lee在股市重挫後看到多頭訊號：現在看空真的合理嗎？",
+   "pts": [
+    "Tom Lee認為投資人信心已嚴重受挫。",
+    "但他認為年底前仍有強勁反轉的空間。"
+   ],
+   "b": "Tom Lee認為投資人信心已嚴重受挫。但他認為年底前仍有強勁反轉的空間。",
+   "u": "https://stocktwits.com/news-articles/markets/equity/tom-lee-bullish-signal-sp-500-after-brutal-stock-rout/cNdBvcIRadL?.tsrc=rss",
+   "p": "2026-12-20T08:50:48.000Z",
+   "o": "Tom Lee Spots A Bullish Signal After Brutal Stock Rout, Asks ‘You Sure It Makes Sense To Be Bearish?’"
+  },
+  {
+   "c": "tech",
+   "s": "科技新報",
+   "t": "美團隊開發不到 15 克 AI 生物貼片，即時預警戶外工作者高溫腎損傷",
+   "pts": [
+    "美國研究團隊開發一體式AI穿戴貼片，可監測體溫、皮膚含水量、心臟活動與血氧等數據。",
+    "偵測到腎臟承受壓力的早期跡象時，會直接向配戴者手機發出警示。",
+    "實地測試中27%的工作者出現腎損傷，AI模型辨識出75.5%的陽性監測時段。",
+    "約四分之一陽性時段未被偵測到，貼片仍屬研究原型，尚未公布售價與上市時程。"
+   ],
+   "b": "美國研究團隊開發一體式AI穿戴貼片，可監測體溫、皮膚含水量、心臟活動與血氧等數據。偵測到腎臟承受壓力的早期跡象時，會直接向配戴者手機發出警示。實地測試中27%的工作者出現腎損傷，AI模型辨識出75.5%的陽性監測時段。約四分之一陽性時段未被偵測到，貼片仍屬研究原型，尚未公布售價與上市時程。",
+   "u": "https://technews.tw/2026/12/20/ai-patch-warns-outdoor-workers-kidney-injury-heat/",
+   "p": "2026-12-20T08:30:04.000Z",
+   "o": "美團隊開發不到 15 克 AI 生物貼片，即時預警戶外工作者高溫腎損傷"
+  },
+  {
+   "c": "tech",
+   "s": "科技新報",
+   "t": "全球最長壽英國婦人埃塞爾 117 歲辭世，她的人生哲學：我不爭吵，只做自己喜歡的事",
+   "pts": [
+    "英國婦人埃塞爾於2026年12月10日在睡夢中離世，享年117歲又111天。",
+    "她1909年生於漢普郡，是愛德華七世時期出生的最後一位在世英國人。",
+    "她110歲時感染新冠病毒後康復。",
+    "她的長壽心得是不與人爭吵、做自己喜歡的事，並保持正向、凡事適度。"
+   ],
+   "b": "英國婦人埃塞爾於2026年12月10日在睡夢中離世，享年117歲又111天。她1909年生於漢普郡，是愛德華七世時期出生的最後一位在世英國人。她110歲時感染新冠病毒後康復。她的長壽心得是不與人爭吵、做自己喜歡的事，並保持正向、凡事適度。",
+   "u": "https://technews.tw/2026/12/20/britain-oldest-woman-ethel-passes-away-at-117/",
+   "p": "2026-12-20T08:00:43.000Z",
+   "o": "全球最長壽英國婦人埃塞爾 117 歲辭世，她的人生哲學：我不爭吵，只做自己喜歡的事"
+  },
+  {
+   "c": "tech",
+   "s": "科技新報",
+   "t": "Anthropic 下一代 Claude Opus 封鎖預訓練研究，防範 AI 研發失控",
+   "pts": [
+    "Anthropic宣布，自下一代Claude Opus模型起，將封鎖與大型語言模型預訓練相關的研究請求。",
+    "受阻請求會自動改由較早版本模型處理，API開發者可自行選擇啟用此回退機制。",
+    "Anthropic坦言部分正當研究甚至不相關工作可能遭誤擋，正持續提升判斷準確度。",
+    "日常程式開發及金融、推薦系統、防詐等非大型語言模型的機器學習不在封鎖範圍。",
+    "公司另表示將把下一次大型預訓練延後至少六週，並引入外部評估人員。"
+   ],
+   "b": "Anthropic宣布，自下一代Claude Opus模型起，將封鎖與大型語言模型預訓練相關的研究請求。受阻請求會自動改由較早版本模型處理，API開發者可自行選擇啟用此回退機制。Anthropic坦言部分正當研究甚至不相關工作可能遭誤擋，正持續提升判斷準確度。日常程式開發及金融、推薦系統、防詐等非大型語言模型的機器學習不在封鎖範圍。公司另表示將把下一次大型預訓練延後至少六週，並引入外部評估人員。",
+   "u": "https://infosecu.technews.tw/2026/12/20/anthropic-expands-its-safeguards-for-ai-research/",
+   "p": "2026-12-20T07:39:39.000Z",
+   "o": "Anthropic 下一代 Claude Opus 封鎖預訓練研究，防範 AI 研發失控"
+  },
+  {
+   "c": "tech",
+   "s": "科技新報",
+   "t": "美研究雙重阻斷 DNA 原料路徑，動物實驗證實可提升胰臟癌免疫療效",
+   "pts": [
+    "實驗藥物HOSU-53透過抑制DHODH酵素，切斷癌細胞製造DNA的原料供應。",
+    "研究發現癌細胞會利用SLC29A1轉運蛋白從周遭汲取原料作為備援。",
+    "臨床前模型中同時阻斷兩條路徑，可減緩腫瘤生長與擴散，並提升抗PD-1免疫療法反應。",
+    "此策略目前僅在實驗室與動物模型測試，用於病患前仍須確立安全性、劑量與療效。"
+   ],
+   "b": "實驗藥物HOSU-53透過抑制DHODH酵素，切斷癌細胞製造DNA的原料供應。研究發現癌細胞會利用SLC29A1轉運蛋白從周遭汲取原料作為備援。臨床前模型中同時阻斷兩條路徑，可減緩腫瘤生長與擴散，並提升抗PD-1免疫療法反應。此策略目前僅在實驗室與動物模型測試，用於病患前仍須確立安全性、劑量與療效。",
+   "u": "https://technews.tw/2026/12/20/blocking-two-dna-pathways-improves-pancreatic-cancer-immunotherapy/",
+   "p": "2026-12-20T07:30:55.000Z",
+   "o": "美研究雙重阻斷 DNA 原料路徑，動物實驗證實可提升胰臟癌免疫療效"
+  },
+  {
+   "c": "fin",
+   "s": "Yahoo Finance",
+   "t": "IBM股價一個月上漲約21%，現在怎麼看",
+   "pts": [
+    "作者認為這家科技巨頭的最新量子運算預測，規模比聽起來小得多。"
+   ],
+   "b": "作者認為這家科技巨頭的最新量子運算預測，規模比聽起來小得多。",
+   "u": "https://www.fool.com/investing/2026/12/20/ibm-stock-is-up-about-21-in-a-month-here-s-my-take-on-it-now/?.tsrc=rss",
+   "p": "2026-12-20T06:58:02.000Z",
+   "o": "IBM Stock Is Up About 21% in a Month. Here's My Take on It Now."
+  },
+  {
+   "c": "fin",
+   "s": "財經新報",
+   "t": "資生堂關上海廠、賣北京廠，背後藏「換個方式賺錢」的務實盤算",
+   "pts": [
+    "資生堂上海廠停產，並將旗下歐珀萊經營主體股權連同北京工廠轉讓給IDG資本牽頭的財團。",
+    "分析認為資生堂並非撤離中國，而是減少固定資產投入、改變獲利方式。",
+    "上海的中國創新中心將遷往市內新址，預計2027年下半年啟用。",
+    "上海廠停產後公司預期每年可提升數億日圓成本效率，生產移交集團工廠並採用本地代工。",
+    "資生堂麗源2026年前五個月營收約2.34億人民幣，淨虧損約5341萬人民幣。"
+   ],
+   "b": "資生堂上海廠停產，並將旗下歐珀萊經營主體股權連同北京工廠轉讓給IDG資本牽頭的財團。分析認為資生堂並非撤離中國，而是減少固定資產投入、改變獲利方式。上海的中國創新中心將遷往市內新址，預計2027年下半年啟用。上海廠停產後公司預期每年可提升數億日圓成本效率，生產移交集團工廠並採用本地代工。資生堂麗源2026年前五個月營收約2.34億人民幣，淨虧損約5341萬人民幣。",
+   "u": "https://finance.technews.tw/2026/12/20/shiseido-to-close-shanghai-factory/",
+   "p": "2026-12-20T06:00:34.000Z",
+   "o": "資生堂關上海廠、賣北京廠，背後藏「換個方式賺錢」的務實盤算"
+  },
+  {
+   "c": "fin",
+   "s": "Yahoo Finance",
+   "t": "黃金與股市搶走比特幣風采：五年績效比拚下比特幣回到原點",
+   "pts": [
+    "過去五年黃金是三者中表現最好的資產。",
+    "黃金漲幅在2026年初一度達約190%，之後收斂至約103%。"
+   ],
+   "b": "過去五年黃金是三者中表現最好的資產。黃金漲幅在2026年初一度達約190%，之後收斂至約103%。",
+   "u": "https://stocktwits.com/news-articles/markets/cryptocurrency/gold-and-stocks-steal-bitcoin-s-thunder-in-a-five-year-performance-showdown-btc-back-where-it-started/cNdBpjoRad9?.tsrc=rss",
+   "p": "2026-12-20T05:22:18.000Z",
+   "o": "Gold And Stocks Steal Bitcoin’s Thunder In A Five-Year Performance Showdown: BTC Back Where It Started"
+  },
+  {
+   "c": "fin",
+   "s": "Yahoo Finance",
+   "t": "富國銀行調整輝達目標價",
+   "pts": [
+    "富國銀行提出其對輝達股價後續走勢的看法。"
+   ],
+   "b": "富國銀行提出其對輝達股價後續走勢的看法。",
+   "u": "https://www.thestreet.com/investing/stocks/wells-fargo-resets-nvidia-stock-price-target?.tsrc=rss",
+   "p": "2026-12-20T02:47:00.000Z",
+   "o": "Wells Fargo resets Nvidia stock price target"
+  },
+  {
+   "c": "fin",
+   "s": "財經新報",
+   "t": "擔心 AI 失控也要先有退路？灣區 AI 從業者搶購高隱私「避難所」豪宅",
+   "pts": [
+    "房仲指出，部分AI從業者因擔心自動化、貧富差距與模型失控，偏好購置家族避難型住宅。",
+    "據估計Anthropic上市後員工平均獲利逾4000萬美元，超過400名早期員工淨資產破1億美元。",
+    "AI買家重視實用與隱私，健身房、家庭辦公室、優質學區與可直接入住物件最受青睞。",
+    "舊金山同時面臨住宅供給短缺與房價飆升，AI財富加劇居住失衡。"
+   ],
+   "b": "房仲指出，部分AI從業者因擔心自動化、貧富差距與模型失控，偏好購置家族避難型住宅。據估計Anthropic上市後員工平均獲利逾4000萬美元，超過400名早期員工淨資產破1億美元。AI買家重視實用與隱私，健身房、家庭辦公室、優質學區與可直接入住物件最受青睞。舊金山同時面臨住宅供給短缺與房價飆升，AI財富加劇居住失衡。",
+   "u": "https://finance.technews.tw/2026/12/20/bay-area-ai-professionals-buy-high-privacy-shelter-mansions/",
+   "p": "2026-12-20T02:30:07.000Z",
+   "o": "擔心 AI 失控也要先有退路？灣區 AI 從業者搶購高隱私「避難所」豪宅"
+  },
+  {
+   "c": "fin",
+   "s": "財經新報",
+   "t": "Meta AI 代理 Muse 登台、同業搶入局獨缺酷澎是為何？學亞馬遜封鎖 AI 代購",
+   "pts": [
+    "Meta的AI代理Muse在台首波合作平台包括蝦皮、momo與PChome，酷澎缺席。",
+    "AI代理代購可能削弱電商流量、廣告收益與第一手使用者數據。",
+    "酷澎已修訂政策，未經書面許可或官方允許方式，禁止以AI代理使用其服務。",
+    "亞馬遜先前封鎖Muse，市場消息指雙方已就廣告與搜尋主導權展開協商。"
+   ],
+   "b": "Meta的AI代理Muse在台首波合作平台包括蝦皮、momo與PChome，酷澎缺席。AI代理代購可能削弱電商流量、廣告收益與第一手使用者數據。酷澎已修訂政策，未經書面許可或官方允許方式，禁止以AI代理使用其服務。亞馬遜先前封鎖Muse，市場消息指雙方已就廣告與搜尋主導權展開協商。",
+   "u": "https://finance.technews.tw/2026/12/20/meta-ai-muse-coupang-amazon-ai-shopping-agents/",
+   "p": "2026-12-20T02:00:48.000Z",
+   "o": "Meta AI 代理 Muse 登台、同業搶入局獨缺酷澎是為何？學亞馬遜封鎖 AI 代購"
+  },
+  {
+   "c": "pol",
+   "s": "WSJ",
+   "t": "普丁樂見川普最新和平出招，歐洲大感不安",
+   "pts": [
+    "美國和平特使向克里姆林宮拋出重新思考歐洲大陸安全架構的方案。",
+    "盟友質疑美國是否仍站在他們這一邊。"
+   ],
+   "b": "美國和平特使向克里姆林宮拋出重新思考歐洲大陸安全架構的方案。盟友質疑美國是否仍站在他們這一邊。",
+   "u": "https://www.wsj.com/world/europe/putin-loves-trumps-latest-peace-gambit-8b63caa4?mod=rss_worldnews",
+   "p": "2026-12-20T02:00:00.000Z",
+   "o": "Putin Loves Trump’s Latest Peace Gambit—and Europe Is Spooked"
+  },
+  {
+   "c": "fin",
+   "s": "財經新報",
+   "t": "公司英文名列入美國出口管制名單，智邦重訊提 4 點釋疑",
+   "pts": [
+    "美國商務部擴大實體清單，台灣部分新增10家公司與2名個人。",
+    "清單將智邦英文名稱Accton Technology列為台灣華運國際物流的別名。",
+    "智邦澄清雙方無股權或控制關係，往來僅限倉庫租賃與報關運輸。",
+    "智邦已即刻暫停與該公司的作業，並將委託律師申請自清單別名欄移除公司名稱。",
+    "智邦表示公司整體營運不受影響。"
+   ],
+   "b": "美國商務部擴大實體清單，台灣部分新增10家公司與2名個人。清單將智邦英文名稱Accton Technology列為台灣華運國際物流的別名。智邦澄清雙方無股權或控制關係，往來僅限倉庫租賃與報關運輸。智邦已即刻暫停與該公司的作業，並將委託律師申請自清單別名欄移除公司名稱。智邦表示公司整體營運不受影響。",
+   "u": "https://finance.technews.tw/2026/12/20/accton-technology-corporation-20261219/",
+   "p": "2026-12-20T01:39:03.000Z",
+   "o": "公司英文名列入美國出口管制名單，智邦重訊提 4 點釋疑"
+  },
+  {
+   "c": "fin",
+   "s": "Yahoo Finance",
+   "t": "Roivant Sciences納入標普500為何是大事？",
+   "pts": [
+    "Roivant Sciences（ROIV）將被納入標普500指數，預期帶動追蹤指數的被動基金買盤。",
+    "隨著更多機構與規則型投資人持有，公司的股東結構可能逐漸改變。"
+   ],
+   "b": "Roivant Sciences（ROIV）將被納入標普500指數，預期帶動追蹤指數的被動基金買盤。隨著更多機構與規則型投資人持有，公司的股東結構可能逐漸改變。",
+   "u": "https://finance.yahoo.com/markets/stocks/articles/why-roivant-sciences-roiv-joining-010816895.html?.tsrc=rss",
+   "p": "2026-12-20T01:08:16.000Z",
+   "o": "Why Is Roivant Sciences (ROIV) Joining The S&P 500 Such A Big Deal?"
+  },
+  {
+   "c": "fin",
+   "s": "財經新報",
    "t": "記憶體漲價衝擊 PC 買氣！宏碁陳俊聖：筆電短期難降價，消化近千億存貨成當務之急",
    "pts": [
     "宏碁董事長陳俊聖表示，現階段仍無法調整筆電價格，即使未來調降，售價仍會比原來稍貴。",
@@ -19,6 +428,18 @@
   {
    "c": "fin",
    "s": "Yahoo Finance",
+   "t": "Cramer在下跌市場撿便宜股的一條終極原則",
+   "pts": [
+    "CNBC主持人Jim Cramer數十年來在多個節目提供投資建議。"
+   ],
+   "b": "CNBC主持人Jim Cramer數十年來在多個節目提供投資建議。",
+   "u": "https://www.fool.com/investing/2026/12/19/cnbc-s-jim-cramer-has-1-ultimate-rule-for-buying-beaten-down-stocks-in-a-down-market/?.tsrc=rss",
+   "p": "2026-12-20T00:59:01.000Z",
+   "o": "CNBC's Jim Cramer Has 1 Ultimate Rule for Buying Beaten-Down Stocks in a Down Market"
+  },
+  {
+   "c": "fin",
+   "s": "Yahoo Finance",
    "t": "Pasqal Holding股價本週為何飆漲54.1%",
    "pts": [
     "這家量子運算公司又出現一位潛在客戶。"
@@ -29,23 +450,8 @@
    "o": "Why Pasqal Holding Stock Soared 54.1% This Week"
   },
   {
-   "c": "tech",
-   "s": "科技新報",
-   "t": "Joytel 創辦人推新創 SNX，宣稱以 AI 打造去中心化軌道網路並自建兩座美國地面站",
-   "pts": [
-    "Joytel創辦人Mark Marques公布新事業SNX，主打AI驅動的去中心化軌道網路。",
-    "SNX計畫自有地面站與光纖線路，首兩座設於佛州傑克森維爾與內華達州雷諾。",
-    "外媒指出，目前不清楚要把哪些衛星改造為智慧節點，也未說明部署硬體。",
-    "DCD分析認為不同業者衛星未必需要在軌道上直接互連。"
-   ],
-   "b": "Joytel創辦人Mark Marques公布新事業SNX，主打AI驅動的去中心化軌道網路。SNX計畫自有地面站與光纖線路，首兩座設於佛州傑克森維爾與內華達州雷諾。外媒指出，目前不清楚要把哪些衛星改造為智慧節點，也未說明部署硬體。DCD分析認為不同業者衛星未必需要在軌道上直接互連。",
-   "u": "https://technews.tw/2026/12/20/joytel-founder-launches-snx-ai-satellite-constellations/",
-   "p": "2026-12-20T00:30:23.000Z",
-   "o": "Joytel 創辦人推新創 SNX，宣稱以 AI 打造去中心化軌道網路並自建兩座美國地面站"
-  },
-  {
-   "c": "tech",
-   "s": "科技新報",
+   "c": "fin",
+   "s": "財經新報",
    "t": "台股鬼故事變多時，指數就可能超跌！富邦投顧喊明年上 5 萬 5，怎麼選股一表看",
    "pts": [
     "聯準會9日升息一碼至4.25%，並上修明年底利率預測中位數至4.6%。",
@@ -59,15 +465,15 @@
    "o": "台股鬼故事變多時，指數就可能超跌！富邦投顧喊明年上 5 萬 5，怎麼選股一表看"
   },
   {
-   "c": "fin",
+   "c": "tech",
    "s": "WSJ",
-   "t": "我讓AI代理管理投資組合，成果如何",
+   "t": "我讓AI代理管理投資組合，成果如下",
    "pts": [
-    "作者讓一個AI團隊管理投資組合數週。",
-    "許多交易最後都以失敗收場。"
+    "記者讓AI團隊管理自己的投資組合數週。",
+    "其中許多交易以失敗收場。"
    ],
-   "b": "作者讓一個AI團隊管理投資組合數週。許多交易最後都以失敗收場。",
-   "u": "https://www.wsj.com/articles/i-let-ai-agents-manage-my-portfolio-heres-how-they-did-8429b1dd?mod=rss_markets_main",
+   "b": "記者讓AI團隊管理自己的投資組合數週。其中許多交易以失敗收場。",
+   "u": "https://www.wsj.com/articles/i-let-ai-agents-manage-my-portfolio-heres-how-they-did-8429b1dd?mod=rss_Technology",
    "p": "2026-12-20T00:00:00.000Z",
    "o": "I Let AI Agents Manage My Portfolio. Here’s How They Did."
   },
@@ -132,405 +538,6 @@
    "u": "https://247wallst.com/investing/2026/12/19/satya-nadella-sold-half-his-microsoft-stock-for-285-million-in-2021-weeks-before-washingtons-7-capital-gains-tax-a-66-year-old-with-2500-shares-can-sell-half-and-owe-the-state-0/?.tsrc=rss",
    "p": "2026-12-19T20:17:00.000Z",
    "o": "Satya Nadella Sold Half His Microsoft Stock for $285 Million in 2021, Weeks Before Washington’s 7% Capital Gains Tax. A 66-Year-Old With 2,500 Shares Can Sell Half and Owe the State $0"
-  },
-  {
-   "c": "fin",
-   "s": "Yahoo Finance",
-   "t": "Jabil股價本週為何大漲34.3%",
-   "pts": [
-    "這檔AI概念股持續受惠於資料中心建設。"
-   ],
-   "b": "這檔AI概念股持續受惠於資料中心建設。",
-   "u": "https://www.fool.com/coverage/market-movers/2026/12/19/why-jabil-stock-surged-34-3-this-week/?.tsrc=rss",
-   "p": "2026-12-19T19:53:15.000Z",
-   "o": "Why Jabil Stock Surged 34.3% This Week"
-  },
-  {
-   "c": "fin",
-   "s": "Yahoo Finance",
-   "t": "若聯準會2027年再升息，歷史指出投資人的最佳做法",
-   "pts": [
-    "文章建議不要試圖預測市場或升息週期的時機。"
-   ],
-   "b": "文章建議不要試圖預測市場或升息週期的時機。",
-   "u": "https://www.fool.com/investing/2026/12/19/if-the-fed-raises-interest-rates-again-in-2027-history-says-this-is-the-best-move-investors-can-make/?.tsrc=rss",
-   "p": "2026-12-19T19:35:02.000Z",
-   "o": "If the Fed Raises Interest Rates Again in 2027, History Says This Is the Best Move Investors Can Make"
-  },
-  {
-   "c": "fin",
-   "s": "Yahoo Finance",
-   "t": "55歲投資人2022年把退休金撤出股市，持有現金的代價驚人",
-   "pts": [
-    "專家指出，投資人只能在吃得好與睡得好之間取捨，無法兩者兼得。"
-   ],
-   "b": "專家指出，投資人只能在吃得好與睡得好之間取捨，無法兩者兼得。",
-   "u": "https://finance.yahoo.com/markets/stocks/articles/55-old-pulled-retirement-fund-193000021.html?.tsrc=rss",
-   "p": "2026-12-19T19:30:00.000Z",
-   "o": "A 55-year-old pulled his retirement fund from the market in 2022 — the cost of staying in cash is staggering"
-  },
-  {
-   "c": "pol",
-   "s": "WSJ",
-   "t": "美軍打擊疑似運毒船後，三人獲救",
-   "pts": [
-    "生還者正被送往哥倫比亞。",
-    "他們可能提供罕見的第一手陳述，說明川普政府致命的打擊運毒船行動。"
-   ],
-   "b": "生還者正被送往哥倫比亞。他們可能提供罕見的第一手陳述，說明川普政府致命的打擊運毒船行動。",
-   "u": "https://www.wsj.com/world/americas/three-people-rescued-alive-after-u-s-strike-on-suspected-drug-boat-64eb59f2?mod=rss_worldnews",
-   "p": "2026-12-19T19:19:00.000Z",
-   "o": "Three People Rescued After U.S. Strike on Suspected Drug Boat"
-  },
-  {
-   "c": "fin",
-   "s": "Yahoo Finance",
-   "t": "本週大漲後，該賣出Bloom Energy股票嗎？",
-   "pts": [
-    "這是該股三週內第三次出現約20%以上的波動，公司財測並未改變。"
-   ],
-   "b": "這是該股三週內第三次出現約20%以上的波動，公司財測並未改變。",
-   "u": "https://www.fool.com/investing/2026/12/19/should-you-sell-bloom-energy-stock-after-this-week-s-jump/?.tsrc=rss",
-   "p": "2026-12-19T19:13:01.000Z",
-   "o": "Should You Sell Bloom Energy Stock After This Week's Jump?"
-  },
-  {
-   "c": "fin",
-   "s": "Yahoo Finance",
-   "t": "美光財報後，美國銀行調整目標價",
-   "pts": [
-    "文章說明美國銀行對美光股價後續走勢的看法。"
-   ],
-   "b": "文章說明美國銀行對美光股價後續走勢的看法。",
-   "u": "https://www.thestreet.com/investing/stocks/bank-of-america-resets-micron-stock-price-target-after-earnings?.tsrc=rss",
-   "p": "2026-12-19T19:03:00.000Z",
-   "o": "Bank of America resets Micron stock price target after earnings"
-  },
-  {
-   "c": "fin",
-   "s": "Yahoo Finance",
-   "t": "標普500與道瓊意外出現年節修正，三檔適合此時的藍籌股",
-   "pts": [
-    "主要指數回落逾10%。",
-    "文章點名三家消費藍籌股，指它們長期在大盤疲弱時仍相對抗跌。"
-   ],
-   "b": "主要指數回落逾10%。文章點名三家消費藍籌股，指它們長期在大盤疲弱時仍相對抗跌。",
-   "u": "https://www.fool.com/investing/2026/12/19/the-s-and-p-500-and-dow-just-had-a-surprise-holiday-correction-here-are-3-blue-chip-stocks-built-for-times-like-these/?.tsrc=rss",
-   "p": "2026-12-19T18:40:01.000Z",
-   "o": "The S&P 500 and Dow Just Had a Surprise Holiday Correction. Here Are 3 Blue Chip Stocks Built for Times Like These."
-  },
-  {
-   "c": "fin",
-   "s": "Yahoo Finance",
-   "t": "下週股市展望：新一波上升趨勢面臨的挑戰",
-   "pts": [
-    "文章稱股市新的上升趨勢是給投資人的耶誕禮物。",
-    "在假期縮短的一週有數項關鍵要素值得留意。"
-   ],
-   "b": "文章稱股市新的上升趨勢是給投資人的耶誕禮物。在假期縮短的一週有數項關鍵要素值得留意。",
-   "u": "https://finance.yahoo.com/m/b381d33b-c85a-3dea-a96e-1580e281e520/stock-market-week-ahead%3A.html?.tsrc=rss",
-   "p": "2026-12-19T18:20:24.000Z",
-   "o": "Stock Market Week Ahead: Challenges To A New Uptrend"
-  },
-  {
-   "c": "fin",
-   "s": "Yahoo Finance",
-   "t": "聯準會在12月股市賣壓中升息，歷史如何看2027年",
-   "pts": [
-    "在下跌市場中升息看似壞消息，但文章指歷史上結果常常相反。"
-   ],
-   "b": "在下跌市場中升息看似壞消息，但文章指歷史上結果常常相反。",
-   "u": "https://www.fool.com/investing/2026/12/19/the-fed-just-raised-rates-during-a-december-sell-off-history-says-what-could-happen-in-2027/?.tsrc=rss",
-   "p": "2026-12-19T18:06:01.000Z",
-   "o": "The Fed Just Raised Rates During a December Sell-Off. History Says What Could Happen in 2027."
-  },
-  {
-   "c": "fin",
-   "s": "Yahoo Finance",
-   "t": "12月該投入2,000美元買Vanguard全球股市ETF（VXUS）嗎？",
-   "pts": [
-    "文章認為這檔多數美國投資人忽略的ETF，可能是平衡市場過度倚重少數科技巨頭的最便宜方式。"
-   ],
-   "b": "文章認為這檔多數美國投資人忽略的ETF，可能是平衡市場過度倚重少數科技巨頭的最便宜方式。",
-   "u": "https://www.fool.com/investing/2026/12/19/should-you-buy-vanguard-total-international-stock-etf-vxus-in-december-with-usd2-000/?.tsrc=rss",
-   "p": "2026-12-19T17:35:01.000Z",
-   "o": "Should You Buy Vanguard Total International Stock ETF (VXUS) in December With $2,000?"
-  },
-  {
-   "c": "fin",
-   "s": "Yahoo Finance",
-   "t": "2026年股債對決：未來資金該投向何者？",
-   "pts": [
-    "股票今年及過去十年表現都領先債券。",
-    "文章探討這些數字對退休族、年輕投資人與建立投資組合者的意義。"
-   ],
-   "b": "股票今年及過去十年表現都領先債券。文章探討這些數字對退休族、年輕投資人與建立投資組合者的意義。",
-   "u": "https://moneylion.com/trending/money/stocks-vs-bonds-2026-which-deserves-money?.tsrc=rss",
-   "p": "2026-12-19T17:00:40.000Z",
-   "o": "Stocks vs. Bonds in 2026: Which One Deserves Your Money Going Forward?"
-  },
-  {
-   "c": "fin",
-   "s": "Yahoo Finance",
-   "t": "Fidelity研究：2027年四類投資有助分散投資組合",
-   "pts": [
-    "貴金屬、能源與不動產投資信託（REITs）等可提供不同的風險保護與成長方式。"
-   ],
-   "b": "貴金屬、能源與不動產投資信託（REITs）等可提供不同的風險保護與成長方式。",
-   "u": "https://www.fool.com/investing/2026/12/19/prediction-these-4-investments-could-diversify-your-portfolio-in-2027-according-to-fidelity-research/?.tsrc=rss",
-   "p": "2026-12-19T16:20:02.000Z",
-   "o": "Prediction: These 4 Investments Could Diversify Your Portfolio in 2027, According to Fidelity Research"
-  },
-  {
-   "c": "fin",
-   "s": "Yahoo Finance",
-   "t": "這檔另類標普500指數基金今年勝過SPY，值得留意",
-   "pts": [
-    "文章認為投資人可能歡迎不受科技股劇烈波動牽動的指數基金。"
-   ],
-   "b": "文章認為投資人可能歡迎不受科技股劇烈波動牽動的指數基金。",
-   "u": "https://www.fool.com/investing/2026/12/19/his-alternative-s-and-p-500-index-is-outperforming-spy-this-year-and-is-worth-a-look/?.tsrc=rss",
-   "p": "2026-12-19T16:20:02.000Z",
-   "o": "This Alternative S&P 500 Index Fund Is Outperforming SPY This Year and Is Worth a Look"
-  },
-  {
-   "c": "fin",
-   "s": "Yahoo Finance",
-   "t": "大型科技公司持續支出，三檔值得關注的AI晶片設備股",
-   "pts": [
-    "AI引發的賣壓自10月以來讓標普500市值蒸發約4.5兆美元。",
-    "大型科技公司仍計畫在2027年前投入逾1兆美元於AI支出。"
-   ],
-   "b": "AI引發的賣壓自10月以來讓標普500市值蒸發約4.5兆美元。大型科技公司仍計畫在2027年前投入逾1兆美元於AI支出。",
-   "u": "https://finance.yahoo.com/technology/ai/articles/3-ai-chip-equipment-stocks-160952804.html?.tsrc=rss",
-   "p": "2026-12-19T16:09:52.000Z",
-   "o": "3 AI Chip Equipment Stocks To Watch As Big Tech Keeps Spending"
-  },
-  {
-   "c": "tech",
-   "s": "科技新報",
-   "t": "宇宙 22 億歲時就已成形，天文學家確認目前已知最遙遠的大質量星系團",
-   "pts": [
-    "天文學家確認目前已知最遙遠的大質量星系團SPT0111，紅移約2.92。",
-    "研究團隊估計其質量約為2.1×10的14次方倍太陽質量。",
-    "星系團附近有範圍廣大的塵埃熱輻射，來源仍待進一步確認。",
-    "這項發現提供觀察星系團早期演化的機會，未來可用ALMA深入研究。"
-   ],
-   "b": "天文學家確認目前已知最遙遠的大質量星系團SPT0111，紅移約2.92。研究團隊估計其質量約為2.1×10的14次方倍太陽質量。星系團附近有範圍廣大的塵埃熱輻射，來源仍待進一步確認。這項發現提供觀察星系團早期演化的機會，未來可用ALMA深入研究。",
-   "u": "https://technews.tw/2026/12/20/most-distant-massive-galaxy-cluster-ever-discovered/",
-   "p": "2026-12-19T16:00:58.000Z",
-   "o": "宇宙 22 億歲時就已成形，天文學家確認目前已知最遙遠的大質量星系團"
-  },
-  {
-   "c": "tech",
-   "s": "科技新報",
-   "t": "為何女性普遍比男性長壽？大型研究曝新線索：血中「酪胺酸」偏高恐讓男性少活 0.91 年",
-   "pts": [
-    "研究分析英國生物樣本庫272,475人資料，發現血中酪胺酸偏高與男性壽命縮短有關。",
-    "遺傳分析推估酪胺酸每升高一個標準差，男性壽命約減少0.91年，女性未達統計顯著。",
-    "研究分析的是血中濃度，並未證明攝取補充品或高蛋白食物會縮短壽命。"
-   ],
-   "b": "研究分析英國生物樣本庫272,475人資料，發現血中酪胺酸偏高與男性壽命縮短有關。遺傳分析推估酪胺酸每升高一個標準差，男性壽命約減少0.91年，女性未達統計顯著。研究分析的是血中濃度，並未證明攝取補充品或高蛋白食物會縮短壽命。",
-   "u": "https://technews.tw/2026/12/20/higher-tyrosine-concentration-associated-shorter-lifespan-men/",
-   "p": "2026-12-19T16:00:55.000Z",
-   "o": "為何女性普遍比男性長壽？大型研究曝新線索：血中「酪胺酸」偏高恐讓男性少活 0.91 年"
-  },
-  {
-   "c": "tech",
-   "s": "科技新報",
-   "t": "大霹靂後 13 億年即「熄火」，天文團隊確認已知最古老靜止星系群",
-   "pts": [
-    "日本團隊確認約125億年前存在一個含靜止星系的星系群，相當於大霹靂後13億年。",
-    "研究對象為編號COSMOS-1047519的古老星系，論文刊於《天文物理期刊》。",
-    "研究者推測星系交互作用與合併可能加速耗盡氣體，使星系停止造星。",
-    "星系環境與造星衰退的關聯何時普遍存在，仍待更多觀測。"
-   ],
-   "b": "日本團隊確認約125億年前存在一個含靜止星系的星系群，相當於大霹靂後13億年。研究對象為編號COSMOS-1047519的古老星系，論文刊於《天文物理期刊》。研究者推測星系交互作用與合併可能加速耗盡氣體，使星系停止造星。星系環境與造星衰退的關聯何時普遍存在，仍待更多觀測。",
-   "u": "https://technews.tw/2026/12/20/universe-stopped-star-formation-subaru-telescope-earliest-galaxy-group/",
-   "p": "2026-12-19T16:00:49.000Z",
-   "o": "大霹靂後 13 億年即「熄火」，天文團隊確認已知最古老靜止星系群"
-  },
-  {
-   "c": "fin",
-   "s": "Yahoo Finance",
-   "t": "高盛：AI資本支出約占2026年標普500獲利成長一半",
-   "pts": [
-    "高盛分析師Ben Snider指出，AI資本支出約占2026年標普500獲利成長的一半，光是輝達就貢獻約四分之一。",
-    "這些資金來自微軟、Meta、Alphabet與亞馬遜，並成為輝達等供應商的營收。",
-    "文章標題指出，任何資本支出縮減都將衝擊整個指數。"
-   ],
-   "b": "高盛分析師Ben Snider指出，AI資本支出約占2026年標普500獲利成長的一半，光是輝達就貢獻約四分之一。這些資金來自微軟、Meta、Alphabet與亞馬遜，並成為輝達等供應商的營收。文章標題指出，任何資本支出縮減都將衝擊整個指數。",
-   "u": "https://www.tikr.com/blog/ai-capex-is-about-half-of-sp-earnings-growth-in-2026-per-goldman-any-capex-cut-hits-the-whole-index?ref=yahoofinance&tlnk=yf-261219-mrh65fh9&.tsrc=rss",
-   "p": "2026-12-19T15:52:08.000Z",
-   "o": "AI Capex Is “About Half of S&P Earnings Growth in 2026,” per Goldman. Any Capex Cut Hits the Whole Index"
-  },
-  {
-   "c": "tech",
-   "s": "WSJ",
-   "t": "全國性AI監管的呼聲終於浮現",
-   "pts": [
-    "本週情勢預示了民主黨掌控國會後可能出現的發展。"
-   ],
-   "b": "本週情勢預示了民主黨掌控國會後可能出現的發展。",
-   "u": "https://www.wsj.com/tech/ai/big-tech-ai-regulation-congress-0904c927?mod=rss_Technology",
-   "p": "2026-12-19T15:00:00.000Z",
-   "o": "We’re Finally Seeing a Desire for National AI Regulation"
-  },
-  {
-   "c": "tech",
-   "s": "科技新報",
-   "t": "德晉遭美列入出口管制實體清單，重訊強調為前員工個人行為",
-   "pts": [
-    "美國商務部BIS將47個實體列入出口管制實體清單，台灣新增10家企業及2名個人。",
-    "德晉科技與優必達台灣列名其中。",
-    "德晉科技聲明事由純屬前員工王凱平個人行為，公司不知情。",
-    "公司擬委任國際律師團隊爭取除名，並評估對財務業務無重大影響。"
-   ],
-   "b": "美國商務部BIS將47個實體列入出口管制實體清單，台灣新增10家企業及2名個人。德晉科技與優必達台灣列名其中。德晉科技聲明事由純屬前員工王凱平個人行為，公司不知情。公司擬委任國際律師團隊爭取除名，並評估對財務業務無重大影響。",
-   "u": "https://finance.technews.tw/2026/12/19/dejin-added-to-u-s-export-control-entity-list/",
-   "p": "2026-12-19T13:30:12.000Z",
-   "o": "德晉遭美列入出口管制實體清單，重訊強調為前員工個人行為"
-  },
-  {
-   "c": "pol",
-   "s": "WSJ",
-   "t": "川普家族的阿聯商業夥伴被控在委內瑞拉金礦爭奪戰中占得先機",
-   "pts": [
-    "一家礦業公司指控川普政府偏袒與阿聯一名王室成員有關聯的公司。",
-    "爭議礦區的黃金價值可能超過1,000億美元。"
-   ],
-   "b": "一家礦業公司指控川普政府偏袒與阿聯一名王室成員有關聯的公司。爭議礦區的黃金價值可能超過1,000億美元。",
-   "u": "https://www.wsj.com/world/americas/trump-familys-emirati-business-partner-accused-of-getting-a-leg-up-in-fight-for-venezuelan-gold-mine-1acad80e?mod=rss_worldnews",
-   "p": "2026-12-19T12:00:00.000Z",
-   "o": "Trump Family’s Emirati Business Partner Accused of Getting a Leg Up in Fight for Venezuelan Gold Mine"
-  },
-  {
-   "c": "tech",
-   "s": "WSJ",
-   "t": "網路攻擊擾亂全球企業，美國企業界忙於應對",
-   "pts": [
-    "本期另提到美國將派陸戰隊赴關達那摩灣演習，以及特斯拉首批Cybercab買家。"
-   ],
-   "b": "本期另提到美國將派陸戰隊赴關達那摩灣演習，以及特斯拉首批Cybercab買家。",
-   "u": "https://www.wsj.com/business/corporate-america-scrambles-as-cyberattacks-disrupt-businesses-worldwide-7311e099?mod=rss_Technology",
-   "p": "2026-12-19T11:49:00.000Z",
-   "o": "Corporate America Scrambles as Cyberattacks Disrupt Businesses Worldwide"
-  },
-  {
-   "c": "tech",
-   "s": "科技新報",
-   "t": "AI 比價成購物新常態，零售商面臨顧客跳槽危機",
-   "pts": [
-    "Harris Poll為Mirakl所做調查顯示，近半受訪者若經AI找到更便宜替代品，對原零售商忠誠度會降低。",
-    "黑色星期五期間有半數線上購物者曾用AI助理找優惠。",
-    "SAP研究指出，香港有40%消費者定期依賴AI決定買什麼。",
-    "零售商需在導入AI之際兼顧價格、信任與忠誠度。"
-   ],
-   "b": "Harris Poll為Mirakl所做調查顯示，近半受訪者若經AI找到更便宜替代品，對原零售商忠誠度會降低。黑色星期五期間有半數線上購物者曾用AI助理找優惠。SAP研究指出，香港有40%消費者定期依賴AI決定買什麼。零售商需在導入AI之際兼顧價格、信任與忠誠度。",
-   "u": "https://technews.tw/2026/12/19/ai-shopping-threatens-retail-loyalty-as-customers-hunt-deals/",
-   "p": "2026-12-19T08:30:31.000Z",
-   "o": "AI 比價成購物新常態，零售商面臨顧客跳槽危機"
-  },
-  {
-   "c": "fin",
-   "s": "財經新報",
-   "t": "Google 一年狂推四款第八代 TPU：改採封裝、記憶體升級，為何牽動台灣供應鏈？",
-   "pts": [
-    "Google一年內推出四款第八代TPU系統，針對不同工作負載分工。",
-    "11月發表的TPU 8tx主打機密推論，8i Max主打超長前後文。",
-    "AI代理興起使單一請求觸發大量操作，帶動需求，TPU客戶已近100家。",
-    "新品未採全新晶片：8tx沿用8t晶片，8i Max將兩顆8i整合於同一封裝。"
-   ],
-   "b": "Google一年內推出四款第八代TPU系統，針對不同工作負載分工。11月發表的TPU 8tx主打機密推論，8i Max主打超長前後文。AI代理興起使單一請求觸發大量操作，帶動需求，TPU客戶已近100家。新品未採全新晶片：8tx沿用8t晶片，8i Max將兩顆8i整合於同一封裝。",
-   "u": "https://finance.technews.tw/2026/12/19/why-google-tpus-getting-smaller-ai-agent-era/",
-   "p": "2026-12-19T06:00:28.000Z",
-   "o": "Google 一年狂推四款第八代 TPU：改採封裝、記憶體升級，為何牽動台灣供應鏈？"
-  },
-  {
-   "c": "fin",
-   "s": "財經新報",
-   "t": "緯創豪砸 223 億元擴大全球 AI 布局，訂單能見度直達 2028 年",
-   "pts": [
-    "緯創董事會通過多項投資及資本支出案，累計223.45億元，布局台、美、墨、越。",
-    "新竹縣廠區新增資本支出107億元，因應次世代AI產品。",
-    "市場預期其承接北美雲端業者訂單，能見度可延伸至2028年。",
-    "董事長林憲銘曾指出，NeoCloud業者未來一至兩年可能進入整合期。"
-   ],
-   "b": "緯創董事會通過多項投資及資本支出案，累計223.45億元，布局台、美、墨、越。新竹縣廠區新增資本支出107億元，因應次世代AI產品。市場預期其承接北美雲端業者訂單，能見度可延伸至2028年。董事長林憲銘曾指出，NeoCloud業者未來一至兩年可能進入整合期。",
-   "u": "https://finance.technews.tw/2026/12/19/wistron-splashes-nt22-3-billion-to-expand-global-ai-footprint/",
-   "p": "2026-12-19T05:00:56.000Z",
-   "o": "緯創豪砸 223 億元擴大全球 AI 布局，訂單能見度直達 2028 年"
-  },
-  {
-   "c": "fin",
-   "s": "財經新報",
-   "t": "Anthropic 市值突破 2 兆美元！納入那斯達克 100 指數再添成長動能",
-   "pts": [
-    "Anthropic 18日股價大漲12%，市值達2.07兆美元，列美國第七大。",
-    "公司11月完成IPO，預計下週一納入那斯達克100指數。",
-    "Piper Sandler首評「買進」，目標價170美元。",
-    "同日標普500與那斯達克100上漲1.5%，美股連三日走高。"
-   ],
-   "b": "Anthropic 18日股價大漲12%，市值達2.07兆美元，列美國第七大。公司11月完成IPO，預計下週一納入那斯達克100指數。Piper Sandler首評「買進」，目標價170美元。同日標普500與那斯達克100上漲1.5%，美股連三日走高。",
-   "u": "https://finance.technews.tw/2026/12/19/anthropics-market-cap-surpasses-2-trillion/",
-   "p": "2026-12-19T03:45:47.000Z",
-   "o": "Anthropic 市值突破 2 兆美元！納入那斯達克 100 指數再添成長動能"
-  },
-  {
-   "c": "fin",
-   "s": "財經新報",
-   "t": "從〈魔獸世界〉公會會長到 Twitch 新任執行長，吉列特揭打遊戲練出的 6 大管理能力",
-   "pts": [
-    "吉列特將接任Twitch執行長，並卸下Verily執行長與Discord董事長職務。",
-    "他認為《魔獸世界》公會會長經歷培養出管理能力，並歸納為六項。",
-    "研究者曾以他為例，指稱職的遊戲公會會長等於上了沉浸式領導課。"
-   ],
-   "b": "吉列特將接任Twitch執行長，並卸下Verily執行長與Discord董事長職務。他認為《魔獸世界》公會會長經歷培養出管理能力，並歸納為六項。研究者曾以他為例，指稱職的遊戲公會會長等於上了沉浸式領導課。",
-   "u": "https://finance.technews.tw/2026/12/19/6-lessons-twitch-new-ceo-learned-from-wow/",
-   "p": "2026-12-19T03:00:42.000Z",
-   "o": "從〈魔獸世界〉公會會長到 Twitch 新任執行長，吉列特揭打遊戲練出的 6 大管理能力"
-  },
-  {
-   "c": "fin",
-   "s": "財經新報",
-   "t": "Nvidia 回聘黃仁勳內幕曝光，董事會曾諮詢美國國家安全官員意見",
-   "pts": [
-    "輝達董事會信函稱，獲川普政府高層保證黃仁勳不構成國安風險後才決定回聘。",
-    "黃仁勳11月12日離職，董事會主席17日稱無意讓其復職，六天後卻宣布回歸。",
-    "參議員布克要求輝達於1月3日前回答17項問題。",
-    "參議院銀行委員會主席史考特表示，若董事會主席及法務長拒出席將考慮強制傳喚。"
-   ],
-   "b": "輝達董事會信函稱，獲川普政府高層保證黃仁勳不構成國安風險後才決定回聘。黃仁勳11月12日離職，董事會主席17日稱無意讓其復職，六天後卻宣布回歸。參議員布克要求輝達於1月3日前回答17項問題。參議院銀行委員會主席史考特表示，若董事會主席及法務長拒出席將考慮強制傳喚。",
-   "u": "https://finance.technews.tw/2026/12/19/inside-story-revealed-why-nvidia-re-hired-jensen-huang/",
-   "p": "2026-12-19T03:00:29.000Z",
-   "o": "Nvidia 回聘黃仁勳內幕曝光，董事會曾諮詢美國國家安全官員意見"
-  },
-  {
-   "c": "pol",
-   "s": "WSJ",
-   "t": "77歲阿嬤靠禱告與機器人救護車逃出俄軍殺戮區",
-   "pts": [
-    "烏克蘭平民在無人機密布的無人地帶艱難求生。",
-    "機器人既能殺人，也能救人。"
-   ],
-   "b": "烏克蘭平民在無人機密布的無人地帶艱難求生。機器人既能殺人，也能救人。",
-   "u": "https://www.wsj.com/world/europe/this-77-year-old-granny-fled-russias-kill-zone-on-a-prayer-and-a-robot-ambulance-88e3ba9f?mod=rss_worldnews",
-   "p": "2026-12-19T03:00:00.000Z",
-   "o": "This 77-Year-Old Granny Fled Russia’s Kill Zone on a Prayer and a Robot Ambulance"
-  },
-  {
-   "c": "fin",
-   "s": "財經新報",
-   "t": "AI 接手例行工作後，專家籲企業重新設計留給人的任務",
-   "pts": [
-    "專家薩盧賈指出，自動化拿走簡單案件後，剩下的案件可能更費時。",
-    "他建議企業衡量含審查、等待與重工的完整流程，依判斷強度規劃人力。",
-    "例行工作是資淺員工的學習途徑，企業應透過督導案例檢討保留學習機會。"
-   ],
-   "b": "專家薩盧賈指出，自動化拿走簡單案件後，剩下的案件可能更費時。他建議企業衡量含審查、等待與重工的完整流程，依判斷強度規劃人力。例行工作是資淺員工的學習途徑，企業應透過督導案例檢討保留學習機會。",
-   "u": "https://finance.technews.tw/2026/12/19/when-ai-takes-the-routine-work-redesign-what-remains/",
-   "p": "2026-12-19T02:30:04.000Z",
-   "o": "AI 接手例行工作後，專家籲企業重新設計留給人的任務"
   }
  ]
 }
