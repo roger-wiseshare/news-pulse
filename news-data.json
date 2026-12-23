@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T00:23:53.000Z",
+ "updated": "2026-12-23T00:26:05.000Z",
  "items": [
   {
    "c": "tech",
@@ -202,18 +202,6 @@
    "u": "https://www.trefis.com/stock/tko/articles/637540/why-are-investors-paying-a-premium-for-tko-stock/2026-12-22?.tsrc=rss",
    "p": "2026-12-22T23:07:27.000Z",
    "o": "Why Are Investors Paying A Premium For TKO Stock?"
-  },
-  {
-   "c": "fin",
-   "s": "WSJ",
-   "t": "WSJ美元指數下跌0.02%至100.39",
-   "pts": [
-    "WSJ美元指數小幅下滑，已連續兩個交易日下跌。"
-   ],
-   "b": "WSJ美元指數小幅下滑，已連續兩個交易日下跌。",
-   "u": "https://www.wsj.com/finance/currencies/yen-may-weaken-vs-some-currencies-amid-risk-appetite-43112eea?mod=rss_markets_main",
-   "p": "2026-12-22T22:47:00.000Z",
-   "o": "The WSJ Dollar Index Falls 0.02% to 100.39"
   },
   {
    "c": "fin",
@@ -436,18 +424,6 @@
    "o": "Wall Street’s Greatest Fear for 2027? AI-Powered Cyberattacks"
   },
   {
-   "c": "fin",
-   "s": "WSJ",
-   "t": "科技、媒體與電信綜述：市場談話",
-   "pts": [
-    "內容涵蓋輝達、AI、Evercore ISI等。"
-   ],
-   "b": "內容涵蓋輝達、AI、Evercore ISI等。",
-   "u": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-79f9972d?mod=rss_Technology",
-   "p": "2026-12-22T21:54:00.000Z",
-   "o": "Tech, Media & Telecom Roundup: Market Talk"
-  },
-  {
    "c": "tech",
    "s": "WSJ",
    "t": "標普調降輝達信用評等",
@@ -510,16 +486,40 @@
   },
   {
    "c": "tech",
-   "s": "WSJ",
-   "t": "在美國受冷落的資料中心開發商，在加拿大受到歡迎",
+   "s": "DIGITIMES",
+   "t": "DIGITIMES Today：美升級AI管制「短空長多」| 三星2027年HBM龍頭勝券在握？| 雷虎看好市場進入規模化採購期",
    "pts": [
-    "Anthropic、Meta與微軟選擇在加拿大設資料中心，看中充裕的土地與電力。",
-    "但當地反對聲浪升高。"
+    "美國商務部BIS於11月19日實施先進晶片及遠端算力管制新規，向新加坡、馬來西亞、泰國、印尼與巴西出口受管制的先進運算晶片及設備須事先申請許可。",
+    "經濟部統計處長黃偉傑表示，詢問多家廠商後，回覆雲端服務供應商（CSP）需求很大。"
    ],
-   "b": "Anthropic、Meta與微軟選擇在加拿大設資料中心，看中充裕的土地與電力。但當地反對聲浪升高。",
-   "u": "https://www.wsj.com/tech/ai/data-center-developers-scorned-in-the-u-s-see-a-welcome-mat-in-canada-ea4c43d3?mod=rss_Technology",
+   "b": "美國商務部BIS於11月19日實施先進晶片及遠端算力管制新規，向新加坡、馬來西亞、泰國、印尼與巴西出口受管制的先進運算晶片及設備須事先申請許可。經濟部統計處長黃偉傑表示，詢問多家廠商後，回覆雲端服務供應商（CSP）需求很大。",
+   "u": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000779123_BZK0GJ0L3FXE952NQWN9T",
    "p": "2026-12-22T21:00:00.000Z",
-   "o": "Data-Center Developers Scorned in the U.S. See a Welcome Mat in Canada"
+   "o": "DIGITIMES Today：美升級AI管制「短空長多」| 三星2027年HBM龍頭勝券在握？| 雷虎看好市場進入規模化採購期"
+  },
+  {
+   "c": "pol",
+   "s": "WSJ",
+   "t": "觀點｜問題在稀土，笨蛋",
+   "pts": [
+    "文章稱中國在貿易戰中擊敗川普，晶片出口管制成為犧牲品。"
+   ],
+   "b": "文章稱中國在貿易戰中擊敗川普，晶片出口管制成為犧牲品。",
+   "u": "https://www.wsj.com/opinion/its-the-rare-earths-stupid-406b458f?mod=rss_worldnews",
+   "p": "2026-12-22T20:59:00.000Z",
+   "o": "Opinion | It’s the Rare Earths, Stupid"
+  },
+  {
+   "c": "fin",
+   "s": "WSJ",
+   "t": "觀點｜馬斯克為巴菲特家族樹立榜樣",
+   "pts": [
+    "文章提問：為何不把波克夏股票放進每位符合資格孩童的川普帳戶？"
+   ],
+   "b": "文章提問：為何不把波克夏股票放進每位符合資格孩童的川普帳戶？",
+   "u": "https://www.wsj.com/opinion/musk-sets-an-example-for-the-buffetts-011d387b?mod=rss_markets_main",
+   "p": "2026-12-22T20:58:00.000Z",
+   "o": "Opinion | Musk Sets an Example for the Buffetts"
   }
  ]
 }
