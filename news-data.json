@@ -1,528 +1,518 @@
 {
- "updated": "2026-12-29T12:37:09.000Z",
+ "updated": "2026-12-30T00:46:39.000Z",
  "items": [
   {
-   "c": "fin",
-   "s": "Yahoo Finance",
-   "t": "20年後的 VDC 會在哪？歷史給的提示",
+   "c": "tech",
+   "s": "科技新報",
+   "t": "特斯拉車門把手設計恐使人受困，美擴大調查 370 萬輛車",
    "pts": [
-    "這檔消費必需品 ETF 在2026年表現亮眼，但其長期紀錄顯示報酬將是較慢但穩健。"
+    "美國NHTSA宣布，將去年9月針對17萬4,000輛 Model Y 的初步評估升級為工程分析。",
+    "調查範圍擴及美國境內幾乎所有特斯拉車輛，共370萬輛，配備電子車門把手但車外無機械解鎖裝置。",
+    "中國今年8月下令史上最大規模召回，涵蓋特斯拉等9家車廠約430萬輛，其中特斯拉298萬輛，並計劃自2027年起禁用嵌入式門把手。",
+    "特斯拉稱在中國將加裝警示標籤，並以OTA更新讓車輛碰撞後自動降下車窗。"
    ],
-   "b": "這檔消費必需品 ETF 在2026年表現亮眼，但其長期紀錄顯示報酬將是較慢但穩健。",
-   "u": "https://www.fool.com/investing/2026/12/29/where-will-vdc-be-in-20-years-here-s-what-history-suggests/?.tsrc=rss",
-   "p": "2026-12-29T12:20:02.000Z",
-   "o": "Where Will VDC Be in 20 Years? Here's What History Suggests."
-  },
-  {
-   "c": "fin",
-   "s": "Yahoo Finance",
-   "t": "債券殖利率走高，華爾街期貨偏低",
-   "pts": [
-    "美股期貨週二盤前偏低，因債券殖利率上升。"
-   ],
-   "b": "美股期貨週二盤前偏低，因債券殖利率上升。",
-   "u": "https://finance.yahoo.com/markets/articles/wall-street-futures-lean-lower-121651299.html?.tsrc=rss",
-   "p": "2026-12-29T12:16:51.000Z",
-   "o": "Wall Street Futures Lean Lower Amid Higher Bond Yields"
+   "b": "美國NHTSA宣布，將去年9月針對17萬4,000輛 Model Y 的初步評估升級為工程分析。調查範圍擴及美國境內幾乎所有特斯拉車輛，共370萬輛，配備電子車門把手但車外無機械解鎖裝置。中國今年8月下令史上最大規模召回，涵蓋特斯拉等9家車廠約430萬輛，其中特斯拉298萬輛，並計劃自2027年起禁用嵌入式門把手。特斯拉稱在中國將加裝警示標籤，並以OTA更新讓車輛碰撞後自動降下車窗。",
+   "u": "https://technews.tw/2026/12/30/us-regulator-expands-tesla-door-handle-probe-to-3-7-million-vehicles/",
+   "p": "2026-12-30T00:40:12.000Z",
+   "o": "特斯拉車門把手設計恐使人受困，美擴大調查 370 萬輛車"
   },
   {
    "c": "tech",
    "s": "科技新報",
-   "t": "MyData爆資安事件 數發部：45萬戶籍資料恐被不當下載",
+   "t": "Google 測試環境遭入侵，Gemini 4 Hydrogen、Carbon 程式碼副本遭竊",
    "pts": [
-    "數發部表示，駭客利用AI工具繞過 MyData 身分驗證程式，透過內政部戶籍資料庫與 MyData 的 API，可能不當下載或讀取45萬8,986戶戶籍資料。",
-    "該數字約占全台戶籍資料4.6%，外洩欄位為戶籍謄本內容，不含信用卡、銀行帳戶、手機號碼或電子郵件。",
-    "數發部12月16日發現服務量異常，通報為第3級資安事件；駭客自11月初起每日多次少量讀取資料。",
-    "事後以另一套AI工具才檢出該高風險弱點，顯示不同AI資安工具有其侷限。",
-    "數發部已報請調查局立案調查，並將於30日上午10時在 MyData 網站公告查詢網址。"
+    "Google 29日證實，耶誕節期間 Gemini 模型的獨立雲端測試環境遭入侵，Alphabet 同日向SEC通報。",
+    "攻擊者24、25日利用涉及員工憑證的漏洞，取得 Gemini 4 Hydrogen 與 Carbon 部分版本的「程式碼副本」。",
+    "Google 稱已封鎖存取，目前無跡象顯示模型遭竄改、客戶或訓練資料外洩，並與執法單位合作追查。",
+    "研究人員指出，「程式碼副本」是否為模型權重並不明確，風險難以判斷。"
    ],
-   "b": "數發部表示，駭客利用AI工具繞過 MyData 身分驗證程式，透過內政部戶籍資料庫與 MyData 的 API，可能不當下載或讀取45萬8,986戶戶籍資料。該數字約占全台戶籍資料4.6%，外洩欄位為戶籍謄本內容，不含信用卡、銀行帳戶、手機號碼或電子郵件。數發部12月16日發現服務量異常，通報為第3級資安事件；駭客自11月初起每日多次少量讀取資料。事後以另一套AI工具才檢出該高風險弱點，顯示不同AI資安工具有其侷限。數發部已報請調查局立案調查，並將於30日上午10時在 MyData 網站公告查詢網址。",
-   "u": "https://infosecu.technews.tw/2026/12/29/mydata-data-breach-security-incident-ministry-of-information-and-communications-450000-household-registration-data-may-be-improperly-downloaded/",
-   "p": "2026-12-29T12:12:08.000Z",
-   "o": "MyData爆資安事件 數發部：45萬戶籍資料恐被不當下載"
+   "b": "Google 29日證實，耶誕節期間 Gemini 模型的獨立雲端測試環境遭入侵，Alphabet 同日向SEC通報。攻擊者24、25日利用涉及員工憑證的漏洞，取得 Gemini 4 Hydrogen 與 Carbon 部分版本的「程式碼副本」。Google 稱已封鎖存取，目前無跡象顯示模型遭竄改、客戶或訓練資料外洩，並與執法單位合作追查。研究人員指出，「程式碼副本」是否為模型權重並不明確，風險難以判斷。",
+   "u": "https://infosecu.technews.tw/2026/12/30/google-s-standalone-cloud-test-environment-hosting-gemini-models-hit-by-cyber-intrusion/",
+   "p": "2026-12-30T00:34:35.000Z",
+   "o": "Google 測試環境遭入侵，Gemini 4 Hydrogen、Carbon 程式碼副本遭竊"
+  },
+  {
+   "c": "tech",
+   "s": "科技新報",
+   "t": "把 8979 參數語音 AI 塞進 1 張 QR Code，尼泊爾團隊實現免下載掃碼發聲",
+   "pts": [
+    "Ampixa Labs 將一套文字轉語音模型壓進單一QR Code，每個數值由16位元壓縮至平均約2.5位元，體積由18.3KB縮至不到2.8KB。",
+    "模型資料位於網址「#」之後，不會傳到伺服器；但執行程式仍需從 Ampixa 網頁載入。",
+    "200句英文測試中，單碼版字詞錯誤率11.04%，雙碼版19.26%，約11萬參數的203KB版本僅3.89%。",
+    "開發者坦言放進QR Code純屬噱頭展示，真正目標是讓語音功能能在 Arduino Uno 等極小晶片上運作。"
+   ],
+   "b": "Ampixa Labs 將一套文字轉語音模型壓進單一QR Code，每個數值由16位元壓縮至平均約2.5位元，體積由18.3KB縮至不到2.8KB。模型資料位於網址「#」之後，不會傳到伺服器；但執行程式仍需從 Ampixa 網頁載入。200句英文測試中，單碼版字詞錯誤率11.04%，雙碼版19.26%，約11萬參數的203KB版本僅3.89%。開發者坦言放進QR Code純屬噱頭展示，真正目標是讓語音功能能在 Arduino Uno 等極小晶片上運作。",
+   "u": "https://technews.tw/2026/12/30/ai-voice-model-single-qr-code/",
+   "p": "2026-12-30T00:30:30.000Z",
+   "o": "把 8979 參數語音 AI 塞進 1 張 QR Code，尼泊爾團隊實現免下載掃碼發聲"
+  },
+  {
+   "c": "tech",
+   "s": "科技新報",
+   "t": "明年亞洲熱門企業：專家推台積電、三星、海力士",
+   "pts": [
+    "日經調查指出，專家推薦2027年值得關注的亞洲企業包括台積電、三星電子與SK海力士，能源等基礎設施企業也獲點名。",
+    "富邦投顧預估台積電先進封裝月產能將由2026年底的12萬片增至2028年底的22萬片，日月光與京元電子可望受惠。",
+    "韓國券商預估三星與SK海力士2027年營收與營益將創新高，長約銷售模式提升抗現貨價下跌能力。",
+    "中港市場方面，光大證券國際看好國泰航空與中國廣核電力等較不受景氣波動影響的基礎設施企業。"
+   ],
+   "b": "日經調查指出，專家推薦2027年值得關注的亞洲企業包括台積電、三星電子與SK海力士，能源等基礎設施企業也獲點名。富邦投顧預估台積電先進封裝月產能將由2026年底的12萬片增至2028年底的22萬片，日月光與京元電子可望受惠。韓國券商預估三星與SK海力士2027年營收與營益將創新高，長約銷售模式提升抗現貨價下跌能力。中港市場方面，光大證券國際看好國泰航空與中國廣核電力等較不受景氣波動影響的基礎設施企業。",
+   "u": "https://technews.tw/2026/12/30/top-asian-companies-tsmc-samsung-sk-hynix/",
+   "p": "2026-12-30T00:20:54.000Z",
+   "o": "明年亞洲熱門企業：專家推台積電、三星、海力士"
   },
   {
    "c": "fin",
    "s": "Yahoo Finance",
-   "t": "華爾街看好標普500連續第五年上漲，上一次是2007年",
+   "t": "股市近30年來首度拉警報：依歷史看2027年標普500走向",
    "pts": [
-    "策略師對2027年幾乎一面倒看多。",
-    "但上次股市連續這麼多年上漲時，慶祝以不愉快收場。",
-    "升息的聯準會與兩個關鍵日期，可能決定歷史是否重演。"
+    "估值正逼近網路泡沫時期的水準。"
    ],
-   "b": "策略師對2027年幾乎一面倒看多。但上次股市連續這麼多年上漲時，慶祝以不愉快收場。升息的聯準會與兩個關鍵日期，可能決定歷史是否重演。",
-   "u": "https://247wallst.com/investing/2026/12/29/wall-street-sees-a-fifth-straight-up-year-for-the-sp-500-the-last-fifth-year-was-2007/?.tsrc=rss",
-   "p": "2026-12-29T12:02:29.000Z",
-   "o": "Wall Street Sees a Fifth Straight Up Year for the S&P 500. The Last Fifth Year Was 2007"
+   "b": "估值正逼近網路泡沫時期的水準。",
+   "u": "https://www.fool.com/investing/2026/12/29/the-stock-market-is-sounding-an-alarm-for-the-first-time-in-nearly-30-years-here-s-where-the-s-and-p-500-is-headed-in-2027-according-to-history/?.tsrc=rss",
+   "p": "2026-12-30T00:20:02.000Z",
+   "o": "The Stock Market Is Sounding an Alarm for the First Time in Nearly 30 Years. Here's Where the S&P 500 Is Headed in 2027, According to History."
+  },
+  {
+   "c": "tech",
+   "s": "科技新報",
+   "t": "2027 年 IPO 熱潮延續？OpenAI、Databricks 受矚",
+   "pts": [
+    "Renaissance Capital統計，美國今年迄今IPO募資達2,303億美元，遠高於去年的440億美元；Anthropic與SpaceX先後掛牌。",
+    "OpenAI已祕密遞交IPO申請，據報可能2027年春季掛牌，近期尋求以1.25兆美元估值募資。",
+    "OpenAI第三季年化營收逼近500億美元、年增約70%，但今年與明年現金消耗預估分別達450億與400億美元。",
+    "Databricks 本月以2,360億美元估值募資40億美元；Lambda、Oura、Whoop、Anduril 也是熱門候選。",
+    "Direxion 認為2027年科技IPO需求仍強，但取決於利率、股市與投資人風險偏好。"
+   ],
+   "b": "Renaissance Capital統計，美國今年迄今IPO募資達2,303億美元，遠高於去年的440億美元；Anthropic與SpaceX先後掛牌。OpenAI已祕密遞交IPO申請，據報可能2027年春季掛牌，近期尋求以1.25兆美元估值募資。OpenAI第三季年化營收逼近500億美元、年增約70%，但今年與明年現金消耗預估分別達450億與400億美元。Databricks 本月以2,360億美元估值募資40億美元；Lambda、Oura、Whoop、Anduril 也是熱門候選。Direxion 認為2027年科技IPO需求仍強，但取決於利率、股市與投資人風險偏好。",
+   "u": "https://finance.technews.tw/2026/12/30/2027-ipo-boom-openai-databricks/",
+   "p": "2026-12-30T00:15:06.000Z",
+   "o": "2027 年 IPO 熱潮延續？OpenAI、Databricks 受矚"
+  },
+  {
+   "c": "tech",
+   "s": "科技新報",
+   "t": "從「降低移工失聯率」開始，產業有責任落實外籍移工管理政策",
+   "pts": [
+    "勞動部12月21日表示，將有條件分三階段開放營造業增額2.5萬名移工，前提是移工失聯率下降。",
+    "第一階段先核發1萬名；失聯率降至3.5%才核發第二期8,000名；降至各產業平均3%才核發最後7,000名。",
+    "勞動力發展署稱營造業移工失聯率已由2023年的6.36%降至4.42%。",
+    "作者建議政府公布失聯人數而非比率、加重雇主責任，並要求上市公司揭露供應鏈的移工管理訊息。"
+   ],
+   "b": "勞動部12月21日表示，將有條件分三階段開放營造業增額2.5萬名移工，前提是移工失聯率下降。第一階段先核發1萬名；失聯率降至3.5%才核發第二期8,000名；降至各產業平均3%才核發最後7,000名。勞動力發展署稱營造業移工失聯率已由2023年的6.36%降至4.42%。作者建議政府公布失聯人數而非比率、加重雇主責任，並要求上市公司揭露供應鏈的移工管理訊息。",
+   "u": "https://finance.technews.tw/2026/12/30/reducing-migrant-worker-runaway-rates-industry-management-responsibility/",
+   "p": "2026-12-30T00:10:05.000Z",
+   "o": "從「降低移工失聯率」開始，產業有責任落實外籍移工管理政策"
+  },
+  {
+   "c": "tech",
+   "s": "科技新報",
+   "t": "AI 幻覺攻進法庭，連律師都被騙",
+   "pts": [
+    "美國佛州聯邦法院處理FTX延伸訴訟時，異議律師雷曼承認以AI做法律研究與撰寫書狀，卻未妥善查證引註。",
+    "這次AI不只捏造案號，更把真實判決配上判決根本沒說過的法律主張，能輕易通過初步形式審查。",
+    "摩爾法官察覺引註不一致，裁定要求律師揭露是否使用AI；調閱對話紀錄需考量律師與當事人祕密特權等原則。",
+    "文章指出，律師很難以被AI誤導作為免責理由；雷曼坦承疏失，承諾事務所往後將設立常設規定。"
+   ],
+   "b": "美國佛州聯邦法院處理FTX延伸訴訟時，異議律師雷曼承認以AI做法律研究與撰寫書狀，卻未妥善查證引註。這次AI不只捏造案號，更把真實判決配上判決根本沒說過的法律主張，能輕易通過初步形式審查。摩爾法官察覺引註不一致，裁定要求律師揭露是否使用AI；調閱對話紀錄需考量律師與當事人祕密特權等原則。文章指出，律師很難以被AI誤導作為免責理由；雷曼坦承疏失，承諾事務所往後將設立常設規定。",
+   "u": "https://finance.technews.tw/2026/12/30/atty-admits-to-ai-citation-errors-in-fenwick-ftx-deal-fight/",
+   "p": "2026-12-30T00:00:06.000Z",
+   "o": "AI 幻覺攻進法庭，連律師都被騙"
   },
   {
    "c": "fin",
    "s": "Yahoo Finance",
-   "t": "「七巨頭」2027年獲利成長恐慢於其餘市場",
+   "t": "Brink's 週二股價為何領漲大盤",
    "pts": [
-    "更廣泛的獲利成長，應意味著2027年股市表現也更為廣泛。"
+    "一家知名投行的分析師大幅調高了目標價。"
    ],
-   "b": "更廣泛的獲利成長，應意味著2027年股市表現也更為廣泛。",
-   "u": "https://www.fool.com/investing/2026/12/29/the-magnificent-seven-could-see-slower-earnings-growth-than-the-rest-of-the-market-in-2027-heres-the-etf-to-buy/?.tsrc=rss",
-   "p": "2026-12-29T12:02:02.000Z",
-   "o": "The “Magnificent Seven” Could See Slower Earnings Growth Than the Rest of the Market in 2027. Here's the ETF to Buy."
+   "b": "一家知名投行的分析師大幅調高了目標價。",
+   "u": "https://www.fool.com/investing/2026/12/29/why-brink-s-stock-topped-the-market-on-tuesday/?.tsrc=rss",
+   "p": "2026-12-29T23:53:11.000Z",
+   "o": "Why Brink's Stock Topped the Market on Tuesday"
   },
   {
    "c": "fin",
    "s": "Yahoo Finance",
-   "t": "等權重基金 RSP 一年賺79億美元，持有人無須為此繳稅",
+   "t": "Fortinet 今天為何上漲",
    "pts": [
-    "RSP 是以等權重持有標普500大型美國公司的基金。",
-    "文章設想的情境是在退休帳戶之外買進 RSP。"
+    "Google遭駭事件正替資安股帶來支撐，而 Fortinet 本就漲勢強勁。"
    ],
-   "b": "RSP 是以等權重持有標普500大型美國公司的基金。文章設想的情境是在退休帳戶之外買進 RSP。",
-   "u": "https://www.trefis.com/stock/rsp/articles/639505/equal-weight-fund-rsp-made-7-9-billion-in-gains-in-a-year-its-owners-owed-no-tax-on-them/2026-12-29?.tsrc=rss",
-   "p": "2026-12-29T12:00:56.000Z",
-   "o": "Equal-Weight Fund RSP Made $7.9 Billion In Gains In A Year. Its Owners Owed No Tax On Them"
+   "b": "Google遭駭事件正替資安股帶來支撐，而 Fortinet 本就漲勢強勁。",
+   "u": "https://www.fool.com/investing/2026/12/29/why-fortinet-stock-is-up-today/?.tsrc=rss",
+   "p": "2026-12-29T23:53:02.000Z",
+   "o": "Why Fortinet Stock Was Up Today"
+  },
+  {
+   "c": "tech",
+   "s": "科技新報",
+   "t": "當 ChatGPT 走進房仲業，下一場房地產產業革命即將展開？",
+   "pts": [
+    "OpenAI 推出專屬「Real Estate Agent」外掛，整合 Cloze、Follow Up Boss、Lofty 等 CRM 與 DocuSign 等簽署系統。",
+    "房仲可在單一對話介面撰寫房源介紹、製作行銷素材、擬定跟進信件、生成虛擬布置圖並追蹤文件簽署。",
+    "ChatGPT 扮演協調與起草的前端，真實房源、客戶與合約資料仍留在合作服務商系統。",
+    "作者指出這對既有房地產科技業者造成壓力，也帶來資料權限與跨系統合規的挑戰。"
+   ],
+   "b": "OpenAI 推出專屬「Real Estate Agent」外掛，整合 Cloze、Follow Up Boss、Lofty 等 CRM 與 DocuSign 等簽署系統。房仲可在單一對話介面撰寫房源介紹、製作行銷素材、擬定跟進信件、生成虛擬布置圖並追蹤文件簽署。ChatGPT 扮演協調與起草的前端，真實房源、客戶與合約資料仍留在合作服務商系統。作者指出這對既有房地產科技業者造成壓力，也帶來資料權限與跨系統合規的挑戰。",
+   "u": "https://finance.technews.tw/2026/12/30/openai-launches-real-estate-agent-tool-for-property-market/",
+   "p": "2026-12-29T23:50:17.000Z",
+   "o": "當 ChatGPT 走進房仲業，下一場房地產產業革命即將展開？"
   },
   {
    "c": "fin",
    "s": "Yahoo Finance",
-   "t": "10萬美元投入那斯達克基金 QQQ：其中5萬美元與你的標普500基金重疊",
+   "t": "Nordson 股票還有一件事待證明",
    "pts": [
-    "假設你持有100萬美元 VOO（約500家美國大型公司），再投入10萬美元買進 QQQ（約100家那斯達克大型公司）。",
-    "文章探討你究竟買到了什麼。"
+    "Nordson 過去一年含股息報酬逾三分之一，同期標普500約9%。",
+    "成長最快的業務約占銷售四分之一，這波成長能否持續尚未確定。"
    ],
-   "b": "假設你持有100萬美元 VOO（約500家美國大型公司），再投入10萬美元買進 QQQ（約100家那斯達克大型公司）。文章探討你究竟買到了什麼。",
-   "u": "https://www.trefis.com/stock/qqq/articles/639503/100-000-in-nasdaq-fund-qqq-50-000-of-it-copies-your-s-p-500-fund/2026-12-29?.tsrc=rss",
-   "p": "2026-12-29T12:00:56.000Z",
-   "o": "$100,000 In Nasdaq Fund QQQ: $50,000 Of It Copies Your S&P 500 Fund"
+   "b": "Nordson 過去一年含股息報酬逾三分之一，同期標普500約9%。成長最快的業務約占銷售四分之一，這波成長能否持續尚未確定。",
+   "u": "https://www.trefis.com/stock/ndsn/articles/639178/nordson-stock-has-one-thing-left-to-prove/2026-12-29?.tsrc=rss",
+   "p": "2026-12-29T23:47:04.000Z",
+   "o": "Nordson Stock Has One Thing Left To Prove"
   },
   {
    "c": "fin",
    "s": "Yahoo Finance",
-   "t": "Moderna 股票最艱難的日子可能還沒結束",
+   "t": "今日股市，12月29日：美光領軍科技股下殺，那斯達克下滑、殖利率上升",
    "pts": [
-    "Moderna 股價週一（12月28日）下跌約6%，但過去一年仍漲逾600%，秋季期間在標普500下滑時持續上漲。",
-    "文章指出，其紀錄顯示市場下殺時，該股通常跌得比標普500深得多。"
+    "地緣政治緊張與科技股再度承壓，震盪華爾街，投資人重新評估2027年的股市前景。"
    ],
-   "b": "Moderna 股價週一（12月28日）下跌約6%，但過去一年仍漲逾600%，秋季期間在標普500下滑時持續上漲。文章指出，其紀錄顯示市場下殺時，該股通常跌得比標普500深得多。",
-   "u": "https://www.trefis.com/stock/mrna/articles/639691/moderna-stock-s-hardest-days-may-not-be-behind-it/2026-12-29?.tsrc=rss",
-   "p": "2026-12-29T11:55:10.000Z",
-   "o": "Moderna Stock's Hardest Days May Not Be Behind It"
+   "b": "地緣政治緊張與科技股再度承壓，震盪華爾街，投資人重新評估2027年的股市前景。",
+   "u": "https://www.fool.com/coverage/stock-market-today/2026/12/29/stock-market-today-dec-29-nasdaq-slides-as-micron-leads-tech-sell-off-and-treasury-yields-rise/?.tsrc=rss",
+   "p": "2026-12-29T23:40:08.000Z",
+   "o": "Stock Market Today, Dec. 29: Nasdaq Slides as Micron Leads Tech Sell-Off and Treasury Yields Rise"
   },
   {
    "c": "fin",
+   "s": "Yahoo Finance",
+   "t": "現在該買波音，還是再等等？",
+   "pts": [
+    "波音股價自1月下旬高點已跌逾三分之一，尚未反彈。",
+    "股價約162美元，似乎預設波音很快能把銷售轉成更多現金，但飛機業務仍虧損。",
+    "若想持有波音，問題在於現在買是否太早。"
+   ],
+   "b": "波音股價自1月下旬高點已跌逾三分之一，尚未反彈。股價約162美元，似乎預設波音很快能把銷售轉成更多現金，但飛機業務仍虧損。若想持有波音，問題在於現在買是否太早。",
+   "u": "https://www.trefis.com/stock/ba/articles/639225/should-you-buy-boeing-stock-now-or-wait/2026-12-29?.tsrc=rss",
+   "p": "2026-12-29T23:29:04.000Z",
+   "o": "Should You Buy Boeing Stock Now Or Wait?"
+  },
+  {
+   "c": "fin",
+   "s": "Yahoo Finance",
+   "t": "今天投資1,000美元於 VOO，歷史說10年後可能價值多少",
+   "pts": [
+    "Vanguard 標普500 ETF 仍是穩健的長期投資。"
+   ],
+   "b": "Vanguard 標普500 ETF 仍是穩健的長期投資。",
+   "u": "https://www.fool.com/investing/2026/12/29/if-you-invest-usd1-000-in-voo-today-here-s-what-history-says-it-could-be-worth-in-10-years/?.tsrc=rss",
+   "p": "2026-12-29T23:25:02.000Z",
+   "o": "If You Invest $1,000 in VOO Today, Here's What History Says It Could Be Worth in 10 Years"
+  },
+  {
+   "c": "fin",
+   "s": "Yahoo Finance",
+   "t": "美光股價為何持續下跌",
+   "pts": [
+    "記憶體短缺對美光極為有利，但投資人在想這能持續多久。"
+   ],
+   "b": "記憶體短缺對美光極為有利，但投資人在想這能持續多久。",
+   "u": "https://www.fool.com/investing/2026/12/29/why-micron-stock-keeps-falling/?.tsrc=rss",
+   "p": "2026-12-29T23:25:01.000Z",
+   "o": "Why Micron Stock Keeps Falling"
+  },
+  {
+   "c": "fin",
+   "s": "Yahoo Finance",
+   "t": "今日股市，12月29日：IonQ 因納入標普中型股400指數而大漲",
+   "pts": [
+    "投資人預期被動基金將買進，IonQ 股價12月29日上揚。"
+   ],
+   "b": "投資人預期被動基金將買進，IonQ 股價12月29日上揚。",
+   "u": "https://www.fool.com/coverage/stock-market-today/2026/12/29/stock-market-today-dec-29-ionq-jumps-on-s-and-p-midcap-400-inclusion/?.tsrc=rss",
+   "p": "2026-12-29T23:12:13.000Z",
+   "o": "Stock Market Today, Dec. 29: IonQ Jumps on S&P MidCap 400 Inclusion"
+  },
+  {
+   "c": "fin",
+   "s": "Yahoo Finance",
+   "t": "小型金融股篩選：Pathward 以價值與股票買回領先",
+   "pts": [
+    "小型金融股情緒不穩，金融類股自11月14日板塊ETF週收盤高點以來表現吃力。",
+    "評論提到資安疑慮與信用卡利率設上限的討論，後者將衝擊每股盈餘。"
+   ],
+   "b": "小型金融股情緒不穩，金融類股自11月14日板塊ETF週收盤高點以來表現吃力。評論提到資安疑慮與信用卡利率設上限的討論，後者將衝擊每股盈餘。",
+   "u": "https://finance.yahoo.com/markets/stocks/articles/small-cap-financials-screen-pathward-230935056.html?.tsrc=rss",
+   "p": "2026-12-29T23:09:35.000Z",
+   "o": "Small-cap financials screen: Pathward leads on value and buybacks"
+  },
+  {
+   "c": "fin",
+   "s": "Yahoo Finance",
+   "t": "五檔值得追蹤的 REIT ETF：殖利率、報酬與費用比較",
+   "pts": [
+    "篩選結果呈現清楚規律：五檔中四檔以美國為主，一檔涵蓋全球。",
+    "價格與報酬為指數快照，可能落後即時報價，數字截至12月29日篩選。"
+   ],
+   "b": "篩選結果呈現清楚規律：五檔中四檔以美國為主，一檔涵蓋全球。價格與報酬為指數快照，可能落後即時報價，數字截至12月29日篩選。",
+   "u": "https://finance.yahoo.com/real-estate/articles/five-reit-etfs-worth-tracking-230905873.html?.tsrc=rss",
+   "p": "2026-12-29T23:09:05.000Z",
+   "o": "Five REIT ETFs worth tracking: yields, returns, and costs compared"
+  },
+  {
+   "c": "fin",
+   "s": "Yahoo Finance",
+   "t": "Vanguard 標普500基金4年讓1萬美元翻倍，我預期接下來4年如何",
+   "pts": [
+    "即使企業獲利持續健康成長，投資人仍可能得接受低得多的報酬。"
+   ],
+   "b": "即使企業獲利持續健康成長，投資人仍可能得接受低得多的報酬。",
+   "u": "https://www.fool.com/investing/2026/12/29/vanguard-s-s-and-p-500-fund-has-doubled-a-usd10-000-investment-in-4-years-here-s-what-i-expect-from-the-next-4/?.tsrc=rss",
+   "p": "2026-12-29T23:07:01.000Z",
+   "o": "Vanguard's S&P 500 Fund Has Doubled a $10,000 Investment in 4 Years. Here's What I Expect From the Next 4."
+  },
+  {
+   "c": "fin",
+   "s": "Yahoo Finance",
+   "t": "Google Gemini 遭網路攻擊後，標普500與那斯達克創一週最大跌幅——NVDA、GOOG、SBUX、SPCX、COIN 受關注",
+   "pts": [
+    "在年底成交量清淡下，標普500與那斯達克100連續第二個交易日下跌。"
+   ],
+   "b": "在年底成交量清淡下，標普500與那斯達克100連續第二個交易日下跌。",
+   "u": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-drop-most-in-a-week-after-cyberattack-targets-google-s-gemini-nvda-goog-sbux-spcx-coin-in-focus/cNdDIwbRafX?.tsrc=rss",
+   "p": "2026-12-29T22:53:25.000Z",
+   "o": "S&P 500, Nasdaq Drop Most In A Week After Cyberattack Targets Google’s Gemini — NVDA, GOOG, SBUX, SPCX, COIN In Focus"
+  },
+  {
+   "c": "tech",
    "s": "WSJ",
-   "t": "假期交易清淡，恐放大美元波動",
+   "t": "評論｜2027年會帶來什麼？學生提出他們的預測",
    "pts": [
-    "DXY美元指數持平於106.408。",
-    "XS.com表示，在清淡交易中，美元易因地緣政治頭條與年底部位調整而出現被放大的波動。"
+    "內容涵蓋AI奇點、中東和平與其他變動中的目標。"
    ],
-   "b": "DXY美元指數持平於106.408。XS.com表示，在清淡交易中，美元易因地緣政治頭條與年底部位調整而出現被放大的波動。",
-   "u": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-as-traders-assess-u-s-strike-on-cuba-0079af17?mod=rss_markets_main",
-   "p": "2026-12-29T11:54:00.000Z",
-   "o": "Holiday-Thinned Trade Could Exaggerate Dollar Moves"
+   "b": "內容涵蓋AI奇點、中東和平與其他變動中的目標。",
+   "u": "https://www.wsj.com/opinion/what-will-2027-bring-students-make-their-predictions-0d952b81?mod=rss_Technology",
+   "p": "2026-12-29T22:53:00.000Z",
+   "o": "Opinion | What Will 2027 Bring? Students Make Their Predictions"
   },
   {
-   "c": "fin",
-   "s": "Yahoo Finance",
-   "t": "富國銀行：「聖誕行情不是水晶球」",
-   "pts": [
-    "富國銀行在新報告中表示，投資人不應以聖誕行情預測明年股市表現。",
-    "該行預期牛市在2027年將持續。"
-   ],
-   "b": "富國銀行在新報告中表示，投資人不應以聖誕行情預測明年股市表現。該行預期牛市在2027年將持續。",
-   "u": "https://finance.yahoo.com/markets/stocks/articles/why-wells-fargo-says-santa-115224769.html?.tsrc=rss",
-   "p": "2026-12-29T11:52:24.000Z",
-   "o": "Why Wells Fargo says \"a Santa Claus rally is no crystal ball\""
-  },
-  {
-   "c": "fin",
-   "s": "Yahoo Finance",
-   "t": "Archer Aviation 股票風險有多高？",
-   "pts": [
-    "開發 Midnight 電動空中計程車的 Archer 過去一年股價下跌約65%，同期標普500上漲約8%。",
-    "這波下跌不是大盤下殺造成的，因此若大盤下跌，跌幅將疊加其上。",
-    "文章探討大盤轉跌時，Archer 通常跌得多重、需要多久才能回復。"
-   ],
-   "b": "開發 Midnight 電動空中計程車的 Archer 過去一年股價下跌約65%，同期標普500上漲約8%。這波下跌不是大盤下殺造成的，因此若大盤下跌，跌幅將疊加其上。文章探討大盤轉跌時，Archer 通常跌得多重、需要多久才能回復。",
-   "u": "https://www.trefis.com/stock/achr/articles/639692/how-risky-is-archer-aviation-stock/2026-12-29?.tsrc=rss",
-   "p": "2026-12-29T11:50:38.000Z",
-   "o": "How Risky Is Archer Aviation Stock?"
-  },
-  {
-   "c": "fin",
-   "s": "Yahoo Finance",
-   "t": "AST SpaceMobile 持有人在股市下殺時可能損失更多",
-   "pts": [
-    "該股週一收盤價比5月下旬高點低約80%。",
-    "這波下跌發生在大盤撐住的期間，因此若大盤下殺，跌幅將疊加其上。",
-    "文章指出，過去市場下殺時，該股跌幅遠大於大盤。"
-   ],
-   "b": "該股週一收盤價比5月下旬高點低約80%。這波下跌發生在大盤撐住的期間，因此若大盤下殺，跌幅將疊加其上。文章指出，過去市場下殺時，該股跌幅遠大於大盤。",
-   "u": "https://www.trefis.com/stock/asts/articles/639693/ast-spacemobile-holders-could-lose-more-in-a-sell-off/2026-12-29?.tsrc=rss",
-   "p": "2026-12-29T11:50:38.000Z",
-   "o": "AST SpaceMobile Holders Could Lose More In A Sell-Off"
-  },
-  {
-   "c": "fin",
+   "c": "tech",
    "s": "WSJ",
-   "t": "美債殖利率升至四週高點，美股期貨下跌",
+   "t": "民主黨在美國攻擊古巴後重整國會議程",
    "pts": [
-    "避險性政府公債需求下降，加上油價走高加深通膨憂慮，推升殖利率，美股期貨隨之下跌。"
+    "本期提到民主黨在美國攻擊古巴後重新調整國會議程。",
+    "另提到Google表示其Gemini AI模型上週遭駭，以及烏克蘭轉向機器人以保護士兵性命。"
    ],
-   "b": "避險性政府公債需求下降，加上油價走高加深通膨憂慮，推升殖利率，美股期貨隨之下跌。",
-   "u": "https://www.wsj.com/finance/stocks/nasdaq-futures-follow-asia-europe-higher-72318904?mod=rss_markets_main",
-   "p": "2026-12-29T11:49:00.000Z",
-   "o": "U.S. Futures Fall as Treasury Yields Hit Four-Week High"
-  },
-  {
-   "c": "fin",
-   "s": "Yahoo Finance",
-   "t": "Salesforce 股票的最壞時刻可能還沒結束",
-   "pts": [
-    "Salesforce 股價過去一年下跌逾40%，同期標普500上漲約8%。",
-    "過去股市下殺時，該股通常跌得比大盤更深，有時回復緩慢。"
-   ],
-   "b": "Salesforce 股價過去一年下跌逾40%，同期標普500上漲約8%。過去股市下殺時，該股通常跌得比大盤更深，有時回復緩慢。",
-   "u": "https://www.trefis.com/stock/crm/articles/639696/why-salesforce-stock-s-worst-may-not-be-over/2026-12-29?.tsrc=rss",
-   "p": "2026-12-29T11:45:20.000Z",
-   "o": "Why Salesforce Stock's Worst May Not Be Over"
-  },
-  {
-   "c": "fin",
-   "s": "Yahoo Finance",
-   "t": "Bloom Energy 股票現在的最佳多頭論點是什麼？",
-   "pts": [
-    "Bloom Energy 股價過去一年漲逾一倍，同期標普500上漲約8%，公司營收也成長逾一倍。",
-    "作者質疑在這麼多好消息之後，還有什麼能推升股價。",
-    "公司在10月22日的電話會議上表示，客戶的回饋足以讓其著手準備下一階段。"
-   ],
-   "b": "Bloom Energy 股價過去一年漲逾一倍，同期標普500上漲約8%，公司營收也成長逾一倍。作者質疑在這麼多好消息之後，還有什麼能推升股價。公司在10月22日的電話會議上表示，客戶的回饋足以讓其著手準備下一階段。",
-   "u": "https://www.trefis.com/stock/be/articles/639738/what-s-the-best-case-for-bloom-energy-stock-now/2026-12-29?.tsrc=rss",
-   "p": "2026-12-29T11:35:23.000Z",
-   "o": "What's The Best Case For Bloom Energy Stock Now?"
-  },
-  {
-   "c": "fin",
-   "s": "Yahoo Finance",
-   "t": "什麼能推升 MP Materials 股價？",
-   "pts": [
-    "MP Materials 股價過去一年下跌約23%，同期標普500上漲約8%。",
-    "公司正在打造的業務，可能比目前銷售的任何產品都更重要，管理層在11月5日電話會議上提到，相關完整獲利預計2028年顯現。"
-   ],
-   "b": "MP Materials 股價過去一年下跌約23%，同期標普500上漲約8%。公司正在打造的業務，可能比目前銷售的任何產品都更重要，管理層在11月5日電話會議上提到，相關完整獲利預計2028年顯現。",
-   "u": "https://www.trefis.com/stock/mp/articles/639746/what-could-send-mp-materials-stock-higher/2026-12-29?.tsrc=rss",
-   "p": "2026-12-29T11:35:23.000Z",
-   "o": "What Could Send MP Materials Stock Higher?"
-  },
-  {
-   "c": "fin",
-   "s": "Yahoo Finance",
-   "t": "2027年可能更動盪，三種習慣幫助投資人保持冷靜",
-   "pts": [
-    "今年華爾街波動劇烈，2027年股市可能仍顛簸。",
-    "文章提出三種投資心態，協助投資人為長期報酬保持冷靜與紀律。"
-   ],
-   "b": "今年華爾街波動劇烈，2027年股市可能仍顛簸。文章提出三種投資心態，協助投資人為長期報酬保持冷靜與紀律。",
-   "u": "https://www.fool.com/investing/2026/12/29/2027-could-bring-more-volatility-here-are-3-habits-that-help-investors-stay-calm/?.tsrc=rss",
-   "p": "2026-12-29T11:30:01.000Z",
-   "o": "2027 Could Bring More Volatility. Here Are 3 Habits That Help Investors Stay Calm."
-  },
-  {
-   "c": "fin",
-   "s": "Yahoo Finance",
-   "t": "The Trade Desk 股價跌約六成，但現金增加了",
-   "pts": [
-    "The Trade Desk 股價到12月28日止一年下跌約60%，同期標普500報酬約8%，且銷售成長停滯。",
-    "股價下跌沒有觸及的是公司帶進的現金，過去一年高於前一年。"
-   ],
-   "b": "The Trade Desk 股價到12月28日止一年下跌約60%，同期標普500報酬約8%，且銷售成長停滯。股價下跌沒有觸及的是公司帶進的現金，過去一年高於前一年。",
-   "u": "https://www.trefis.com/stock/ttd/articles/639730/trade-desk-lost-about-60-but-its-cash-grew/2026-12-29?.tsrc=rss",
-   "p": "2026-12-29T11:29:27.000Z",
-   "o": "Trade Desk Lost About 60%, But Its Cash Grew"
-  },
-  {
-   "c": "fin",
-   "s": "Yahoo Finance",
-   "t": "摩根士丹利看標普500上看8,700點，牛市進入下一階段",
-   "pts": [
-    "摩根士丹利首席股票策略師表示，即使聯準會升息、波動升高，市場仍通過關鍵測試。",
-    "文章探討是哪些訊號讓他確信最糟已過，以及其看多論點可能在哪裡出現破口。"
-   ],
-   "b": "摩根士丹利首席股票策略師表示，即使聯準會升息、波動升高，市場仍通過關鍵測試。文章探討是哪些訊號讓他確信最糟已過，以及其看多論點可能在哪裡出現破口。",
-   "u": "https://247wallst.com/investing/2026/12/29/morgan-stanley-sees-the-sp-500-hitting-8700-as-the-bull-market-enters-its-next-phase/?.tsrc=rss",
-   "p": "2026-12-29T11:17:54.000Z",
-   "o": "Morgan Stanley Sees the S&P 500 Hitting 8,700 as the Bull Market Enters Its Next Phase"
+   "b": "本期提到民主黨在美國攻擊古巴後重新調整國會議程。另提到Google表示其Gemini AI模型上週遭駭，以及烏克蘭轉向機器人以保護士兵性命。",
+   "u": "https://www.wsj.com/tech/ai/democrats-rework-their-congressional-agenda-after-attack-on-cuba-fb0e69ef?mod=rss_Technology",
+   "p": "2026-12-29T22:49:00.000Z",
+   "o": "Democrats Rework Their Congressional Agenda After Attack on Cuba"
   },
   {
    "c": "pol",
    "s": "WSJ",
-   "t": "川普如何決定對古巴發出「警告射擊」",
+   "t": "評論｜古巴與「國際法」幻想",
    "pts": [
-    "本期內容探討川普如何走到對古巴發動警告性打擊這一步。",
-    "另提到華爾街的資本盛宴即將更加激烈，以及俄亥俄州立大學押注「AI優先」教育的風險。"
+    "作者認為，無論美國是否轟炸哈瓦那，中國與俄羅斯都會我行我素。"
    ],
-   "b": "本期內容探討川普如何走到對古巴發動警告性打擊這一步。另提到華爾街的資本盛宴即將更加激烈，以及俄亥俄州立大學押注「AI優先」教育的風險。",
-   "u": "https://www.wsj.com/world/how-trump-landed-on-a-warning-shot-for-cuba-4e3d938f?mod=rss_worldnews",
-   "p": "2026-12-29T11:02:00.000Z",
-   "o": "How Trump Landed on a Warning Shot for Cuba"
+   "b": "作者認為，無論美國是否轟炸哈瓦那，中國與俄羅斯都會我行我素。",
+   "u": "https://www.wsj.com/opinion/cuba-international-law-united-nations-u-s-donald-trump-36e5869c?mod=rss_worldnews",
+   "p": "2026-12-29T22:48:00.000Z",
+   "o": "Opinion | Cuba and the ‘International Law’ Fantasy"
   },
   {
-   "c": "tech",
+   "c": "fin",
    "s": "WSJ",
-   "t": "為何科學家在多年失敗後，仍看好阿茲海默症突破",
+   "t": "WSJ美元指數上漲0.19%至100.78",
    "pts": [
-    "研究人員正推進新一批療法，針對疾病的不同層面。"
+    "WSJ美元指數上漲0.2%，連續兩個交易日走高。"
    ],
-   "b": "研究人員正推進新一批療法，針對疾病的不同層面。",
-   "u": "https://www.wsj.com/health/pharma/why-scientists-see-promise-for-alzheimers-breakthroughs-after-years-of-failures-d618cd16?mod=rss_Technology",
-   "p": "2026-12-29T11:00:00.000Z",
-   "o": "Why Scientists See Promise for Alzheimer’s Breakthroughs After Years of Failures"
+   "b": "WSJ美元指數上漲0.2%，連續兩個交易日走高。",
+   "u": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-as-traders-assess-u-s-strike-on-cuba-0079af17?mod=rss_markets_main",
+   "p": "2026-12-29T22:46:00.000Z",
+   "o": "WSJ Dollar Index Rises 0.19% to 100.78"
+  },
+  {
+   "c": "pol",
+   "s": "WSJ",
+   "t": "評論｜看看誰在支持川普的古巴政策",
+   "pts": [
+    "經歷過共產統治的國家支持在古巴政權更迭。"
+   ],
+   "b": "經歷過共產統治的國家支持在古巴政權更迭。",
+   "u": "https://www.wsj.com/opinion/eastern-europe-america-cuba-policy-43c4e255?mod=rss_worldnews",
+   "p": "2026-12-29T22:39:00.000Z",
+   "o": "Opinion | Look Who’s Behind Trump on Cuba"
   },
   {
    "c": "fin",
    "s": "Yahoo Finance",
-   "t": "2027年通膨會降溫嗎？為何美國民眾與華爾街看法不同：今日圖表",
+   "t": "今日股市，12月29日：Rigetti 因印度最大運作中量子系統部署而上漲",
    "pts": [
-    "消費者預期2027年通膨持續頑固、就業市場轉弱。",
-    "債券交易員則認為物價漲幅將快速降溫。"
+    "投資人正衡量營收時點與2026年財測，同時印度部署持續推進。"
    ],
-   "b": "消費者預期2027年通膨持續頑固、就業市場轉弱。債券交易員則認為物價漲幅將快速降溫。",
-   "u": "https://finance.yahoo.com/economy/article/will-inflation-come-down-in-2027-why-americans-and-wall-street-dont-agree-chart-of-the-day-110000428.html?.tsrc=rss",
-   "p": "2026-12-29T11:00:00.000Z",
-   "o": "Will inflation come down in 2027? Why Americans and Wall Street don't agree: Chart of the Day"
-  },
-  {
-   "c": "tech",
-   "s": "科技新報",
-   "t": "Instagram 負責人承認 2026 年 AI 預測兩項落空，OpenAI 未上市、模型龍頭頻換手",
-   "pts": [
-    "Instagram 負責人 Mosseri 承認，他預期 OpenAI 會在2026年底前上市，且某家AI實驗室的模型會全年或多數時間保持領先，兩項預測都落空。",
-    "OpenAI 已保密遞交IPO申請但仍未上市，Anthropic 則已在2026年11月上市。",
-    "據 Mosseri 描述，模型領先者在 Gemini、Anthropic 與 OpenAI 之間多次易主，Meta 也已大幅縮小差距。"
-   ],
-   "b": "Instagram 負責人 Mosseri 承認，他預期 OpenAI 會在2026年底前上市，且某家AI實驗室的模型會全年或多數時間保持領先，兩項預測都落空。OpenAI 已保密遞交IPO申請但仍未上市，Anthropic 則已在2026年11月上市。據 Mosseri 描述，模型領先者在 Gemini、Anthropic 與 OpenAI 之間多次易主，Meta 也已大幅縮小差距。",
-   "u": "https://technews.tw/2026/12/29/instagram-boss-reveals-what-he-got-wrong-about-ai-in-2026/",
-   "p": "2026-12-29T10:50:28.000Z",
-   "o": "Instagram 負責人承認 2026 年 AI 預測兩項落空，OpenAI 未上市、模型龍頭頻換手"
-  },
-  {
-   "c": "tech",
-   "s": "科技新報",
-   "t": "白宮指北京利用古巴為據點，監控美國敏感軍事通信和活動",
-   "pts": [
-    "白宮在對古巴打擊後發表事實清單，指古巴已成為中國、俄羅斯、伊朗等對手的戰略據點。",
-    "清單稱古巴境內有18處已知信號情報設施，中國營運三處、俄羅斯兩處。",
-    "自2023年起，在這些設施工作的中俄情報人員增加三倍。",
-    "美軍28日依川普指示，精準打擊哈瓦那港的軍事設施與海軍造船廠。"
-   ],
-   "b": "白宮在對古巴打擊後發表事實清單，指古巴已成為中國、俄羅斯、伊朗等對手的戰略據點。清單稱古巴境內有18處已知信號情報設施，中國營運三處、俄羅斯兩處。自2023年起，在這些設施工作的中俄情報人員增加三倍。美軍28日依川普指示，精準打擊哈瓦那港的軍事設施與海軍造船廠。",
-   "u": "https://technews.tw/2026/12/29/white-house-beijing-cuba-base-monitor-us-military-communications/",
-   "p": "2026-12-29T10:40:13.000Z",
-   "o": "白宮指北京利用古巴為據點，監控美國敏感軍事通信和活動"
-  },
-  {
-   "c": "tech",
-   "s": "WSJ",
-   "t": "政府規定誤導，製造出AI盲點",
-   "pts": [
-    "循環交易與晶片走私調查，使客戶名稱變得關鍵。",
-    "但公司現行的揭露規定，卻迫使投資人只能猜測。"
-   ],
-   "b": "循環交易與晶片走私調查，使客戶名稱變得關鍵。但公司現行的揭露規定，卻迫使投資人只能猜測。",
-   "u": "https://www.wsj.com/finance/the-misguided-government-rule-creating-ai-blind-spots-20e94bd2?mod=rss_Technology",
-   "p": "2026-12-29T10:30:00.000Z",
-   "o": "The Misguided Government Rule Creating AI Blind Spots"
-  },
-  {
-   "c": "fin",
-   "s": "WSJ",
-   "t": "華爾街的資本盛宴即將更加激烈",
-   "pts": [
-    "AI熱潮讓市場吸納了數兆美元的股票、公司債與美國公債。",
-    "新一波發行潮將考驗市場的承受極限。"
-   ],
-   "b": "AI熱潮讓市場吸納了數兆美元的股票、公司債與美國公債。新一波發行潮將考驗市場的承受極限。",
-   "u": "https://www.wsj.com/finance/investing/the-wall-street-capital-bonanza-is-about-to-get-more-intense-b6ff3cb6?mod=rss_markets_main",
-   "p": "2026-12-29T10:30:00.000Z",
-   "o": "The Wall Street Capital Bonanza Is About to Get More Intense"
+   "b": "投資人正衡量營收時點與2026年財測，同時印度部署持續推進。",
+   "u": "https://www.fool.com/coverage/stock-market-today/2026/12/29/stock-market-today-dec-29-rigetti-rises-on-deployment-of-india-s-largest-working-quantum-system/?.tsrc=rss",
+   "p": "2026-12-29T22:38:59.000Z",
+   "o": "Stock Market Today, Dec. 29: Rigetti Rises on Deployment of India's Largest Working Quantum System"
   },
   {
    "c": "fin",
    "s": "Yahoo Finance",
-   "t": "最悲觀的策略師預測2027年標普500暴跌33%",
+   "t": "漲167%之後，Palo Alto Networks 的上檔空間從小處開始",
    "pts": [
-    "近二十餘位股市策略師中，只有他的預測是離群值，認為標普500將在新的一年跌到5,000點。"
+    "Palo Alto 過去一年報酬約167%，同期標普500約8%。",
+    "要推升股價更多，需靠一項仍然很小的產品。",
+    "作者認為該產品真實且有銷售，但股價似乎已預設它會做大。"
    ],
-   "b": "近二十餘位股市策略師中，只有他的預測是離群值，認為標普500將在新的一年跌到5,000點。",
-   "u": "https://www.fool.com/investing/2026/12/29/stock-market-most-pessimistic-strategist-sees-sp-500-plunging-33-in-2027-history-says-hes-right/?.tsrc=rss",
-   "p": "2026-12-29T10:21:01.000Z",
-   "o": "The Stock Market's Most Pessimistic Strategist Sees the S&P 500 Plunging by 33% in 2027 (and History Says He May Be Right!)"
+   "b": "Palo Alto 過去一年報酬約167%，同期標普500約8%。要推升股價更多，需靠一項仍然很小的產品。作者認為該產品真實且有銷售，但股價似乎已預設它會做大。",
+   "u": "https://www.trefis.com/stock/panw/articles/639739/after-167-palo-alto-networks-upside-starts-small/2026-12-29?.tsrc=rss",
+   "p": "2026-12-29T22:23:19.000Z",
+   "o": "After 167%, Palo Alto Networks' Upside Starts Small"
   },
   {
    "c": "fin",
    "s": "Yahoo Finance",
-   "t": "看好小型股嗎？每月投資275美元於 VB 會如何",
+   "t": "NXP 半導體（NXPI）跌幅大於大盤：重點整理",
    "pts": [
-    "Vanguard Morningstar 小型股 ETF 長期報酬紀錄強勁，儘管不見得總能勝過標普500。"
+    "NXPI 收在269.14美元，較前一日下跌1.03%。"
    ],
-   "b": "Vanguard Morningstar 小型股 ETF 長期報酬紀錄強勁，儘管不見得總能勝過標普500。",
-   "u": "https://www.fool.com/investing/2026/12/29/are-you-bullish-on-small-cap-stocks-here-s-how-investing-usd275-per-month-in-vb-could-take-you-from-usd0-to-usd100-000-in-15-years/?.tsrc=rss",
-   "p": "2026-12-29T10:05:02.000Z",
-   "o": "Are You Bullish on Small-Cap Stocks? Here's How Investing $275 Per Month in VB Could Take You From $0 to $100,000 in 15 Years."
-  },
-  {
-   "c": "fin",
-   "s": "WSJ",
-   "t": "今日股市：殖利率跳升，股指期貨下滑",
-   "pts": [
-    "高借貸成本與AI交易前景的不確定性，壓抑那斯達克期貨。"
-   ],
-   "b": "高借貸成本與AI交易前景的不確定性，壓抑那斯達克期貨。",
-   "u": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-29-2026?mod=rss_markets_main",
-   "p": "2026-12-29T09:59:19.000Z",
-   "o": "Stock Market Today: Treasury Yields Jump, Stock Futures Slip"
+   "b": "NXPI 收在269.14美元，較前一日下跌1.03%。",
+   "u": "https://finance.yahoo.com/markets/stocks/articles/nxp-semiconductors-nxpi-registers-bigger-221504504.html?.tsrc=rss",
+   "p": "2026-12-29T22:15:04.000Z",
+   "o": "NXP Semiconductors (NXPI) Registers a Bigger Fall Than the Market: Important Facts to Note"
   },
   {
    "c": "fin",
    "s": "Yahoo Finance",
-   "t": "預測：若標普500在2027年崩跌，也不會比這5次歷史熊市更糟",
+   "t": "Pan American Silver（PAAS）跌幅大於大盤",
    "pts": [
-    "AI股熊市會很糟，但二戰、大蕭條與全球金融危機更糟。"
+    "PAAS 收在32.69美元，較前一日下跌2.74%。"
    ],
-   "b": "AI股熊市會很糟，但二戰、大蕭條與全球金融危機更糟。",
-   "u": "https://www.fool.com/investing/2026/12/29/prediction-if-the-s-and-p-500-crashes-in-2027-it-won-t-be-as-bad-as-these-5-historic-bear-markets/?.tsrc=rss",
-   "p": "2026-12-29T09:50:02.000Z",
-   "o": "Prediction: If the S&P 500 Crashes in 2027, It Won't Be As Bad As These 5 Historic Bear Markets"
+   "b": "PAAS 收在32.69美元，較前一日下跌2.74%。",
+   "u": "https://finance.yahoo.com/markets/stocks/articles/pan-american-silver-paas-declines-221504433.html?.tsrc=rss",
+   "p": "2026-12-29T22:15:04.000Z",
+   "o": "Pan American Silver (PAAS) Declines More Than Market: Some Information for Investors"
+  },
+  {
+   "c": "fin",
+   "s": "Yahoo Finance",
+   "t": "Nucor（NUE）在大盤下滑時上漲",
+   "pts": [
+    "NUE 收在283.85美元，較前一日上漲1.86%。"
+   ],
+   "b": "NUE 收在283.85美元，較前一日上漲1.86%。",
+   "u": "https://finance.yahoo.com/markets/stocks/articles/nucor-nue-increases-despite-market-221503217.html?.tsrc=rss",
+   "p": "2026-12-29T22:15:03.000Z",
+   "o": "Nucor (NUE) Increases Despite Market Slip: Here's What You Need to Know"
+  },
+  {
+   "c": "fin",
+   "s": "Yahoo Finance",
+   "t": "Lyft（LYFT）跌幅大於大盤",
+   "pts": [
+    "LYFT 收在15.65美元，較前一日下跌2.13%。"
+   ],
+   "b": "LYFT 收在15.65美元，較前一日下跌2.13%。",
+   "u": "https://finance.yahoo.com/markets/stocks/articles/lyft-lyft-dips-more-broader-221503105.html?.tsrc=rss",
+   "p": "2026-12-29T22:15:03.000Z",
+   "o": "Lyft (LYFT) Dips More Than Broader Market: What You Should Know"
+  },
+  {
+   "c": "fin",
+   "s": "Yahoo Finance",
+   "t": "HudBay Minerals（HBM）今日為何跌幅大於大盤",
+   "pts": [
+    "HBM 收在18.31美元，較前一日下跌1.56%。"
+   ],
+   "b": "HBM 收在18.31美元，較前一日下跌1.56%。",
+   "u": "https://finance.yahoo.com/markets/stocks/articles/why-hudbay-minerals-hbm-dipped-221503903.html?.tsrc=rss",
+   "p": "2026-12-29T22:15:03.000Z",
+   "o": "Why HudBay Minerals (HBM) Dipped More Than Broader Market Today"
+  },
+  {
+   "c": "pol",
+   "s": "WSJ",
+   "t": "評論｜參議員凱恩：新國會將制衡川普的好戰作風",
+   "pts": [
+    "民主黨將堅持五角大廈做出改變，並舉行聽證會要求究責。"
+   ],
+   "b": "民主黨將堅持五角大廈做出改變，並舉行聽證會要求究責。",
+   "u": "https://www.wsj.com/opinion/sen-tim-kaine-the-new-congress-will-check-trumps-warmongering-d30af11e?mod=rss_worldnews",
+   "p": "2026-12-29T22:13:00.000Z",
+   "o": "Opinion | Sen. Tim Kaine: The New Congress Will Check Trump’s Warmongering"
+  },
+  {
+   "c": "pol",
+   "s": "WSJ",
+   "t": "能源與公用事業彙整：市場談話",
+   "pts": [
+    "涵蓋油期貨與歐洲能源股的最新市場談話。"
+   ],
+   "b": "涵蓋油期貨與歐洲能源股的最新市場談話。",
+   "u": "https://www.wsj.com/business/energy-oil/energy-utilities-roundup-market-talk-036fe6b6?mod=rss_worldnews",
+   "p": "2026-12-29T22:01:00.000Z",
+   "o": "Energy & Utilities Roundup: Market Talk"
   },
   {
    "c": "tech",
-   "s": "科技新報",
-   "t": "眾達-KY 估 CPO 量產仍待 2028 年，馬國新廠明上半年逐步放量",
+   "s": "WSJ",
+   "t": "科技、媒體與電信彙整：市場談話",
    "pts": [
-    "眾達-KY 預期 CPO 量產恐至2028年後，輝達與博通兩大供應鏈規格差異明顯，雲端業者導入時程審慎。",
-    "博通 CPO 藍圖分為 Gen3 102.4T（樣品驗證與早期導入）與 Gen4 204.8T（仍在研發階段）。",
-    "公司今年5月併購品固集團四家公司，跨足 AI 伺服器高精密機構件。",
-    "檳城新廠預計今年底完成產線建置與設備進駐，明年上半年逐月推進客戶認證並逐步放量。"
+    "涵蓋AI安全風險、Google、三星電子等議題的最新市場談話。"
    ],
-   "b": "眾達-KY 預期 CPO 量產恐至2028年後，輝達與博通兩大供應鏈規格差異明顯，雲端業者導入時程審慎。博通 CPO 藍圖分為 Gen3 102.4T（樣品驗證與早期導入）與 Gen4 204.8T（仍在研發階段）。公司今年5月併購品固集團四家公司，跨足 AI 伺服器高精密機構件。檳城新廠預計今年底完成產線建置與設備進駐，明年上半年逐月推進客戶認證並逐步放量。",
-   "u": "https://technews.tw/2026/12/29/pcl-financial-report/",
-   "p": "2026-12-29T09:46:31.000Z",
-   "o": "眾達-KY 估 CPO 量產仍待 2028 年，馬國新廠明上半年逐步放量"
+   "b": "涵蓋AI安全風險、Google、三星電子等議題的最新市場談話。",
+   "u": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-9d1a3a32?mod=rss_Technology",
+   "p": "2026-12-29T21:59:00.000Z",
+   "o": "Tech, Media & Telecom Roundup: Market Talk"
   },
   {
-   "c": "tech",
-   "s": "科技新報",
-   "t": "Megaspeed 遭起訴涉華碩伺服器，華碩聲明：依法執行審查",
+   "c": "pol",
+   "s": "WSJ",
+   "t": "評論｜川普的「學徒」玩哈瓦那",
    "pts": [
-    "新加坡總檢察署28日以兩項與處理犯罪所得有關的罪名起訴 Megaspeed，指控其與 Aperia 共謀將576台、總值1億6,180萬美元的伺服器轉移給 Superphi。",
-    "華碩聲明稱，每筆交易皆依當時法規執行盡職調查與KYC審查，將配合主管機關。",
-    "Megaspeed 律師表示傳票在平安夜送達，案件延後至2027年2月22日審理。"
+    "作者說川普想要達成協議，若他成為古巴政權的救命索，也不必意外。"
    ],
-   "b": "新加坡總檢察署28日以兩項與處理犯罪所得有關的罪名起訴 Megaspeed，指控其與 Aperia 共謀將576台、總值1億6,180萬美元的伺服器轉移給 Superphi。華碩聲明稱，每筆交易皆依當時法規執行盡職調查與KYC審查，將配合主管機關。Megaspeed 律師表示傳票在平安夜送達，案件延後至2027年2月22日審理。",
-   "u": "https://finance.technews.tw/2026/12/29/megaspeed-sued-asus-servers-statement/",
-   "p": "2026-12-29T09:40:25.000Z",
-   "o": "Megaspeed 遭起訴涉華碩伺服器，華碩聲明：依法執行審查"
-  },
-  {
-   "c": "tech",
-   "s": "科技新報",
-   "t": "南茂砸 16.8 億建自動倉儲大樓，另簽 240 億聯貸；宇瞻亦加碼籌資 50 億",
-   "pts": [
-    "南茂公告簽訂240億元聯貸合約，期限7年，資金用於中長期產能擴充與充實營運週轉金。",
-    "南茂董事會通過斥資16.8億元（未稅）興建自動倉儲大樓。",
-    "宇瞻簽訂50億元聯貸，較原訂40億元增加25%，用於償還既有金融負債並充實營運資金。"
-   ],
-   "b": "南茂公告簽訂240億元聯貸合約，期限7年，資金用於中長期產能擴充與充實營運週轉金。南茂董事會通過斥資16.8億元（未稅）興建自動倉儲大樓。宇瞻簽訂50億元聯貸，較原訂40億元增加25%，用於償還既有金融負債並充實營運資金。",
-   "u": "https://finance.technews.tw/2026/12/29/chipmos-apacer-invest-and-money/",
-   "p": "2026-12-29T09:09:34.000Z",
-   "o": "南茂砸 16.8 億建自動倉儲大樓，另簽 240 億聯貸；宇瞻亦加碼籌資 50 億"
-  },
-  {
-   "c": "tech",
-   "s": "科技新報",
-   "t": "強化半導體測試設備維修量能！南茂砸 2.28 億元取得捷創 7.74% 股權",
-   "pts": [
-    "南茂擬以每股134元認購捷創170萬股，金額2.278億元，持股比率達7.74%，屬策略投資。",
-    "雙方簽訂長期服務合約，南茂將取得捷創維修量能的優先支援權。",
-    "南茂董事長鄭世杰表示，此舉可紓解設備工程人力缺口，並建立預測性維護能力。",
-    "本次投資占南茂總資產0.5%。"
-   ],
-   "b": "南茂擬以每股134元認購捷創170萬股，金額2.278億元，持股比率達7.74%，屬策略投資。雙方簽訂長期服務合約，南茂將取得捷創維修量能的優先支援權。南茂董事長鄭世杰表示，此舉可紓解設備工程人力缺口，並建立預測性維護能力。本次投資占南茂總資產0.5%。",
-   "u": "https://finance.technews.tw/2026/12/29/chipmos-jtron-stock/",
-   "p": "2026-12-29T08:50:22.000Z",
-   "o": "強化半導體測試設備維修量能！南茂砸 2.28 億元取得捷創 7.74% 股權"
-  },
-  {
-   "c": "tech",
-   "s": "科技新報",
-   "t": "經典配置「股六債四」被嚴重誤解！渣打首席投資總監喊 2027 很管用",
-   "pts": [
-    "渣打首席投資總監布思哲認為，「股6債4」並非每位投資人的最佳選擇，但也不至於一夕之間失去價值。",
-    "他指出，過度渲染配置失效，讓投資人錯失機會的代價，可能比2022年拋售更大。",
-    "2022年股債雙跌主因是通膨急升迫使聯準會大幅升息；他預期2027年總體環境轉變，債券可更有效平衡股票風險。"
-   ],
-   "b": "渣打首席投資總監布思哲認為，「股6債4」並非每位投資人的最佳選擇，但也不至於一夕之間失去價值。他指出，過度渲染配置失效，讓投資人錯失機會的代價，可能比2022年拋售更大。2022年股債雙跌主因是通膨急升迫使聯準會大幅升息；他預期2027年總體環境轉變，債券可更有效平衡股票風險。",
-   "u": "https://finance.technews.tw/2026/12/29/classic-configuration/",
-   "p": "2026-12-29T08:47:55.000Z",
-   "o": "經典配置「股六債四」被嚴重誤解！渣打首席投資總監喊 2027 很管用"
+   "b": "作者說川普想要達成協議，若他成為古巴政權的救命索，也不必意外。",
+   "u": "https://www.wsj.com/opinion/the-apprentice-plays-havana-9409b061?mod=rss_worldnews",
+   "p": "2026-12-29T21:41:00.000Z",
+   "o": "Opinion | The Apprentice Plays Havana"
   },
   {
    "c": "fin",
    "s": "WSJ",
-   "t": "能源類股帶動，歐股開盤走高",
+   "t": "殖利率走高、交易清淡，美股下跌",
    "pts": [
-    "歐股開盤走高，由油價上漲帶動的能源類股領漲。"
+    "在年終最後一週交易清淡之際，美債殖利率上升，美股走低。"
    ],
-   "b": "歐股開盤走高，由油價上漲帶動的能源類股領漲。",
-   "u": "https://www.wsj.com/finance/stocks/nikkei-rises-0-7-on-hopes-u-s-strike-on-cuba-wont-escalate-e04bfe24?mod=rss_markets_main",
-   "p": "2026-12-29T08:38:00.000Z",
-   "o": "European Stock Markets Open Higher on Energy Sector Boost"
+   "b": "在年終最後一週交易清淡之際，美債殖利率上升，美股走低。",
+   "u": "https://www.wsj.com/finance/stocks/u-s-stocks-fall-amid-higher-treasury-yields-light-trading-5c830d1b?mod=rss_markets_main",
+   "p": "2026-12-29T21:35:00.000Z",
+   "o": "U.S. Stocks Fall Amid Higher Treasury Yields, Light Trading"
   },
   {
    "c": "fin",
    "s": "WSJ",
-   "t": "COMEX黃金期貨日線維持偏多",
+   "t": "風險情緒改善、油價走高，美歐殖利率上升",
    "pts": [
-    "RHB Retail表示，現貨黃金走高，COMEX黃金期貨依日線圖維持偏多。"
+    "中東新的攻擊與美國打擊古巴再度引發地緣政治憂慮，美債與歐洲公債殖利率同步走高。"
    ],
-   "b": "RHB Retail表示，現貨黃金走高，COMEX黃金期貨依日線圖維持偏多。",
-   "u": "https://www.wsj.com/finance/commodities-futures/gold-rises-market-attention-turns-to-fed-minutes-599f0e2f?mod=rss_markets_main",
-   "p": "2026-12-29T06:42:00.000Z",
-   "o": "Comex Gold Futures Retain Bullish Bias on Daily Chart"
+   "b": "中東新的攻擊與美國打擊古巴再度引發地緣政治憂慮，美債與歐洲公債殖利率同步走高。",
+   "u": "https://www.wsj.com/finance/investing/treasury-and-european-bond-yields-climb-due-to-geopolitical-concerns-16b3a5d9?mod=rss_markets_main",
+   "p": "2026-12-29T21:02:00.000Z",
+   "o": "Treasury and European Yields Rise on Improved Risk Sentiment, Oil Gains"
   },
   {
    "c": "fin",
    "s": "WSJ",
-   "t": "伊朗拒絕美方直接談判提議後，油價上漲",
+   "t": "油期貨續跌，市場焦點在中東",
    "pts": [
-    "伊朗拒絕與美國直接談判結束衝突，油價因而上漲。"
+    "伊朗拒絕美方直接談判提議，除非談判包含解除美國制裁與對伊朗港口的封鎖，市場對此反應不大，油期貨收低。"
    ],
-   "b": "伊朗拒絕與美國直接談判結束衝突，油價因而上漲。",
+   "b": "伊朗拒絕美方直接談判提議，除非談判包含解除美國制裁與對伊朗港口的封鎖，市場對此反應不大，油期貨收低。",
    "u": "https://www.wsj.com/finance/commodities-futures/oil-rises-amid-diminished-prospects-of-u-s-iran-talks-to-end-conflict-d03b22ff?mod=rss_markets_main",
-   "p": "2026-12-29T06:40:00.000Z",
-   "o": "Oil Gains After Iran Rejects U.S. Offer for Direct Negotiations"
-  },
-  {
-   "c": "fin",
-   "s": "WSJ",
-   "t": "亞股上漲，市場期待美國攻擊古巴不致升級",
-   "pts": [
-    "股市週二上漲，投資人期待美國對古巴的攻擊不會升級成更大的衝突。"
-   ],
-   "b": "股市週二上漲，投資人期待美國對古巴的攻擊不會升級成更大的衝突。",
-   "u": "https://www.wsj.com/finance/stocks/asian-equities-rise-amid-hopes-u-s-attack-on-cuba-will-not-escalate-1cae5c3b?mod=rss_markets_main",
-   "p": "2026-12-29T05:30:00.000Z",
-   "o": "Asian Stocks Rise Amid Hopes U.S. Attack on Cuba Won’t Escalate"
-  },
-  {
-   "c": "fin",
-   "s": "WSJ",
-   "t": "新型態業者正侵蝕私募股權的地盤",
-   "pts": [
-    "意想不到的業者主導了一系列收購，並承諾提供「永久資本」，以加速老牌公司採用AI。"
-   ],
-   "b": "意想不到的業者主導了一系列收購，並承諾提供「永久資本」，以加速老牌公司採用AI。",
-   "u": "https://www.wsj.com/finance/investing/a-new-breed-of-firms-is-encroaching-on-private-equitys-turf-03bdcbac?mod=rss_markets_main",
-   "p": "2026-12-29T03:00:00.000Z",
-   "o": "A New Breed of Firms Is Encroaching on Private Equity’s Turf"
+   "p": "2026-12-29T21:01:00.000Z",
+   "o": "Oil Futures Extend Decline With Market Focus on Middle East"
   }
  ]
 }
