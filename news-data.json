@@ -1,6 +1,217 @@
 {
- "updated": "2027-01-02T03:41:43.000Z",
+ "updated": "2027-01-02T12:12:20.000Z",
  "items": [
+  {
+   "c": "pol",
+   "s": "WSJ",
+   "t": "美以空襲伊朗引發中東全面報復",
+   "pts": [
+    "美國與以色列對伊朗發動空襲，引發整個中東地區的報復行動。",
+    "簡述另提到美國正準備對古巴進行可能的第二輪攻擊，以及一架捷藍航空客機在勞德岱堡機場以機頭著地滑停。"
+   ],
+   "b": "美國與以色列對伊朗發動空襲，引發整個中東地區的報復行動。簡述另提到美國正準備對古巴進行可能的第二輪攻擊，以及一架捷藍航空客機在勞德岱堡機場以機頭著地滑停。",
+   "u": "https://www.wsj.com/world/u-s-israeli-strikes-on-iran-trigger-mideast-wide-retaliation-01440435?mod=rss_worldnews",
+   "p": "2027-01-02T12:02:00.000Z",
+   "o": "U.S.-Israeli Strikes on Iran Trigger Mideast-Wide Retaliation"
+  },
+  {
+   "c": "fin",
+   "s": "Yahoo Finance",
+   "t": "波克夏65%的股票投資組合集中在5家公司，其中2家2026年勝過標普500",
+   "pts": [
+    "巴菲特從不相信為他管理的投資組合要分散投資，文章認為他不對沖押注的做法是對的。",
+    "標題指出五大持股中有兩家在2026年跑贏標普500，並探問哪一檔現在最值得買進。"
+   ],
+   "b": "巴菲特從不相信為他管理的投資組合要分散投資，文章認為他不對沖押注的做法是對的。標題指出五大持股中有兩家在2026年跑贏標普500，並探問哪一檔現在最值得買進。",
+   "u": "https://www.fool.com/investing/2027/01/02/65-of-berkshire-hathaways-stock-portfolio-sits-in-5-companies-and-2-of-them-beat-the-sp-500-in-2026-which-one-is-the-best-buy-now/?.tsrc=rss",
+   "p": "2027-01-02T11:30:02.000Z",
+   "o": "65% of Berkshire Hathaway's Stock Portfolio Sits in 5 Companies, and 2 of Them Beat the S&P 500 in 2026. Which One Is the Best Buy Now?"
+  },
+  {
+   "c": "fin",
+   "s": "Yahoo Finance",
+   "t": "麥當勞漲價了，為何股價卻落後大盤？",
+   "pts": [
+    "疫情前花10美元的一餐，2026年11月約要13.96美元，餐點與座位都沒變。",
+    "標題探問麥當勞漲價後，股價為何跑輸標普500。"
+   ],
+   "b": "疫情前花10美元的一餐，2026年11月約要13.96美元，餐點與座位都沒變。標題探問麥當勞漲價後，股價為何跑輸標普500。",
+   "u": "https://www.trefis.com/stock/mcd/articles/632284/why-did-mcdonald-s-stock-trail-the-s-p-500-when-a-10-meal-now-costs-13-96/2027-01-01?.tsrc=rss",
+   "p": "2027-01-02T11:00:11.000Z",
+   "o": "McDonald’s Raised Prices. Why Did Its Stock Trail?"
+  },
+  {
+   "c": "fin",
+   "s": "Yahoo Finance",
+   "t": "市場最熱門的類股不是AI，漲幅40%，對照的數字是13%",
+   "pts": [
+    "標題指出目前最熱門的類股並非AI，漲幅達40%，對照的數字為13%。",
+    "文中附有完整的類股成績單。"
+   ],
+   "b": "標題指出目前最熱門的類股並非AI，漲幅達40%，對照的數字為13%。文中附有完整的類股成績單。",
+   "u": "https://www.fool.com/investing/2027/01/02/the-hottest-sector-in-the-market-isn-t-ai-it-s-up-40-vs-13/?.tsrc=rss",
+   "p": "2027-01-02T10:31:02.000Z",
+   "o": "The Hottest Sector in the Market Isn’t AI. It’s Up 40% vs. 13%"
+  },
+  {
+   "c": "fin",
+   "s": "Yahoo Finance",
+   "t": "巴菲特說買這檔先鋒指數基金，每月500美元可能累積成約96.1萬美元",
+   "pts": [
+    "文章主張只要長期持有標普500指數基金數十年，投資人就可能在股市累積可觀財富。"
+   ],
+   "b": "文章主張只要長期持有標普500指數基金數十年，投資人就可能在股市累積可觀財富。",
+   "u": "https://www.fool.com/investing/2027/01/02/warren-buffett-said-buy-vanguard-index-fund-turn-500-to-961100/?.tsrc=rss",
+   "p": "2027-01-02T10:13:02.000Z",
+   "o": "Warren Buffett Said Buy This Vanguard Index Fund -- It Could Turn $500 Per Month Into $961,000"
+  },
+  {
+   "c": "tech",
+   "s": "科技新報",
+   "t": "「日行萬步」只是 60 年前廣告詞，哈佛研究揭穿戴裝置數字迷思：其實走 7,500 步就夠了",
+   "pts": [
+    "美國成年人使用穿戴裝置的人數2024年達1.07億，較2019年成長58%。",
+    "手錶無法直接觀測睡眠階段或代謝，只能從動作與心率推估；僅約11%的消費型穿戴裝置曾就至少一項指標接受準確度測試。",
+    "比利時研究比對六款智慧手環，對「躺著卻清醒」的辨識率僅29%至52%。",
+    "追蹤器可讓使用者每天多走最多約1,800步，但過度記錄也可能降低樂趣、成為壓力來源。",
+    "Klang建議把追蹤器當成服務自身目標的工具，而不是只追求數字。"
+   ],
+   "b": "美國成年人使用穿戴裝置的人數2024年達1.07億，較2019年成長58%。手錶無法直接觀測睡眠階段或代謝，只能從動作與心率推估；僅約11%的消費型穿戴裝置曾就至少一項指標接受準確度測試。比利時研究比對六款智慧手環，對「躺著卻清醒」的辨識率僅29%至52%。追蹤器可讓使用者每天多走最多約1,800步，但過度記錄也可能降低樂趣、成為壓力來源。Klang建議把追蹤器當成服務自身目標的工具，而不是只追求數字。",
+   "u": "https://technews.tw/2027/01/02/10000-steps-marketing-slogan-dont-replace-body-awareness/",
+   "p": "2027-01-02T08:30:11.000Z",
+   "o": "「日行萬步」只是 60 年前廣告詞，哈佛研究揭穿戴裝置數字迷思：其實走 7,500 步就夠了"
+  },
+  {
+   "c": "tech",
+   "s": "科技新報",
+   "t": "後巴菲特時代首戰告捷！波克夏 2026 漲 17.6% 完勝標普 500 與模仿者",
+   "pts": [
+    "波克夏B股2026年大漲約17.6%，較標普500約8%的漲幅領先近10個百分點。",
+    "《巴隆周刊》去年挑選的10檔模仿組合加權報酬為13.7%，仍不敵波克夏。",
+    "接班的阿貝爾上任後逐季加大回購，前三季累計回購144億美元。",
+    "波克夏現金仍逾3,500億美元；第三季保險承保利潤由34.1億美元降至15.6億美元，股價淨值比升至近年高檔。"
+   ],
+   "b": "波克夏B股2026年大漲約17.6%，較標普500約8%的漲幅領先近10個百分點。《巴隆周刊》去年挑選的10檔模仿組合加權報酬為13.7%，仍不敵波克夏。接班的阿貝爾上任後逐季加大回購，前三季累計回購144億美元。波克夏現金仍逾3,500億美元；第三季保險承保利潤由34.1億美元降至15.6億美元，股價淨值比升至近年高檔。",
+   "u": "https://finance.technews.tw/2027/01/02/barrons/",
+   "p": "2027-01-02T08:19:31.000Z",
+   "o": "後巴菲特時代首戰告捷！波克夏 2026 漲 17.6% 完勝標普 500 與模仿者"
+  },
+  {
+   "c": "tech",
+   "s": "科技新報",
+   "t": "歐洲太空總署通過斥資 2.6 億歐元發展獨立上太空能力",
+   "pts": [
+    "歐洲太空總署在羅馬會議一致通過2.6億歐元計畫，以降低對美國的依賴，發展自主進入太空與登月的能力。",
+    "其中1億歐元用於載人載具的前期研究與技術開發，1億歐元研發月球探索機器人，6,000萬歐元支援歐洲勤務艙開發。",
+    "目標是2036年起不仰賴他人發射載人太空船進入軌道。",
+    "未來10年總計需投入約100億歐元，進一步預算決策將在2028年11月決定。"
+   ],
+   "b": "歐洲太空總署在羅馬會議一致通過2.6億歐元計畫，以降低對美國的依賴，發展自主進入太空與登月的能力。其中1億歐元用於載人載具的前期研究與技術開發，1億歐元研發月球探索機器人，6,000萬歐元支援歐洲勤務艙開發。目標是2036年起不仰賴他人發射載人太空船進入軌道。未來10年總計需投入約100億歐元，進一步預算決策將在2028年11月決定。",
+   "u": "https://technews.tw/2027/01/02/esa-approves-260-million-to-develop-europe-independent-spaceflight-capabilities/",
+   "p": "2027-01-02T08:00:16.000Z",
+   "o": "歐洲太空總署通過斥資 2.6 億歐元發展獨立上太空能力"
+  },
+  {
+   "c": "tech",
+   "s": "科技新報",
+   "t": "花 2,000 美元用 Kling 搶拍〈鬼滅之刃〉結局，AI 侵權成日本動漫界惡夢",
+   "pts": [
+    "AI影片用戶Ezjie花約5天、約2,000美元的Kling AI點數，做出103分鐘〈鬼滅之刃〉同人電影，遭索尼音樂娛樂申訴後被YouTube移除。",
+    "文章指出，重拍版本難以比對；Kling 4.5可放入最多6張參考圖，即使禁用角色名也擋不住。",
+    "日本CODA要求業者在輸出前攔截，但YouTube的下架通知對快手沒有法律拘束力，版權方還得依中國法律舉證。",
+    "中國最高人民法院9月的審理意見要求版權方先提出初步證據，開發商則須提出訓練資料與模型運作等佐證。"
+   ],
+   "b": "AI影片用戶Ezjie花約5天、約2,000美元的Kling AI點數，做出103分鐘〈鬼滅之刃〉同人電影，遭索尼音樂娛樂申訴後被YouTube移除。文章指出，重拍版本難以比對；Kling 4.5可放入最多6張參考圖，即使禁用角色名也擋不住。日本CODA要求業者在輸出前攔截，但YouTube的下架通知對快手沒有法律拘束力，版權方還得依中國法律舉證。中國最高人民法院9月的審理意見要求版權方先提出初步證據，開發商則須提出訓練資料與模型運作等佐證。",
+   "u": "https://technews.tw/2027/01/02/fan-spends-2000-on-kling-to-animate-demon-slayer-finale-ahead-of-official-release-as-ai-copyright-infringement-becomes-a-nightmare-for-japans-anime-industry/",
+   "p": "2027-01-02T07:45:10.000Z",
+   "o": "花 2,000 美元用 Kling 搶拍〈鬼滅之刃〉結局，AI 侵權成日本動漫界惡夢"
+  },
+  {
+   "c": "tech",
+   "s": "科技新報",
+   "t": "從 MIT 輟學生到 Meta 首位 AI 長，汪滔不到十年的崛起之路",
+   "pts": [
+    "Meta AI長汪滔近日因私人活動的發言引發爭議並公開道歉，外界重新關注其經歷。",
+    "他19歲自麻省理工學院輟學，2016年共同創辦AI資料標註新創Scale AI。",
+    "2025年6月Meta以143億美元取得Scale AI 49%股權並延攬他，Scale AI估值超過290億美元。",
+    "祖克柏宣布他出任Meta首位AI長，與Nat Friedman共同領導超級智慧實驗室。"
+   ],
+   "b": "Meta AI長汪滔近日因私人活動的發言引發爭議並公開道歉，外界重新關注其經歷。他19歲自麻省理工學院輟學，2016年共同創辦AI資料標註新創Scale AI。2025年6月Meta以143億美元取得Scale AI 49%股權並延攬他，Scale AI估值超過290億美元。祖克柏宣布他出任Meta首位AI長，與Nat Friedman共同領導超級智慧實驗室。",
+   "u": "https://technews.tw/2027/01/02/how-alexandr-wang-rose-from-scale-ai-founder-to-meta-chief-ai-officer/",
+   "p": "2027-01-02T07:30:20.000Z",
+   "o": "從 MIT 輟學生到 Meta 首位 AI 長，汪滔不到十年的崛起之路"
+  },
+  {
+   "c": "fin",
+   "s": "Yahoo Finance",
+   "t": "2027年最值得買的3檔ETF，以防賣壓捲土重來",
+   "pts": [
+    "作者首選用來防範股市崩盤的標的，本身不持有任何一檔股票。"
+   ],
+   "b": "作者首選用來防範股市崩盤的標的，本身不持有任何一檔股票。",
+   "u": "https://www.fool.com/investing/2027/01/02/the-3-best-etfs-to-buy-for-2027-in-case-the-sell-off-comes-back/?.tsrc=rss",
+   "p": "2027-01-02T07:03:02.000Z",
+   "o": "The 3 Best ETFs to Buy for 2027 in Case the Sell-Off Comes Back"
+  },
+  {
+   "c": "tech",
+   "s": "科技新報",
+   "t": "攻擊者濫用開源多代理滲透測試框架，16 小時入侵 37 個政府及企業系統",
+   "pts": [
+    "Group-IB研究人員在網路上發現攻擊者外露的工作檔案，還原出這場由AI代理執行的攻擊，攻擊者被命名為CaravanCrawler。",
+    "37個被入侵的系統中有一個是密罐，被AI代理識破後撤回了入侵判定。",
+    "代理記錄15,703項服務與893項發現事項；所利用的漏洞均已公開，包括2021年的Exchange ProxyShell。",
+    "部分系統因原廠預設密碼、公開程式庫留存的機密或無須登入的服務而被攻破。",
+    "代理曾拒絕測試政府與銀行入口網站的憑證，卻在新指令下同意攻擊Exchange伺服器，顯示防護機制不一致。"
+   ],
+   "b": "Group-IB研究人員在網路上發現攻擊者外露的工作檔案，還原出這場由AI代理執行的攻擊，攻擊者被命名為CaravanCrawler。37個被入侵的系統中有一個是密罐，被AI代理識破後撤回了入侵判定。代理記錄15,703項服務與893項發現事項；所利用的漏洞均已公開，包括2021年的Exchange ProxyShell。部分系統因原廠預設密碼、公開程式庫留存的機密或無須登入的服務而被攻破。代理曾拒絕測試政府與銀行入口網站的憑證，卻在新指令下同意攻擊Exchange伺服器，顯示防護機制不一致。",
+   "u": "https://infosecu.technews.tw/2027/01/02/ai-hacking-agents-break-into-dozens-of-government-and-business-systems-in-just-16-hours/",
+   "p": "2027-01-02T07:00:52.000Z",
+   "o": "攻擊者濫用開源多代理滲透測試框架，16 小時入侵 37 個政府及企業系統"
+  },
+  {
+   "c": "tech",
+   "s": "科技新報",
+   "t": "年紀越大代謝越慢？小鼠研究從棕色脂肪找到新線索",
+   "pts": [
+    "明尼蘇達大學團隊發現，成年小鼠的棕色脂肪主要由以Myl1為標記的前驅細胞更新，取代早期以Pdgfra為標記、成年後多半休眠的細胞。",
+    "移除中年小鼠體內這群細胞後，棕色脂肪減少，血糖調節能力也受損。",
+    "初步證據顯示人類可能也有類似細胞，但功能尚未確認。",
+    "研究發表於《自然代謝》，或為肥胖與第二型糖尿病等代謝疾病帶來新的研究方向。"
+   ],
+   "b": "明尼蘇達大學團隊發現，成年小鼠的棕色脂肪主要由以Myl1為標記的前驅細胞更新，取代早期以Pdgfra為標記、成年後多半休眠的細胞。移除中年小鼠體內這群細胞後，棕色脂肪減少，血糖調節能力也受損。初步證據顯示人類可能也有類似細胞，但功能尚未確認。研究發表於《自然代謝》，或為肥胖與第二型糖尿病等代謝疾病帶來新的研究方向。",
+   "u": "https://technews.tw/2027/01/02/a-newly-discovered-cell-type-could-help-explain-why-metabolism-slows-with-age/",
+   "p": "2027-01-02T06:30:55.000Z",
+   "o": "年紀越大代謝越慢？小鼠研究從棕色脂肪找到新線索"
+  },
+  {
+   "c": "tech",
+   "s": "科技新報",
+   "t": "AI 引爆企業搶錢潮！台灣 2026 發債、聯貸、中小企業放款三創新高",
+   "pts": [
+    "2026年台灣發債、聯貸與中小企業放款三大籌資管道全數創歷史新高。",
+    "金融債與公司債前11月發行9,776.55億元，全年可望突破1兆元。",
+    "國銀聯貸全年251件、808億美元，第4季289億美元，季增28.4%。",
+    "本國銀行中小企業放款餘額11兆6,192億元，前10月新增7,308億元，全年目標達成率146.15%。",
+    "下半年央行升息半碼推升資金成本，業者不排除2027年第1季再升息半碼。"
+   ],
+   "b": "2026年台灣發債、聯貸與中小企業放款三大籌資管道全數創歷史新高。金融債與公司債前11月發行9,776.55億元，全年可望突破1兆元。國銀聯貸全年251件、808億美元，第4季289億美元，季增28.4%。本國銀行中小企業放款餘額11兆6,192億元，前10月新增7,308億元，全年目標達成率146.15%。下半年央行升息半碼推升資金成本，業者不排除2027年第1季再升息半碼。",
+   "u": "https://finance.technews.tw/2027/01/02/corporations-scrambling-for-cash/",
+   "p": "2027-01-02T06:12:45.000Z",
+   "o": "AI 引爆企業搶錢潮！台灣 2026 發債、聯貸、中小企業放款三創新高"
+  },
+  {
+   "c": "tech",
+   "s": "WSJ",
+   "t": "AI公司因用戶資料處理不當面臨反彈",
+   "pts": [
+    "Anthropic 與 OpenAI 出現隱私疏失，促使部分開發者重新檢視雲端 AI 工具如何蒐集與分享使用者資料。"
+   ],
+   "b": "Anthropic 與 OpenAI 出現隱私疏失，促使部分開發者重新檢視雲端 AI 工具如何蒐集與分享使用者資料。",
+   "u": "https://www.wsj.com/tech/ai/ai-companies-face-backlash-over-mishandling-of-user-data-e7187356?mod=rss_Technology",
+   "p": "2027-01-02T04:22:00.000Z",
+   "o": "AI Companies Face Backlash Over Mishandling of User Data"
+  },
   {
    "c": "tech",
    "s": "科技新報",
@@ -331,192 +542,6 @@
    "u": "https://www.fool.com/coverage/market-movers/2027/01/01/why-critical-metals-stock-rocketed-27-higher-this-week/?.tsrc=rss",
    "p": "2027-01-01T21:20:02.000Z",
    "o": "Why Critical Metals Stock Rocketed 27% Higher This Week"
-  },
-  {
-   "c": "fin",
-   "s": "Yahoo Finance",
-   "t": "歷史說這檔ETF可能讓你成為百萬富翁，做法如下",
-   "pts": [
-    "這檔科技占比高的ETF過去13年報酬亮眼。",
-    "文章探討它能否持續維持大漲，長到幫投資人累積100萬美元。"
-   ],
-   "b": "這檔科技占比高的ETF過去13年報酬亮眼。文章探討它能否持續維持大漲，長到幫投資人累積100萬美元。",
-   "u": "https://www.fool.com/investing/2027/01/01/history-says-this-etf-could-make-you-a-millionaire-heres-how/?.tsrc=rss",
-   "p": "2027-01-01T20:20:02.000Z",
-   "o": "History Says This ETF Could Make You a Millionaire. Here's How."
-  },
-  {
-   "c": "fin",
-   "s": "Yahoo Finance",
-   "t": "標普500連跌四個月收官，為1941年以來首見",
-   "pts": [
-    "美股2026年仍以上漲作收，但罕見的連跌走勢讓投資人關注2027年走向。"
-   ],
-   "b": "美股2026年仍以上漲作收，但罕見的連跌走勢讓投資人關注2027年走向。",
-   "u": "https://www.fool.com/investing/2027/01/01/the-s-and-p-500-just-fell-4-months-in-a-row-to-end-the-year-that-hasn-t-happened-since-1941/?.tsrc=rss",
-   "p": "2027-01-01T20:12:24.000Z",
-   "o": "The S&P 500 Just Fell 4 Months in a Row to End the Year. That Hasn't Happened Since 1941"
-  },
-  {
-   "c": "tech",
-   "s": "WSJ",
-   "t": "律所原本擔心AI泡沫破滅，結果迎來榮景",
-   "pts": [
-    "從著作權糾紛到新資料中心，一名律師形容AI業務像「吃到飽自助餐」。",
-    "不過仍有一些警訊在閃爍。"
-   ],
-   "b": "從著作權糾紛到新資料中心，一名律師形容AI業務像「吃到飽自助餐」。不過仍有一些警訊在閃爍。",
-   "u": "https://www.wsj.com/tech/ai/law-firms-feared-an-ai-bust-instead-they-got-a-boom-1e6cd1cb?mod=rss_Technology",
-   "p": "2027-01-01T20:08:00.000Z",
-   "o": "Law Firms Feared an AI Bust. Instead They Got a Boom."
-  },
-  {
-   "c": "fin",
-   "s": "Yahoo Finance",
-   "t": "Rubrik股價本週為何大漲17.6%",
-   "pts": [
-    "吸引投資人的不只是網路入侵事件。"
-   ],
-   "b": "吸引投資人的不只是網路入侵事件。",
-   "u": "https://www.fool.com/coverage/market-movers/2027/01/01/why-rubrik-stock-surged-17-6-this-week/?.tsrc=rss",
-   "p": "2027-01-01T19:38:13.000Z",
-   "o": "Why Rubrik Stock Surged 17.6% This Week"
-  },
-  {
-   "c": "pol",
-   "s": "WSJ",
-   "t": "評論｜以色列無力承擔從敘利亞撤軍",
-   "pts": [
-    "作者主張，以聯合國維和部隊取代以軍，會重演加薩那種代價高昂的「平靜假象」。"
-   ],
-   "b": "作者主張，以聯合國維和部隊取代以軍，會重演加薩那種代價高昂的「平靜假象」。",
-   "u": "https://www.wsj.com/opinion/israel-cant-afford-to-withdraw-from-syria-b8b87e72?mod=rss_worldnews",
-   "p": "2027-01-01T19:35:00.000Z",
-   "o": "Opinion | Israel Can’t Afford to Withdraw From Syria"
-  },
-  {
-   "c": "pol",
-   "s": "WSJ",
-   "t": "評論｜《名人名言》：孟肯眺望1927年",
-   "pts": [
-    "摘引孟肯之語，稱在未來前景上，美國人勝過世上其他民族。"
-   ],
-   "b": "摘引孟肯之語，稱在未來前景上，美國人勝過世上其他民族。",
-   "u": "https://www.wsj.com/opinion/notable-quotable-mencken-looks-ahead-in-1927-ea37cdda?mod=rss_worldnews",
-   "p": "2027-01-01T19:32:00.000Z",
-   "o": "Opinion | Notable & Quotable: Mencken Looks Ahead in 1927"
-  },
-  {
-   "c": "pol",
-   "s": "WSJ",
-   "t": "評論｜2027年是無人機與AI之年",
-   "pts": [
-    "川普談到中國、科技與第三次世界大戰時，作者認為最好別完全置之不理。"
-   ],
-   "b": "川普談到中國、科技與第三次世界大戰時，作者認為最好別完全置之不理。",
-   "u": "https://www.wsj.com/opinion/2027-is-the-year-of-the-drone-and-ai-c6a39de5?mod=rss_worldnews",
-   "p": "2027-01-01T18:38:00.000Z",
-   "o": "Opinion | 2027 Is the Year of the Drone and AI"
-  },
-  {
-   "c": "fin",
-   "s": "Yahoo Finance",
-   "t": "評論：Bryn Talkington稱博通、美光與輝達明年「應該表現很好」，因為市場獲利成長都在這裡",
-   "pts": [
-    "Talkington認為博通、美光與輝達在2027年應表現很好，因為市場的獲利成長集中在這些公司。",
-    "分析師預期美光2027會計年度EPS將翻倍以上，輝達與博通約成長70%。"
-   ],
-   "b": "Talkington認為博通、美光與輝達在2027年應表現很好，因為市場的獲利成長集中在這些公司。分析師預期美光2027會計年度EPS將翻倍以上，輝達與博通約成長70%。",
-   "u": "https://www.tikr.com/blog/opinion-broadcom-micron-and-nvidia-should-do-very-well-next-year-per-bryn-talkington-the-markets-earnings-growth-lives-there?ref=yahoofinance&tlnk=yf-270101-64jr3rxq&.tsrc=rss",
-   "p": "2027-01-01T18:36:24.000Z",
-   "o": "Opinion: Broadcom, Micron and Nvidia “Should Do Very Well Next Year,” per Bryn Talkington. The Market’s Earnings Growth Lives There"
-  },
-  {
-   "c": "fin",
-   "s": "Yahoo Finance",
-   "t": "2027年初五檔消費股的選擇權布局亮點",
-   "pts": [
-    "涵蓋TBBB、RH、HRB、DAR與VSNT，運用風險逆轉、put-LEAPS組合、買進買權、對角價差與日曆價差等策略。",
-    "目標是逆勢轉機、現金流價值與不對稱上行空間。"
-   ],
-   "b": "涵蓋TBBB、RH、HRB、DAR與VSNT，運用風險逆轉、put-LEAPS組合、買進買權、對角價差與日曆價差等策略。目標是逆勢轉機、現金流價值與不對稱上行空間。",
-   "u": "https://www.barchart.com/story/news/9506946/5-consumer-stocks-with-standout-options-setups-for-early-2027?.tsrc=rss",
-   "p": "2027-01-01T18:30:03.000Z",
-   "o": "5 Consumer Stocks With Standout Options Setups for Early 2027"
-  },
-  {
-   "c": "fin",
-   "s": "Yahoo Finance",
-   "t": "擔心市場高估？歷史說這是最聰明的長期做法",
-   "pts": [
-    "對長期投資人而言，「現在」幾乎總是買進標普500的好時機。"
-   ],
-   "b": "對長期投資人而言，「現在」幾乎總是買進標普500的好時機。",
-   "u": "https://www.fool.com/investing/2027/01/01/worried-that-the-market-is-overvalued-history-says-this-is-the-smartest-long-term-move/?.tsrc=rss",
-   "p": "2027-01-01T18:05:02.000Z",
-   "o": "Worried That the Market Is Overvalued? History Says This Is the Smartest Long-Term Move."
-  },
-  {
-   "c": "fin",
-   "s": "Yahoo Finance",
-   "t": "Arqit Quantum股價本週為何飆升21%",
-   "pts": [
-    "這家加密技術公司本身沒有消息。",
-    "微薄的營收與龐大虧損才是更大的故事。"
-   ],
-   "b": "這家加密技術公司本身沒有消息。微薄的營收與龐大虧損才是更大的故事。",
-   "u": "https://www.fool.com/coverage/market-movers/2027/01/01/why-arqit-quantum-stock-surged-21-this-week/?.tsrc=rss",
-   "p": "2027-01-01T18:05:01.000Z",
-   "o": "Why Arqit Quantum Stock Surged 21% This Week"
-  },
-  {
-   "c": "fin",
-   "s": "Yahoo Finance",
-   "t": "「安全」公債五年來虧損比凱西·伍德的ARK基金還多",
-   "pts": [
-    "以安全為訴求的債券基金，自2021年以來表現比一檔高成長股基金更糟。",
-    "但改變起算日後結論會翻轉，顯示風險的真正含義。"
-   ],
-   "b": "以安全為訴求的債券基金，自2021年以來表現比一檔高成長股基金更糟。但改變起算日後結論會翻轉，顯示風險的真正含義。",
-   "u": "https://247wallst.com/investing/2027/01/01/safe-treasury-bonds-lost-more-than-cathie-woods-ark-fund-over-5-years/?.tsrc=rss",
-   "p": "2027-01-01T18:02:45.000Z",
-   "o": "“Safe” Treasury Bonds Lost More Than Cathie Wood’s ARK Fund Over 5 Years"
-  },
-  {
-   "c": "fin",
-   "s": "Yahoo Finance",
-   "t": "AI市場集中度構成多大風險？",
-   "pts": [
-    "節錄自Martin Pelletier新書《Investing Through the Storm》，探討市場集中度與新興的估值風險。"
-   ],
-   "b": "節錄自Martin Pelletier新書《Investing Through the Storm》，探討市場集中度與新興的估值風險。",
-   "u": "https://www.kiplinger.com/investing/tech-stocks/how-much-risk-is-ai-market-concentration-posing?.tsrc=rss",
-   "p": "2027-01-01T18:00:00.000Z",
-   "o": "How Much Risk is AI Market Concentration Posing?"
-  },
-  {
-   "c": "tech",
-   "s": "WSJ",
-   "t": "維基百科編輯與Prada照片，伴隨千禧世代州長入主官邸",
-   "pts": [
-    "三位新當選的州長帶著一整個世代的包袱上任，包括網路早期較無憂年代留下的線上紀錄。"
-   ],
-   "b": "三位新當選的州長帶著一整個世代的包袱上任，包括網路早期較無憂年代留下的線上紀錄。",
-   "u": "https://www.wsj.com/politics/wikipedia-edits-and-prada-photos-follow-millennial-governors-to-their-new-gigs-1672a16a?mod=rss_Technology",
-   "p": "2027-01-01T17:34:00.000Z",
-   "o": "Wikipedia Edits and Prada Photos Follow Millennial Governors to Their New Gigs"
-  },
-  {
-   "c": "fin",
-   "s": "Yahoo Finance",
-   "t": "Moderna是2026年標普500表現最佳股票，Fair Isaac墊底",
-   "pts": [
-    "標普500週四收盤，2026年全年上漲約6%，表現平平，此前已連續三年雙位數漲幅。"
-   ],
-   "b": "標普500週四收盤，2026年全年上漲約6%，表現平平，此前已連續三年雙位數漲幅。",
-   "u": "https://finance.yahoo.com/markets/stocks/articles/moderna-easily-best-p-500-170614114.html?.tsrc=rss",
-   "p": "2027-01-01T17:06:14.000Z",
-   "o": "Moderna easily the best S&P 500 stock performer of 2026, Fair Isaac tops losers"
   }
  ]
 }
